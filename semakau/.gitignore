@@ -1,0 +1,15 @@
+# Large media / renders — kept locally, not in git
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.log
+*.mbtree
+*.jpg
+*.jpeg
+*.png
+*.webp
+film/renders/
+film/parts/*/assets/
+assets/
