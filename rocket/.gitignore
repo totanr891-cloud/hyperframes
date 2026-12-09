@@ -1,0 +1,17 @@
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.woff2
+*.log
+assets/
+film/assets/
+renders/
+qc/
+analysis/frames/
+analysis/vo16k.wav
+.hyperframes/
