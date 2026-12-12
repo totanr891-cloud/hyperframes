@@ -1,0 +1,219 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    #s9-tf {
+      left: 110px;
+      top: 230px;
+      width: 860px;
+      height: 860px;
+    }
+    #s9-dim {
+      background: rgba(5, 6, 12, 0.5);
+    }
+    #s9-q {
+      position: absolute;
+      left: 290px;
+      top: 300px;
+      width: 500px;
+      height: 720px;
+    }
+    .s9-pt {
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      margin: -7px 0 0 -7px;
+      border-radius: 50%;
+      background: #ffc83d;
+      box-shadow: 0 0 12px rgba(255, 200, 61, 0.95);
+    }
+    #s9-t1 {
+      top: 1140px;
+      font-size: 100px;
+    }
+    #s9-t2 {
+      top: 1250px;
+      font-size: 100px;
+    }
+    #s9-p1 {
+      left: 180px;
+      top: 1390px;
+    }
+    .s9-card {
+      position: absolute;
+      left: 90px;
+      top: 220px;
+      width: 900px;
+      padding: 26px 40px 30px;
+      border-radius: 30px;
+      background: var(--glass);
+      border: 1px solid var(--gold);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+    }
+    .s9-card .h {
+      font: 800 34px "Montserrat", sans-serif;
+      letter-spacing: 0.24em;
+      color: var(--gold);
+    }
+    .s9-card .b {
+      font: 400 104px "Anton", sans-serif;
+      line-height: 1.05;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    #s9-boom {
+      top: 1180px;
+      font-size: 240px;
+    }
+    #s9-ff {
+      left: 54px;
+      top: 684px;
+      width: 972px;
+      height: 552px;
+    }
+    #s9-real {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      text-align: center;
+      top: 1290px;
+    }
+    #s9-real .pill {
+      position: relative;
+    }
+    #s9-globe {
+      left: 340px;
+      top: 620px;
+      width: 400px;
+      height: 400px;
+      background-size: 800px 400px;
+    }
+    #s9-atm {
+      position: absolute;
+      left: 250px;
+      top: 530px;
+      width: 580px;
+      height: 580px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 200, 61, 0) 60%, rgba(255, 170, 50, 0.55) 70%, rgba(255, 140, 30, 0) 100%);
+    }
+    #s9-brk {
+      position: absolute;
+      left: 190px;
+      top: 470px;
+      width: 700px;
+      height: 700px;
+    }
+    #s9-slow {
+      top: 1200px;
+      font-size: 120px;
+    }
+  </style>
+  <div id="root" data-composition-id="s9" data-width="1080" data-height="1920">
+    <div id="s9-A" class="full">
+      <div id="s9-tf" class="frame"><img id="s9-timg" class="ph" src="assets/img/IMG13.jpg" alt="" /><div id="s9-dim" class="full"></div><div class="credit">NASA • TRANSIT OF VENUS 2012</div></div>
+      <div id="s9-q"></div>
+      <svg width="0" height="0" style="position: absolute"><path id="s9-qpath" d="M90 190 C90 60 410 40 410 200 C410 320 250 330 250 450 L250 520" /></svg>
+      <div id="s9-t1" class="big ctr">SCIENTISTS STILL</div>
+      <div id="s9-t2" class="big ctr gold">DON'T KNOW WHY</div>
+      <div id="s9-p1" class="panel">
+        <svg viewBox="0 0 64 64"><circle cx="28" cy="28" r="18" fill="none" stroke="#ffc83d" stroke-width="5" /><path d="M41 41l15 15" stroke="#ffc83d" stroke-width="6" stroke-linecap="round" /></svg>
+        <span>UNSOLVED <em>MYSTERY</em></span>
+      </div>
+    </div>
+    <div id="s9-B" class="full">
+      <div id="s9-wb" class="wrap">
+        <video id="s9-vb" class="clip vid" src="assets/video/AI6.mp4" data-start="3.34" data-duration="2.96" data-media-start="0.4" data-playback-rate="0.6" data-track-index="0" muted playsinline></video>
+        <div class="shade"></div>
+      </div>
+      <div id="s9-c1" class="s9-card"><div class="h">THEORY 1</div><div class="b">GIANT <span class="org">IMPACT</span></div></div>
+      <div id="s9-boom" class="big ctr org">BOOM!</div>
+    </div>
+    <div id="s9-C" class="full">
+      <div id="s9-wc" class="wrap"><video id="s9-vc" class="clip vid" src="assets/video/F1b.mp4" data-start="6.3" data-duration="1.62" data-media-start="0.6" data-track-index="1" muted playsinline></video></div>
+      <div id="s9-ff" class="frame ghost"></div>
+      <div id="s9-c2" class="s9-card"><div class="h">THEORY 2</div><div class="b">THICK <span class="gold">ATMOSPHERE</span></div></div>
+      <div id="s9-real"><span class="pill real"><b>REAL</b> • NASA SDO 2012</span></div>
+    </div>
+    <div id="s9-D" class="full">
+      <div id="s9-atm"></div>
+      <div id="s9-globe" class="globe"></div>
+      <svg id="s9-brk" viewBox="0 0 700 700" fill="none" stroke="#ff3b2f" stroke-width="14" stroke-linecap="round" class="glw">
+        <path d="M120 200 A280 280 0 0 1 350 70" /><polygon points="350,40 350,100 400,70" fill="#ff3b2f" stroke="none" />
+        <path d="M580 500 A280 280 0 0 1 350 630" /><polygon points="350,660 350,600 300,630" fill="#ff3b2f" stroke="none" />
+      </svg>
+      <div id="s9-slow" class="big ctr">BRAKING <span class="redt">THE SPIN</span></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const O = 92.08;
+      const T = (g) => g - O;
+      const tl = gsap.timeline({ paused: true });
+      gsap.set(["#s9-B", "#s9-C", "#s9-D", "#s9-t2", "#s9-p1", "#s9-c1", "#s9-boom", "#s9-c2", "#s9-real", "#s9-ff", "#s9-slow"], { opacity: 0 });
+      tl.set(["#s9-B", "#s9-C", "#s9-D", "#s9-t2", "#s9-p1", "#s9-c1", "#s9-boom", "#s9-c2", "#s9-real", "#s9-ff", "#s9-slow"], { opacity: 0 }, 0);
+      // A: particles converge into "?"
+      FX.popUp(tl, "#s9-tf", 0);
+      FX.kb(tl, "#s9-timg", 0, 3.34, 0, 0);
+      const qp = document.getElementById("s9-qpath");
+      const box = document.getElementById("s9-q");
+      const L = qp.getTotalLength();
+      const r = FX.rng(9);
+      const pts = [];
+      for (let i = 0; i < 60; i++) {
+        const p = qp.getPointAtLength((i / 59) * L);
+        const d = document.createElement("div");
+        d.className = "s9-pt";
+        d.style.left = `${p.x}px`;
+        d.style.top = `${p.y}px`;
+        box.appendChild(d);
+        pts.push(d);
+        tl.fromTo(d, { x: (r() - 0.5) * 1100, y: (r() - 0.5) * 1300, opacity: 0, scale: 0.4 }, { x: 0, y: 0, opacity: 1, scale: 1, duration: 0.9, ease: "power3.out" }, 0.05 + r() * 0.3);
+      }
+      for (let i = 0; i < 8; i++) {
+        const d = document.createElement("div");
+        d.className = "s9-pt";
+        const a = (i / 8) * Math.PI * 2;
+        d.style.left = `${250 + Math.cos(a) * 18}px`;
+        d.style.top = `${640 + Math.sin(a) * 18}px`;
+        d.style.width = d.style.height = "22px";
+        box.appendChild(d);
+        tl.fromTo(d, { opacity: 0, scale: 0 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 1.0);
+      }
+      tl.fromTo("#s9-q", { scale: 1 }, { scale: 1.06, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 3 }, 1.3);
+      FX.kinetic(tl, document.getElementById("s9-t1"), T(92.2), { stagger: 0.02 });
+      FX.pop(tl, "#s9-t2", T(93.4), 0.3);
+      FX.chroma(tl, "#s9-t2", T(93.4));
+      FX.slideIn(tl, "#s9-p1", T(94.26));
+      // leak to B: AI6 giant impact (60% slow-mo)
+      tl.to("#s9-A", { opacity: 0, duration: 0.15 }, T(95.34));
+      tl.set("#s9-B", { opacity: 1 }, T(95.42));
+      FX.push(tl, "#s9-vb", T(95.42), 2.96, 1.08);
+      FX.slideIn(tl, "#s9-c1", T(95.5));
+      FX.slam(tl, "#s9-boom", T(97.38));
+      tl.fromTo("#s9-wb", { x: -10, y: 8 }, { x: 10, y: -8, duration: 0.04, ease: "none", yoyo: true, repeat: 9 }, T(97.38));
+      tl.set("#s9-wb", { x: 0, y: 0 }, T(97.8));
+      // whip to C: real SDO footage + theory 2
+      tl.to("#s9-B", { x: -1300, filter: "blur(30px)", duration: 0.2, ease: "power3.in" }, T(98.38) - 0.2);
+      tl.set("#s9-B", { opacity: 0 }, T(98.38));
+      tl.set(["#s9-C", "#s9-ff"], { opacity: 1 }, T(98.38));
+      tl.fromTo("#s9-C", { x: 1300, filter: "blur(30px)" }, { x: 0, filter: "blur(0px)", duration: 0.22, ease: "power3.out" }, T(98.38));
+      FX.push(tl, "#s9-vc", T(98.38), 1.62, 1.06);
+      FX.slideIn(tl, "#s9-c2", T(99.1));
+      FX.slideIn(tl, "#s9-real", T(98.6), 140);
+      // zoom-through to D: atmosphere brakes the spin
+      tl.to("#s9-C", { scale: 2.2, opacity: 0, filter: "blur(14px)", duration: 0.2, ease: "power3.in" }, T(100.0) - 0.2);
+      tl.set("#s9-D", { opacity: 1 }, T(100.0));
+      tl.fromTo("#s9-D", { scale: 0.5, filter: "blur(14px)" }, { scale: 1, filter: "blur(0px)", duration: 0.26, ease: "power3.out" }, T(100.0));
+      tl.fromTo("#s9-globe", { backgroundPosition: "0px 0px" }, { backgroundPosition: "-160px 0px", duration: 1.26, ease: "power3.out" }, T(100.0));
+      tl.fromTo("#s9-atm", { scale: 0.9, opacity: 0.6 }, { scale: 1.06, opacity: 1, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 3 }, T(100.0));
+      tl.fromTo("#s9-brk", { rotation: 30 }, { rotation: 0, svgOrigin: "350 350", duration: 0.6, ease: "power4.out" }, T(100.2));
+      FX.pop(tl, "#s9-slow", T(100.86), 0.26);
+      window.__timelines["s9"] = tl;
+    })();
+  </script>
+</template>

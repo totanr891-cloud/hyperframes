@@ -1,0 +1,210 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    #s5-th {
+      position: absolute;
+      left: 70px;
+      top: 330px;
+      width: 200px;
+      height: 900px;
+    }
+    #s5-lab {
+      left: 300px;
+      top: 470px;
+      font-size: 84px;
+    }
+    #s5-n {
+      left: 280px;
+      top: 590px;
+      font-size: 300px;
+    }
+    #s5-n small {
+      font-size: 150px;
+    }
+    #s5-p1 {
+      left: 230px;
+    }
+    #s5-heat {
+      background: radial-gradient(90% 60% at 50% 80%, rgba(255, 80, 0, 0.35), rgba(255, 80, 0, 0) 70%);
+      mix-blend-mode: screen;
+    }
+    #s5-lf {
+      left: 150px;
+      top: 180px;
+      width: 780px;
+      height: 900px;
+    }
+    #s5-ld1 {
+      top: 1130px;
+      font-size: 130px;
+    }
+    #s5-ld2 {
+      top: 1270px;
+      font-size: 130px;
+    }
+    #s5-mimg {
+      object-position: 50% 85%;
+    }
+    #s5-mf {
+      left: 60px;
+      top: 330px;
+      width: 960px;
+      height: 590px;
+    }
+    #s5-close {
+      left: 60px;
+      top: 210px;
+    }
+    #s5-vs {
+      left: 300px;
+      top: 570px;
+      width: 140px;
+      height: 140px;
+      font-size: 66px;
+    }
+    #s5-cnh {
+      top: 1080px;
+      font-size: 140px;
+    }
+    #s5-p2 {
+      left: 210px;
+      top: 1270px;
+    }
+    #s5-pf {
+      left: 110px;
+      top: 170px;
+      width: 860px;
+      height: 600px;
+    }
+    #s5-gh {
+      position: absolute;
+      left: 40px;
+      top: 800px;
+      width: 1000px;
+      height: 560px;
+    }
+    #s5-p3 {
+      left: 230px;
+      top: 1390px;
+    }
+  </style>
+  <div id="root" data-composition-id="s5" data-width="1080" data-height="1920">
+    <div id="s5-A" class="full">
+      <div id="s5-wa" class="wrap">
+        <video id="s5-va" class="clip vid" src="assets/video/AI3.mp4" data-start="0" data-duration="3.36" data-media-start="0.4" data-track-index="0" muted playsinline></video>
+        <div id="s5-heat" class="full"></div>
+        <div class="shade"></div>
+      </div>
+      <svg id="s5-th" viewBox="0 0 200 900">
+        <rect x="60" y="20" width="80" height="720" rx="40" fill="rgba(10,10,16,0.6)" stroke="#fff" stroke-width="8" />
+        <rect id="s5-merc" x="78" y="60" width="44" height="680" rx="22" fill="#ff3b2f" class="glw" />
+        <circle cx="100" cy="800" r="86" fill="#ff3b2f" stroke="#fff" stroke-width="8" class="glw" />
+        <g stroke="#fff" stroke-width="5"><line x1="150" y1="120" x2="180" y2="120" /><line x1="150" y1="260" x2="180" y2="260" /><line x1="150" y1="400" x2="180" y2="400" /><line x1="150" y1="540" x2="180" y2="540" /></g>
+      </svg>
+      <div id="s5-lab" class="big">SURFACE</div>
+      <div id="s5-n" class="big gold"><span id="s5-c">0</span><small>°C</small></div>
+      <div id="s5-p1" class="panel">
+        <svg viewBox="0 0 64 64"><path d="M32 4c4 12 16 18 16 34a16 16 0 0 1-32 0c0-8 4-12 8-16 0 6 2 10 6 12-2-12 2-22 2-30z" fill="#ff7a1a" /></svg>
+        <span>HOTTER THAN <em>AN OVEN</em></span>
+      </div>
+    </div>
+    <div id="s5-B" class="full">
+      <div id="s5-lf" class="frame"><img id="s5-limg" class="ph" src="assets/img/IMG14.jpg" alt="" /><div class="credit">MOLTEN METAL</div></div>
+      <div id="s5-ld1" class="big ctr">LEAD MELTS</div>
+      <div id="s5-ld2" class="big ctr org">AT 327°C</div>
+    </div>
+    <div id="s5-C" class="full">
+      <div id="s5-mf" class="frame"><img id="s5-mimg" class="ph" src="assets/img/IMG18.jpg" alt="" /></div>
+      <div id="s5-close" class="pill gold">☀ CLOSER TO SUN</div>
+      <div id="s5-vs" class="vs">VS</div>
+      <div id="s5-cnh" class="big ctr">CLOSER <span class="org">≠</span> HOTTER</div>
+      <div id="s5-p2" class="panel">
+        <svg viewBox="0 0 64 64"><path d="M32 4c4 12 16 18 16 34a16 16 0 0 1-32 0c0-8 4-12 8-16 0 6 2 10 6 12-2-12 2-22 2-30z" fill="#ff3b2f" /></svg>
+        <span><em>VENUS</em> = HOTTEST PLANET</span>
+      </div>
+    </div>
+    <div id="s5-D" class="full">
+      <div id="s5-pf" class="frame"><img id="s5-pimg" class="ph" src="assets/img/IMG08.jpg" alt="" /><div class="credit" style="border-color: #3dffa0"><b style="color: #3dffa0">REAL</b> • NASA PARKER PROBE</div></div>
+      <svg id="s5-gh" viewBox="0 0 1000 560">
+        <defs>
+          <marker id="s5-ay" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#ffd36a" /></marker>
+          <marker id="s5-ar" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#ff3b2f" /></marker>
+        </defs>
+        <path d="M-40 560 Q500 380 1040 560 Z" fill="#7a3d12" />
+        <path id="s5-co2" d="M-40 430 Q500 70 1040 430" fill="none" stroke="rgba(255,150,40,0.55)" stroke-width="80" />
+        <text id="s5-co2t" x="110" y="330" text-anchor="middle" font-family="Anton" font-size="80" fill="#ffc83d">CO₂</text>
+        <g stroke="#ffd36a" stroke-width="9" marker-end="url(#s5-ay)" fill="none">
+          <path class="s5-sr" d="M200 0 L300 430" /><path class="s5-sr" d="M500 0 L500 400" /><path class="s5-sr" d="M800 0 L700 430" />
+        </g>
+        <g stroke="#ff3b2f" stroke-width="8" fill="none" marker-end="url(#s5-ar)">
+          <path class="s5-hr" d="M320 440 q-20 -40 0 -80 q20 -40 0 -80 L260 200 q-20 40 0 80" />
+          <path class="s5-hr" d="M520 410 q-20 -40 0 -80 q20 -40 0 -80 L520 200 L580 320" />
+          <path class="s5-hr" d="M720 440 q-20 -40 0 -80 q20 -40 0 -80 L760 200 q20 40 0 80" />
+        </g>
+      </svg>
+      <div id="s5-p3" class="panel">
+        <svg viewBox="0 0 64 64"><rect x="12" y="28" width="40" height="30" rx="6" fill="#ffc83d" /><path d="M20 28v-8a12 12 0 0 1 24 0v8" fill="none" stroke="#ffc83d" stroke-width="6" /></svg>
+        <span>HEAT <em>TRAPPED</em></span>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const O = 48.94;
+      const T = (g) => g - O;
+      const tl = gsap.timeline({ paused: true });
+      gsap.set(["#s5-B", "#s5-C", "#s5-D", "#s5-th", "#s5-lab", "#s5-n", "#s5-p1", "#s5-ld1", "#s5-ld2", "#s5-close", "#s5-vs", "#s5-cnh", "#s5-p2", "#s5-p3", "#s5-co2", "#s5-co2t", ".s5-sr", ".s5-hr"], { opacity: 0 });
+      tl.set(["#s5-B", "#s5-C", "#s5-D", "#s5-th", "#s5-lab", "#s5-n", "#s5-p1", "#s5-ld1", "#s5-ld2", "#s5-close", "#s5-vs", "#s5-cnh", "#s5-p2", "#s5-p3", "#s5-co2", "#s5-co2t", ".s5-sr", ".s5-hr"], { opacity: 0 }, 0);
+      // A: AI3 zoom-through in, then 100% -> 60% speed-ramp feel via push
+      tl.fromTo("#s5-wa", { scale: 1.5, filter: "blur(16px)" }, { scale: 1, filter: "blur(0px)", duration: 0.3, ease: "power3.out" }, 0);
+      FX.push(tl, "#s5-va", 0.3, 3.06, 1.08);
+      FX.popUp(tl, "#s5-th", 0.15);
+      tl.fromTo("#s5-merc", { scaleY: 0.05 }, { scaleY: 1, transformOrigin: "50% 100%", duration: T(50.1) - 0.3, ease: "power2.in" }, 0.3);
+      FX.slideIn(tl, "#s5-lab", 0.3, 120);
+      FX.num(tl, document.getElementById("s5-c"), 0, 465, T(50.1), 0.85);
+      tl.set("#s5-n", { opacity: 1 }, T(50.1) - 0.85);
+      FX.chroma(tl, "#s5-n", T(50.1));
+      tl.fromTo("#s5-heat", { opacity: 0.3 }, { opacity: 1, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 5 }, T(50.1));
+      FX.slideIn(tl, "#s5-p1", T(51.0));
+      // whip to B
+      tl.to("#s5-A", { x: -1300, filter: "blur(30px)", duration: 0.2, ease: "power3.in" }, T(52.3) - 0.2);
+      tl.set("#s5-A", { opacity: 0 }, T(52.3));
+      tl.set("#s5-B", { opacity: 1 }, T(52.3));
+      tl.fromTo("#s5-B", { x: 1300, filter: "blur(30px)" }, { x: 0, filter: "blur(0px)", duration: 0.22, ease: "power3.out" }, T(52.3));
+      FX.kb(tl, "#s5-limg", T(52.3), 2.3, -20, -30);
+      FX.kinetic(tl, document.getElementById("s5-ld1"), T(53.08));
+      FX.pop(tl, "#s5-ld2", T(53.52), 0.3);
+      FX.shake(tl, "#s5-ld2", T(53.68));
+      // leak to C
+      tl.to("#s5-B", { opacity: 0, duration: 0.15 }, T(54.52));
+      tl.set("#s5-C", { opacity: 1 }, T(54.6));
+      tl.fromTo("#s5-mf", { clipPath: "inset(0% 100% 0% 0% round 36px)" }, { clipPath: "inset(0% 0% 0% 0% round 36px)", duration: 0.5, ease: "power3.inOut" }, T(54.6));
+      FX.kb(tl, "#s5-mimg", T(54.6), 4.7, 0, 0);
+      FX.slideIn(tl, "#s5-close", T(55.08));
+      FX.pop(tl, "#s5-vs", T(55.9), 0.3);
+      tl.fromTo("#s5-vs", { boxShadow: "0 0 30px rgba(255,122,26,0.8)" }, { boxShadow: "0 0 80px rgba(255,122,26,1)", duration: 0.4, ease: "sine.inOut", yoyo: true, repeat: 6, immediateRender: false }, T(56.3));
+      FX.kinetic(tl, document.getElementById("s5-cnh"), T(56.36));
+      FX.slideIn(tl, "#s5-p2", T(58.24));
+      FX.shake(tl, "#s5-p2", T(58.72));
+      // glitch to D
+      tl.set("#s5-C", { opacity: 0 }, T(59.28));
+      tl.set("#s5-D", { opacity: 1 }, T(59.28));
+      FX.popUp(tl, "#s5-pf", T(59.28));
+      FX.kb(tl, "#s5-pimg", T(59.28), 4.32, 0, -20);
+      tl.set(".s5-sr", { opacity: 1 }, T(59.62));
+      FX.draw(tl, ".s5-sr", T(59.62), 0.5);
+            tl.fromTo("#s5-co2", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, T(60.26));
+      FX.pop(tl, "#s5-co2t", T(60.8), 0.3);
+      tl.set(".s5-hr", { opacity: 1 }, T(61.86));
+      FX.draw(tl, ".s5-hr", T(61.86), 0.8);
+      tl.fromTo("#s5-co2", { stroke: "rgba(255,150,40,0.55)" }, { stroke: "rgba(255,70,20,0.8)", duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, T(62.5));
+      FX.slideIn(tl, "#s5-p3", T(62.66));
+      tl.to("#s5-D", { scale: 2.2, opacity: 0, filter: "blur(14px)", duration: 0.2, ease: "power3.in" }, T(63.46));
+      window.__timelines["s5"] = tl;
+    })();
+  </script>
+</template>

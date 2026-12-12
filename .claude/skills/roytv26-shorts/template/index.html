@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/lib/gsap.min.js"></script>
+    <style>
+      @font-face {
+        font-family: "Anton";
+        src: url("assets/fonts/anton.woff2") format("woff2");
+        font-weight: 400;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Noto Sans Devanagari";
+        src: url("assets/fonts/devanagari-700.woff2") format("woff2");
+        font-weight: 700;
+        unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FF;
+      }
+      @font-face {
+        font-family: "Noto Sans Devanagari";
+        src: url("assets/fonts/devanagari-latin-700.woff2") format("woff2");
+        font-weight: 700;
+        unicode-range: U+0000-00FF;
+      }
+      :root {
+        --org: #ff7a1a;
+        --gold: #ffc83d;
+        --red: #ff3b2f;
+        --ink: #ffffff;
+        --glass: rgba(10, 12, 22, 0.66);
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #070b14;
+      }
+      #root {
+        width: 100%;
+        height: 100%;
+        position: relative;
+        overflow: hidden;
+        font-family: "Montserrat", "Inter", sans-serif;
+        color: var(--ink);
+        background: #070b14;
+      }
+      .full {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1080px;
+        height: 1920px;
+      }
+      .wrap {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+      }
+      .vid {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1080px;
+        height: 1920px;
+        object-fit: cover;
+      }
+      .shade {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1080px;
+        height: 1920px;
+        background: linear-gradient(
+          rgba(0, 0, 0, 0.55) 0%,
+          rgba(0, 0, 0, 0) 26%,
+          rgba(0, 0, 0, 0) 60%,
+          rgba(0, 0, 0, 0.6) 100%
+        );
+      }
+      /* photo frame: radius 36, glowing orange 6px border, 18px glow, drop shadow */
+      .frame {
+        position: absolute;
+        border-radius: 36px;
+        border: 6px solid var(--org);
+        box-shadow:
+          0 0 18px rgba(255, 122, 26, 0.95),
+          0 0 46px rgba(255, 122, 26, 0.35),
+          0 40px 80px rgba(0, 0, 0, 0.7);
+        overflow: hidden;
+        background: #000;
+      }
+      .frame .ph {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .frame.ghost {
+        background: transparent;
+      }
+      .credit {
+        position: absolute;
+        left: 50%;
+        bottom: 20px;
+        transform: translateX(-50%);
+        padding: 7px 20px;
+        border: 2px solid var(--gold);
+        border-radius: 999px;
+        background: rgba(7, 11, 20, 0.78);
+        font: 700 28px "Montserrat", sans-serif;
+        letter-spacing: 0.04em;
+        white-space: nowrap;
+        color: #fff;
+      }
+      .pill {
+        position: absolute;
+        display: inline-block;
+        padding: 12px 30px;
+        border: 3px solid var(--org);
+        border-radius: 999px;
+        background: rgba(10, 12, 22, 0.76);
+        font: 800 36px "Montserrat", sans-serif;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        white-space: nowrap;
+        box-shadow: 0 0 22px rgba(255, 122, 26, 0.5);
+      }
+      .pill.gold {
+        border-color: var(--gold);
+        box-shadow: 0 0 22px rgba(255, 200, 61, 0.5);
+      }
+      .pill.real {
+        border-color: #3dffa0;
+        box-shadow: 0 0 22px rgba(61, 255, 160, 0.55);
+      }
+      .pill.real b {
+        color: #3dffa0;
+      }
+      .big {
+        position: absolute;
+        font-family: "Anton", "Bebas Neue", "Montserrat", sans-serif;
+        font-weight: 400;
+        text-transform: uppercase;
+        line-height: 1;
+        letter-spacing: 0.01em;
+        white-space: nowrap;
+        text-shadow:
+          0 6px 30px rgba(0, 0, 0, 0.75),
+          0 0 2px rgba(0, 0, 0, 0.9);
+      }
+      .ctr {
+        left: 0;
+        width: 1080px;
+        text-align: center;
+      }
+      .gold {
+        color: var(--gold);
+        text-shadow:
+          0 0 28px rgba(255, 200, 61, 0.7),
+          0 6px 30px rgba(0, 0, 0, 0.75);
+      }
+      .org {
+        color: var(--org);
+        text-shadow:
+          0 0 28px rgba(255, 122, 26, 0.8),
+          0 6px 30px rgba(0, 0, 0, 0.75);
+      }
+      .redt {
+        color: #ff4b2b;
+        text-shadow:
+          0 0 26px rgba(255, 60, 40, 0.85),
+          0 6px 30px rgba(0, 0, 0, 0.75);
+      }
+      .hin {
+        font-family: "Noto Sans Devanagari", sans-serif;
+        font-weight: 700;
+        text-transform: none;
+        letter-spacing: 0;
+      }
+      .ch {
+        display: inline-block;
+      }
+      .shine {
+        position: relative;
+        display: inline-block;
+        overflow: hidden;
+      }
+      .shine > .sw {
+        position: absolute;
+        top: -20%;
+        left: -40%;
+        width: 30%;
+        height: 140%;
+        background: linear-gradient(
+          100deg,
+          rgba(255, 255, 255, 0) 0%,
+          rgba(255, 255, 255, 0.85) 50%,
+          rgba(255, 255, 255, 0) 100%
+        );
+        mix-blend-mode: overlay;
+        transform: skewX(-18deg);
+      }
+      /* glass side panel, 1px gold border, icon + 2-4 words */
+      .panel {
+        position: absolute;
+        left: 70px;
+        top: 1380px;
+        height: 132px;
+        padding: 0 40px 0 30px;
+        border-radius: 28px;
+        background: var(--glass);
+        border: 1px solid var(--gold);
+        backdrop-filter: blur(14px);
+        box-shadow:
+          0 18px 50px rgba(0, 0, 0, 0.55),
+          0 0 18px rgba(255, 200, 61, 0.18);
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        font: 800 42px "Montserrat", sans-serif;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        white-space: nowrap;
+      }
+      .panel svg {
+        width: 74px;
+        height: 74px;
+        flex: none;
+      }
+      .panel em {
+        font-style: normal;
+        color: var(--gold);
+      }
+      /* lower-third with red/gold bar */
+      .lt {
+        position: absolute;
+        left: 70px;
+        padding: 16px 36px 16px 44px;
+        background: rgba(8, 10, 18, 0.82);
+        font: 800 40px "Montserrat", sans-serif;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        white-space: nowrap;
+        border-radius: 8px 18px 18px 8px;
+        overflow: hidden;
+      }
+      .lt::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 14px;
+        background: linear-gradient(var(--gold), #e8261a);
+      }
+      .lt small {
+        display: block;
+        font: 700 26px "Montserrat", sans-serif;
+        color: var(--gold);
+        letter-spacing: 0.12em;
+        margin-top: 4px;
+      }
+      .ring {
+        position: absolute;
+        border-radius: 50%;
+        border: 6px solid var(--gold);
+        box-shadow:
+          0 0 30px rgba(255, 200, 61, 0.85),
+          inset 0 0 24px rgba(255, 200, 61, 0.45);
+      }
+      .vs {
+        position: absolute;
+        width: 170px;
+        height: 170px;
+        border-radius: 50%;
+        background: radial-gradient(circle, #ffd36a 0%, #ff7a1a 55%, #b8360a 100%);
+        box-shadow:
+          0 0 40px rgba(255, 122, 26, 0.95),
+          0 0 90px rgba(255, 122, 26, 0.5);
+        font: 400 84px "Anton", sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        text-shadow: 0 3px 10px rgba(0, 0, 0, 0.5);
+      }
+      .globe {
+        position: absolute;
+        border-radius: 50%;
+        background-image: url("assets/img/venus_tex.jpg");
+        background-repeat: repeat-x;
+        box-shadow:
+          inset -40px -26px 70px rgba(0, 0, 0, 0.8),
+          inset 14px 10px 30px rgba(255, 240, 200, 0.35),
+          0 0 40px rgba(255, 160, 40, 0.65),
+          0 0 110px rgba(255, 122, 26, 0.3);
+      }
+      svg.ov {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: visible;
+      }
+      .glw {
+        filter: drop-shadow(0 0 10px rgba(255, 190, 50, 0.95));
+      }
+    </style>
+    <script>
+      // Shared motion helpers. Deterministic; every tween is placed at an absolute time.
+      window.FX = {
+        rng(seed) {
+          let a = seed >>> 0;
+          return function () {
+            a |= 0;
+            a = (a + 0x6d2b79f5) | 0;
+            let t = Math.imul(a ^ (a >>> 15), 1 | a);
+            t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+            return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+          };
+        },
+        reps(d, c) {
+          return Math.max(0, Math.floor(d / c) - 1);
+        },
+        hide(tl, sel) {
+          tl.set(sel, { opacity: 0 }, 0);
+        },
+        pop(tl, sel, t, d = 0.34) {
+          tl.fromTo(
+            sel,
+            { opacity: 0, scale: 1.25 },
+            { opacity: 1, scale: 1, duration: d, ease: "back.out(2)" },
+            t,
+          );
+        },
+        popUp(tl, sel, t, d = 0.38) {
+          tl.fromTo(
+            sel,
+            { opacity: 0, scale: 0.85 },
+            { opacity: 1, scale: 1, duration: d, ease: "back.out(1.7)" },
+            t,
+          );
+        },
+        out(tl, sel, t, d = 0.22) {
+          tl.to(sel, { opacity: 0, duration: d, ease: "power2.in" }, t);
+        },
+        fade(tl, sel, t, d = 0.3) {
+          tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: d, ease: "power2.out" }, t);
+        },
+        slideIn(tl, sel, t, x = -140) {
+          tl.fromTo(
+            sel,
+            { opacity: 0, x: x, filter: "blur(12px)" },
+            { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.42, ease: "power4.out" },
+            t,
+          );
+        },
+        rise(tl, sel, t, y = 70) {
+          tl.fromTo(
+            sel,
+            { opacity: 0, y: y, filter: "blur(10px)" },
+            { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.42, ease: "power4.out" },
+            t,
+          );
+        },
+        wipe(tl, sel, t, d = 0.5) {
+          tl.fromTo(
+            sel,
+            { opacity: 1, clipPath: "inset(0% 100% 0% 0%)" },
+            { clipPath: "inset(0% 0% 0% 0%)", duration: d, ease: "power3.inOut" },
+            t,
+          );
+        },
+        // 3-4px shake for 6 frames
+        shake(tl, sel, t) {
+          tl.fromTo(
+            sel,
+            { x: -4, y: 3 },
+            { x: 4, y: -3, duration: 0.033, ease: "none", yoyo: true, repeat: 5 },
+            t,
+          );
+          tl.set(sel, { x: 0, y: 0 }, t + 0.2);
+        },
+        slam(tl, sel, t) {
+          tl.fromTo(
+            sel,
+            { opacity: 0, scale: 1.9 },
+            { opacity: 1, scale: 1, duration: 0.22, ease: "power4.in" },
+            t - 0.22,
+          );
+          FX.shake(tl, sel, t);
+        },
+        chroma(tl, sel, t) {
+          tl.fromTo(
+            sel,
+            { textShadow: "-8px 0 rgba(255,0,80,0.9), 8px 0 rgba(0,240,255,0.9)" },
+            {
+              textShadow: "0px 0 rgba(255,0,80,0), 0px 0 rgba(0,240,255,0)",
+              duration: 0.2,
+              ease: "steps(4)",
+              clearProps: "textShadow",
+            },
+            t,
+          );
+        },
+        sweep(tl, sel, t, d = 0.7) {
+          tl.fromTo(sel, { left: "-40%" }, { left: "120%", duration: d, ease: "power2.inOut" }, t);
+        },
+        split(el) {
+          const txt = el.textContent;
+          el.textContent = "";
+          const out = [];
+          for (const c of txt) {
+            const s = document.createElement("span");
+            s.className = "ch";
+            s.textContent = c === " " ? "\u00a0" : c;
+            el.appendChild(s);
+            out.push(s);
+          }
+          return out;
+        },
+        // per-letter slide-up with blur
+        kinetic(tl, el, t, opts = {}) {
+          const chars = FX.split(el);
+          tl.set(el, { opacity: 1 }, t);
+          tl.fromTo(
+            chars,
+            { opacity: 0, y: opts.y ?? 90, filter: "blur(10px)" },
+            {
+              opacity: 1,
+              y: 0,
+              filter: "blur(0px)",
+              duration: 0.42,
+              ease: "power4.out",
+              stagger: opts.stagger ?? 0.028,
+            },
+            t,
+          );
+          return chars;
+        },
+        // Ken Burns 1.0 -> 1.12 with pan on a photo
+        kb(tl, sel, t, d, px = -30, py = -20) {
+          tl.fromTo(
+            sel,
+            { scale: 1, x: 0, y: 0 },
+            { scale: 1.12, x: px, y: py, duration: d, ease: "none" },
+            t,
+          );
+        },
+        // push-in on full-bleed footage wrappers 1.00 -> 1.08
+        push(tl, sel, t, d, to = 1.08) {
+          tl.fromTo(sel, { scale: 1 }, { scale: to, duration: d, ease: "none" }, t);
+        },
+        draw(tl, sel, t, d = 0.5) {
+          document.querySelectorAll(sel).forEach((p) => {
+            const L = p.getTotalLength ? p.getTotalLength() : 1000;
+            tl.fromTo(
+              p,
+              { strokeDasharray: L, strokeDashoffset: L, opacity: 1 },
+              { strokeDashoffset: 0, duration: d, ease: "power2.inOut" },
+              t,
+            );
+          });
+        },
+        // count-up that LANDS on the spoken word at tLand, then glow + shake
+        num(tl, el, from, to, tLand, d, fmt = (v) => Math.round(v)) {
+          const o = { v: from };
+          tl.set(el, { opacity: 1 }, tLand - d);
+          tl.fromTo(
+            o,
+            { v: from },
+            {
+              v: to,
+              duration: d,
+              ease: "power3.out",
+              immediateRender: false,
+              onUpdate: () => {
+                el.textContent = fmt(o.v);
+              },
+            },
+            tLand - d,
+          );
+          tl.fromTo(
+            el,
+            { scale: 1.25 },
+            { scale: 1, duration: 0.3, ease: "back.out(2.4)" },
+            tLand,
+          );
+          FX.shake(tl, el, tLand);
+        },
+        // star-field particles helper
+        stars(box, n, seed, w = 1080, h = 1920, cls = "star") {
+          const r = FX.rng(seed);
+          const out = [];
+          for (let i = 0; i < n; i++) {
+            const d = document.createElement("div");
+            d.className = cls;
+            const s = 1 + r() * 3;
+            d.style.cssText = `left:${r() * w}px;top:${r() * h}px;width:${s}px;height:${s}px;opacity:${0.3 + r() * 0.7}`;
+            box.appendChild(d);
+            out.push(d);
+          }
+          return out;
+        },
+      };
+    </script>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="115"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="bg" data-composition-id="bg" data-composition-src="compositions/bg.html" data-start="0" data-duration="115" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 1"></div>
+      <div id="s1" data-composition-id="s1" data-composition-src="compositions/s1.html" data-start="0" data-duration="13.22" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 2"></div>
+      <div id="s2" data-composition-id="s2" data-composition-src="compositions/s2.html" data-start="13.22" data-duration="10.72" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 2"></div>
+      <div id="s3" data-composition-id="s3" data-composition-src="compositions/s3.html" data-start="23.94" data-duration="12.06" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 2"></div>
+      <div id="s4" data-composition-id="s4" data-composition-src="compositions/s4.html" data-start="36" data-duration="12.94" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 2"></div>
+      <div id="s5" data-composition-id="s5" data-composition-src="compositions/s5.html" data-start="48.94" data-duration="14.66" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 2"></div>
+      <div id="s6" data-composition-id="s6" data-composition-src="compositions/s6.html" data-start="63.6" data-duration="9.9" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 2"></div>
+      <div id="s7" data-composition-id="s7" data-composition-src="compositions/s7.html" data-start="73.5" data-duration="8.24" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 2"></div>
+      <div id="s8" data-composition-id="s8" data-composition-src="compositions/s8.html" data-start="81.74" data-duration="10.34" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 2"></div>
+      <div id="s9" data-composition-id="s9" data-composition-src="compositions/s9.html" data-start="92.08" data-duration="9.18" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 2"></div>
+      <div id="s10" data-composition-id="s10" data-composition-src="compositions/s10.html" data-start="101.26" data-duration="13.74" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 2"></div>
+      <div id="top" data-composition-id="top" data-composition-src="compositions/top.html" data-start="0" data-duration="115" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 3"></div>
+      <audio id="vo" class="clip" src="assets/vo.mp3" data-start="0" data-duration="113.53" data-track-index="3" data-volume="1"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

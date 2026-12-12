@@ -1,0 +1,144 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    #top-vig {
+      background: radial-gradient(120% 85% at 50% 48%, transparent 55%, rgba(0, 0, 0, 0.3) 82%, rgba(0, 0, 0, 0.58) 100%);
+    }
+    #top-grain {
+      position: absolute;
+      left: -200px;
+      top: -200px;
+      width: 1480px;
+      height: 2320px;
+      background-image: url("assets/img/grain.png");
+      background-size: 512px 512px;
+      opacity: 0.04;
+      mix-blend-mode: overlay;
+    }
+    .top-leak {
+      position: absolute;
+      width: 1500px;
+      height: 1500px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 220, 160, 0.95) 0%, rgba(255, 122, 26, 0.75) 25%, rgba(255, 70, 0, 0.35) 50%, rgba(255, 60, 0, 0) 70%);
+      mix-blend-mode: screen;
+    }
+    #top-flash {
+      background: #fff;
+    }
+    .top-gbar {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      mix-blend-mode: screen;
+    }
+    #top-warp {
+      position: absolute;
+      left: 540px;
+      top: 960px;
+      width: 0;
+      height: 0;
+    }
+    .top-streak {
+      position: absolute;
+      left: 0;
+      top: 0;
+      height: 3px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 235, 200, 0.95));
+      transform-origin: 0 50%;
+    }
+    #top-mark {
+      position: absolute;
+      right: 64px;
+      top: 104px;
+      font: 800 34px "Montserrat", sans-serif;
+      letter-spacing: 0.04em;
+      color: #fff;
+      opacity: 0.45;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.75);
+      white-space: nowrap;
+    }
+  </style>
+  <div id="root" data-composition-id="top" data-width="1080" data-height="1920">
+    <div id="top-warp"></div>
+    <div id="top-leaks"></div>
+    <div id="top-flash" class="full"></div>
+    <div id="top-glitch" class="full">
+      <div id="top-g1" class="top-gbar" style="top: 300px; height: 90px; background: rgba(0, 255, 255, 0.35)"></div>
+      <div id="top-g2" class="top-gbar" style="top: 820px; height: 40px; background: rgba(255, 0, 140, 0.4)"></div>
+      <div id="top-g3" class="top-gbar" style="top: 1260px; height: 140px; background: rgba(0, 255, 255, 0.25)"></div>
+      <div id="top-g4" class="top-gbar" style="top: 1610px; height: 30px; background: rgba(255, 0, 140, 0.45)"></div>
+    </div>
+    <div id="top-vig" class="full"></div>
+    <div id="top-grain"></div>
+    <div id="top-mark">Roy Tv 26</div>
+  </div>
+  <script>
+    (function () {
+      const D = 115;
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#top-grain", { x: 0, y: 0 }, { x: 173, y: 197, duration: 0.2, ease: "steps(5)", repeat: FX.reps(D, 0.2) }, 0);
+      // orange light-leak transitions
+      const leaks = [5.28, 13.22, 21.1, 32.9, 47.02, 54.6, 68.54, 77.32, 95.42, 101.26, 105.6];
+      const box = document.getElementById("top-leaks");
+      const corners = [
+        [-700, -700, 300, 200],
+        [300, 1100, -600, -300],
+        [400, -800, -700, 300],
+        [-800, 1000, 200, -400],
+      ];
+      leaks.forEach((t, i) => {
+        const d = document.createElement("div");
+        d.className = "top-leak";
+        box.appendChild(d);
+        const [x, y, dx, dy] = corners[i % 4];
+        tl.set(d, { opacity: 0, x: x, y: y }, 0);
+        tl.fromTo(d, { opacity: 0, x: x, y: y, scale: 0.7 }, { opacity: 0.9, x: x + dx * 0.5, y: y + dy * 0.5, scale: 1, duration: 0.16, ease: "power2.out", immediateRender: false }, t - 0.14);
+        tl.to(d, { opacity: 0, x: x + dx, y: y + dy, scale: 1.2, duration: 0.4, ease: "power2.in" }, t + 0.03);
+      });
+      // glitch slices (4 frames max)
+      tl.set("#top-glitch", { opacity: 0 }, 0);
+      const glitches = [9.24, 23.94, 43.38, 59.28, 71.18, 81.08, 81.4, 92.08];
+      glitches.forEach((t, i) => {
+        tl.set("#top-glitch", { opacity: 1 }, t);
+        tl.fromTo(["#top-g1", "#top-g2", "#top-g3", "#top-g4"], { x: i % 2 ? 60 : -80 }, { x: i % 2 ? -40 : 50, duration: 0.13, ease: "steps(4)", immediateRender: false }, t);
+        tl.set("#top-glitch", { opacity: 0 }, t + 0.133);
+      });
+      // star-streak warps
+      const warpBox = document.getElementById("top-warp");
+      const r = FX.rng(99);
+      const streaks = [];
+      for (let i = 0; i < 70; i++) {
+        const s = document.createElement("div");
+        s.className = "top-streak";
+        const a = r() * 360;
+        s.style.transform = `rotate(${a}deg) translateX(${60 + r() * 200}px)`;
+        s.style.width = `${300 + r() * 500}px`;
+        warpBox.appendChild(s);
+        streaks.push(s);
+      }
+      tl.set(warpBox, { opacity: 0 }, 0);
+      [11.9, 73.5, 81.74, 104.3].forEach((t) => {
+        tl.set(warpBox, { opacity: 1 }, t - 0.4);
+        tl.fromTo(streaks, { scaleX: 0.05, opacity: 0 }, { scaleX: 1.6, opacity: 1, duration: 0.4, ease: "power3.in", immediateRender: false }, t - 0.4);
+        tl.to(streaks, { opacity: 0, duration: 0.2, ease: "none" }, t);
+        tl.set(warpBox, { opacity: 0 }, t + 0.21);
+      });
+      // white flashes on impacts
+      tl.set("#top-flash", { opacity: 0 }, 0);
+      [11.9, 48.94, 81.74, 97.38, 104.3].forEach((t) => {
+        tl.to("#top-flash", { opacity: 0.85, duration: 0.03 }, t);
+        tl.to("#top-flash", { opacity: 0, duration: 0.3, ease: "power2.out" }, t + 0.03);
+      });
+      // watermark is visible on every frame
+      tl.set("#top-mark", { opacity: 0.45 }, 0);
+      window.__timelines["top"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,213 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    #s3-va {
+      filter: blur(8px) sepia(0.6) saturate(0.75) brightness(1.12) contrast(0.92);
+    }
+    #s3-haze {
+      background: radial-gradient(60% 40% at 55% 48%, rgba(255, 236, 196, 0.35), rgba(255, 220, 160, 0) 70%);
+      mix-blend-mode: screen;
+    }
+    #s3-tw {
+      top: 200px;
+      font-size: 170px;
+    }
+    #s3-arr {
+      position: absolute;
+      left: 90px;
+      top: 470px;
+      width: 900px;
+      height: 900px;
+    }
+    #s3-row {
+      position: absolute;
+      left: 110px;
+      top: 1150px;
+      width: 860px;
+      height: 200px;
+    }
+    .s3-pl {
+      position: absolute;
+      top: 0;
+      width: 180px;
+      text-align: center;
+      font: 800 26px "Montserrat", sans-serif;
+      letter-spacing: 0.08em;
+    }
+    .s3-dot {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 10px;
+      border-radius: 50%;
+    }
+    .s3-sp {
+      font: 400 54px "Anton", sans-serif;
+      line-height: 1;
+      margin-top: 4px;
+    }
+    #s3-back {
+      top: 1390px;
+      font-size: 110px;
+    }
+    #s3-ttl {
+      top: 200px;
+      font-size: 110px;
+    }
+    #s3-sky {
+      position: absolute;
+      left: 40px;
+      top: 380px;
+      width: 1000px;
+      height: 600px;
+    }
+    #s3-n {
+      top: 1000px;
+      font-size: 290px;
+    }
+    #s3-n small {
+      font-size: 120px;
+      color: #fff;
+      margin-left: 16px;
+    }
+    #s3-p1 {
+      left: 190px;
+    }
+    #s3-mf {
+      left: 110px;
+      top: 190px;
+      width: 860px;
+      height: 760px;
+    }
+    #s3-two {
+      position: absolute;
+      left: 140px;
+      top: 990px;
+      width: 800px;
+      height: 340px;
+    }
+    #s3-2 {
+      left: 0;
+      top: 0;
+      font-size: 330px;
+    }
+    .s3-sun {
+      position: absolute;
+      top: 60px;
+      width: 200px;
+      height: 200px;
+    }
+    #s3-p2 {
+      left: 150px;
+    }
+  </style>
+  <div id="root" data-composition-id="s3" data-width="1080" data-height="1920">
+    <div id="s3-A" class="full">
+      <div id="s3-wa" class="wrap">
+        <video id="s3-va" class="clip vid" src="assets/video/AI2.mp4" data-start="0" data-duration="4.28" data-media-start="0.3" data-track-index="0" muted playsinline></video>
+        <div id="s3-haze" class="full"></div>
+        <div class="shade"></div>
+      </div>
+      <div id="s3-tw" class="big ctr org">THE TWIST</div>
+      <svg id="s3-arr" viewBox="0 0 900 900">
+        <g id="s3-cw" class="glw">
+          <path id="s3-a1" d="M450 60 A390 390 0 0 1 840 450" fill="none" stroke="#ff3b2f" stroke-width="16" stroke-linecap="round" />
+          <polygon points="840,500 808,440 872,440" fill="#ff3b2f" />
+          <path id="s3-a2" d="M450 840 A390 390 0 0 1 60 450" fill="none" stroke="#ff3b2f" stroke-width="16" stroke-linecap="round" />
+          <polygon points="60,400 28,460 92,460" fill="#ff3b2f" />
+        </g>
+      </svg>
+      <div id="s3-row">
+        <div class="s3-pl" style="left: 0"><div class="s3-dot" style="background: radial-gradient(circle at 35% 35%, #e3ddd4, #8d877f)"></div>MERCURY<div class="s3-sp" style="color: #3dffa0">↺</div></div>
+        <div class="s3-pl" style="left: 227px"><div class="s3-dot" style="background: radial-gradient(circle at 35% 35%, #7fd0ff, #1f5fa8)"></div>EARTH<div class="s3-sp" style="color: #3dffa0">↺</div></div>
+        <div class="s3-pl" style="left: 454px"><div class="s3-dot" style="background: radial-gradient(circle at 35% 35%, #ff9a66, #a8381a)"></div>MARS<div class="s3-sp" style="color: #3dffa0">↺</div></div>
+        <div id="s3-vpl" class="s3-pl" style="left: 680px"><div class="s3-dot" style="background: radial-gradient(circle at 35% 35%, #fff0c8, #c98a2e); box-shadow: 0 0 30px rgba(255, 200, 61, 0.9)"></div><span class="gold">VENUS</span><div id="s3-vsp" class="s3-sp" style="color: #ff3b2f">↻</div></div>
+      </div>
+      <div id="s3-back" class="big ctr redt">SPINS BACKWARDS</div>
+    </div>
+    <div id="s3-B" class="full">
+      <div id="s3-ttl" class="big ctr">SUNRISE <span class="gold">→</span> SUNRISE</div>
+      <svg id="s3-sky" viewBox="0 0 1000 600">
+        <defs>
+          <linearGradient id="s3-hz" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ff7a1a" stop-opacity="0" /><stop offset="1" stop-color="#ff7a1a" stop-opacity="0.45" /></linearGradient>
+        </defs>
+        <rect x="0" y="300" width="1000" height="260" fill="url(#s3-hz)" />
+        <path id="s3-path" d="M80 560 A420 420 0 0 1 920 560" fill="none" stroke="rgba(255,200,61,0.5)" stroke-width="5" stroke-dasharray="14 14" />
+        <line x1="0" y1="560" x2="1000" y2="560" stroke="#ffc83d" stroke-width="6" class="glw" />
+        <circle id="s3-sun" cx="80" cy="560" r="52" fill="#ffd36a" class="glw" />
+        <g font-family="Montserrat" font-weight="800" font-size="30" fill="#fff" text-anchor="middle"><text x="80" y="600">RISE</text><text x="920" y="600">NEXT RISE</text></g>
+      </svg>
+      <div id="s3-n" class="big ctr gold"><span id="s3-c">0</span><small>DAYS</small></div>
+      <div id="s3-p1" class="panel">
+        <svg viewBox="0 0 64 64"><circle cx="32" cy="40" r="12" fill="#ffc83d" /><path d="M6 54h52M32 10v10M12 22l7 7M52 22l-7 7" stroke="#ffc83d" stroke-width="5" stroke-linecap="round" /></svg>
+        <span>1 SOLAR <em>DAY</em></span>
+      </div>
+    </div>
+    <div id="s3-C" class="full">
+      <div id="s3-mf" class="frame"><img id="s3-mimg" class="ph" src="assets/img/IMG11.jpg" alt="" /><div class="credit">VENUS • MORNING STAR</div></div>
+      <div id="s3-two">
+        <div id="s3-2" class="big gold">2</div>
+        <svg id="s3-s1" class="s3-sun" style="left: 260px" viewBox="0 0 200 200"><circle cx="100" cy="100" r="48" fill="#ffd36a" class="glw" /><g stroke="#ffc83d" stroke-width="10" stroke-linecap="round"><path d="M100 20v24M100 156v24M20 100h24M156 100h24M43 43l17 17M140 140l17 17M43 157l17-17M140 60l17-17" /></g></svg>
+        <svg id="s3-s2" class="s3-sun" style="left: 520px" viewBox="0 0 200 200"><circle cx="100" cy="100" r="48" fill="#ffd36a" class="glw" /><g stroke="#ffc83d" stroke-width="10" stroke-linecap="round"><path d="M100 20v24M100 156v24M20 100h24M156 100h24M43 43l17 17M140 140l17 17M43 157l17-17M140 60l17-17" /></g></svg>
+      </div>
+      <div id="s3-p2" class="panel">
+        <svg viewBox="0 0 64 64"><rect x="8" y="12" width="48" height="44" rx="6" fill="none" stroke="#ffc83d" stroke-width="5" /><path d="M8 24h48M20 6v12M44 6v12" stroke="#ffc83d" stroke-width="5" stroke-linecap="round" /></svg>
+        <span>SUNRISES <em>PER YEAR</em></span>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const O = 23.94;
+      const T = (g) => g - O;
+      const tl = gsap.timeline({ paused: true });
+      gsap.set(["#s3-B", "#s3-C", "#s3-tw", "#s3-arr", "#s3-row", "#s3-back", "#s3-ttl", "#s3-n", "#s3-p1", "#s3-two", "#s3-p2", "#s3-s1", "#s3-s2", "#s3-mf"], { opacity: 0 });
+      tl.set(["#s3-B", "#s3-C", "#s3-tw", "#s3-arr", "#s3-row", "#s3-back", "#s3-ttl", "#s3-n", "#s3-p1", "#s3-two", "#s3-p2", "#s3-s1", "#s3-s2", "#s3-mf"], { opacity: 0 }, 0);
+      // A: AI2 + twist
+      tl.fromTo("#s3-wa", { x: 60 }, { x: 0, duration: 0.13, ease: "steps(3)" }, 0);
+      FX.push(tl, "#s3-va", 0, 4.28, 1.08);
+      tl.set("#s3-tw", { opacity: 1 }, T(24.18));
+      tl.fromTo("#s3-tw", { scale: 1.25, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)", immediateRender: false }, T(24.18));
+      FX.chroma(tl, "#s3-tw", T(24.18));
+      FX.chroma(tl, "#s3-tw", T(25.0));
+      tl.set("#s3-row", { opacity: 1 }, T(26.12));
+      tl.fromTo("#s3-row .s3-pl", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out", stagger: 0.12 }, T(26.12));
+      tl.set("#s3-arr", { opacity: 1 }, T(27.02));
+      FX.draw(tl, "#s3-a1", T(27.02), 0.4);
+      FX.draw(tl, "#s3-a2", T(27.02), 0.4);
+      tl.fromTo("#s3-cw", { rotation: 0 }, { rotation: 60, svgOrigin: "450 450", duration: 1.2, ease: "power1.inOut" }, T(27.02));
+      tl.fromTo("#s3-vpl", { scale: 1 }, { scale: 1.2, duration: 0.2, ease: "back.out(3)", yoyo: true, repeat: 1 }, T(27.02));
+      FX.pop(tl, "#s3-back", T(27.02), 0.28);
+      FX.shake(tl, "#s3-back", T(27.3));
+      // whip to B
+      tl.to("#s3-A", { x: 1300, filter: "blur(30px)", duration: 0.2, ease: "power3.in" }, T(28.22) - 0.2);
+      tl.set("#s3-A", { opacity: 0 }, T(28.22));
+      tl.set("#s3-B", { opacity: 1 }, T(28.22));
+      tl.fromTo("#s3-B", { x: -1300, filter: "blur(30px)" }, { x: 0, filter: "blur(0px)", duration: 0.22, ease: "power3.out" }, T(28.22));
+      FX.kinetic(tl, document.getElementById("s3-ttl"), T(28.4));
+      const sun = { a: Math.PI };
+      tl.fromTo(sun, { a: Math.PI }, { a: 0, duration: T(31.12) - T(28.6), ease: "power1.inOut", onUpdate: () => { const s = document.getElementById("s3-sun"); s.setAttribute("cx", 500 + 420 * Math.cos(sun.a)); s.setAttribute("cy", 560 - 420 * Math.sin(sun.a)); } }, T(28.6));
+      FX.num(tl, document.getElementById("s3-c"), 0, 117, T(31.12), 1.6);
+      tl.set("#s3-n", { opacity: 1 }, T(31.12) - 1.6);
+      FX.chroma(tl, "#s3-n", T(31.12));
+      FX.slideIn(tl, "#s3-p1", T(31.9));
+      // leak to C
+      tl.to("#s3-B", { opacity: 0, duration: 0.15 }, T(32.84));
+      tl.set("#s3-C", { opacity: 1 }, T(32.9));
+      FX.popUp(tl, "#s3-mf", T(32.9));
+      FX.kb(tl, "#s3-mimg", T(32.9), 3.1, -30, -10);
+      tl.set("#s3-two", { opacity: 1 }, T(33.6));
+      FX.pop(tl, "#s3-2", T(33.88), 0.3);
+      FX.shake(tl, "#s3-2", T(34.0));
+      FX.popUp(tl, "#s3-s1", T(33.88));
+      FX.popUp(tl, "#s3-s2", T(34.42));
+      tl.fromTo(["#s3-s1", "#s3-s2"], { rotation: 0 }, { rotation: 45, duration: 1.4, ease: "none", immediateRender: false }, T(34.5));
+      FX.slideIn(tl, "#s3-p2", T(34.6));
+      tl.to("#s3-C", { scale: 2.2, opacity: 0, filter: "blur(14px)", duration: 0.2, ease: "power3.in" }, T(35.86));
+      window.__timelines["s3"] = tl;
+    })();
+  </script>
+</template>

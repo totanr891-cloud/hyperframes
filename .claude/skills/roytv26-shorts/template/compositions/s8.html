@@ -1,0 +1,169 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    #s8-ttl {
+      top: 180px;
+      font-size: 120px;
+    }
+    #s8-uv {
+      left: 250px;
+      top: 360px;
+      width: 580px;
+      height: 580px;
+      border-radius: 50%;
+    }
+    #s8-flow {
+      position: absolute;
+      left: 200px;
+      top: 310px;
+      width: 680px;
+      height: 680px;
+    }
+    .s8-row {
+      position: absolute;
+      left: 90px;
+      width: 900px;
+    }
+    .s8-lab {
+      font: 800 44px "Montserrat", sans-serif;
+      letter-spacing: 0.06em;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .s8-lab b {
+      font: 400 70px "Anton", sans-serif;
+      letter-spacing: 0.02em;
+    }
+    .s8-track {
+      height: 56px;
+      border-radius: 28px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 200, 61, 0.4);
+      overflow: hidden;
+    }
+    .s8-bar {
+      height: 100%;
+      border-radius: 28px;
+      transform-origin: 0 50%;
+    }
+    #s8-p1 {
+      left: 200px;
+    }
+    #s8-n {
+      top: 640px;
+      font-size: 290px;
+    }
+    #s8-n small {
+      display: block;
+      font-size: 120px;
+      color: #fff;
+    }
+    #s8-hur {
+      top: 1130px;
+      font-size: 120px;
+    }
+    #s8-streaks {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .s8-st {
+      position: absolute;
+      height: 4px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, rgba(255, 240, 200, 0), rgba(255, 240, 200, 0.9));
+    }
+    #s8-p2 {
+      left: 230px;
+    }
+  </style>
+  <div id="root" data-composition-id="s8" data-width="1080" data-height="1920">
+    <div id="s8-A" class="full">
+      <div id="s8-ttl" class="big ctr">THE <span class="gold">WEIRDEST</span> PART</div>
+      <div id="s8-uv" class="frame"><img id="s8-uimg" class="ph" src="assets/img/IMG02.jpg" alt="" /></div>
+      <svg id="s8-flow" viewBox="0 0 680 680" fill="none" stroke="#ffc83d" stroke-width="5" stroke-linecap="round" class="glw">
+        <path class="s8-f" d="M120 240 Q340 180 560 240" stroke-dasharray="40 30" />
+        <path class="s8-f" d="M80 330 Q340 280 600 330" stroke-dasharray="60 30" />
+        <path class="s8-f" d="M80 420 Q340 380 600 420" stroke-dasharray="40 30" />
+        <path class="s8-f" d="M120 510 Q340 480 560 510" stroke-dasharray="60 30" />
+      </svg>
+      <div class="s8-row" style="top: 1010px">
+        <div class="s8-lab"><span>SURFACE SPIN</span><b class="gold">243 DAYS</b></div>
+        <div class="s8-track"><div id="s8-b1" class="s8-bar" style="width: 100%; background: linear-gradient(90deg, #8a8fa8, #e9ecf5)"></div></div>
+      </div>
+      <div class="s8-row" style="top: 1180px">
+        <div class="s8-lab"><span class="gold">WIND LAP</span><b class="org"><span id="s8-c4">?</span> DAYS</b></div>
+        <div class="s8-track"><div id="s8-b2" class="s8-bar" style="width: 1.6%; min-width: 26px; background: linear-gradient(90deg, #ff7a1a, #ffc83d); box-shadow: 0 0 24px rgba(255, 200, 61, 0.9)"></div></div>
+      </div>
+      <div id="s8-p1" class="panel">
+        <svg viewBox="0 0 64 64"><path d="M6 24h34a8 8 0 1 0-8-8M6 36h46a8 8 0 1 1-8 8M6 48h22" fill="none" stroke="#ffc83d" stroke-width="5" stroke-linecap="round" /></svg>
+        <span><em>SUPER</em>-ROTATION</span>
+      </div>
+    </div>
+    <div id="s8-B" class="full">
+      <div id="s8-wb" class="wrap">
+        <video id="s8-vb" class="clip vid" src="assets/video/AI5.mp4" data-start="6.56" data-duration="3.78" data-media-start="2.7" data-playback-rate="0.6" data-track-index="0" muted playsinline></video>
+        <div class="shade"></div>
+      </div>
+      <div id="s8-streaks"></div>
+      <div id="s8-n" class="big ctr gold"><span id="s8-c">0</span><small>KM/H WINDS</small></div>
+      <div id="s8-hur" class="big ctr org">STORM SPEED</div>
+      <div id="s8-p2" class="panel">
+        <svg viewBox="0 0 64 64"><path d="M6 24h34a8 8 0 1 0-8-8M6 36h46a8 8 0 1 1-8 8M6 48h22" fill="none" stroke="#ff7a1a" stroke-width="5" stroke-linecap="round" /></svg>
+        <span>FASTER THAN <em>A HURRICANE</em></span>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const O = 81.74;
+      const T = (g) => g - O;
+      const tl = gsap.timeline({ paused: true });
+      gsap.set(["#s8-B", "#s8-p1", "#s8-n", "#s8-hur", "#s8-p2", "#s8-A .s8-row"], { opacity: 0 });
+      tl.set(["#s8-B", "#s8-p1", "#s8-n", "#s8-hur", "#s8-p2", "#s8-A .s8-row"], { opacity: 0 }, 0);
+      // A: warp in on IMG02 with wind flow lines
+      tl.fromTo("#s8-uv", { scale: 0.3, opacity: 0, filter: "blur(18px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.34, ease: "power4.out" }, 0);
+      tl.fromTo("#s8-uimg", { rotation: 0, scale: 1.05 }, { rotation: -14, scale: 1.12, duration: 6.9, ease: "none" }, 0);
+      FX.kinetic(tl, document.getElementById("s8-ttl"), T(81.94), { stagger: 0.02 });
+      tl.fromTo(".s8-f", { strokeDashoffset: 0, opacity: 0.9 }, { strokeDashoffset: -280, duration: 1.0, ease: "none", repeat: 5 }, 0.3);
+      tl.fromTo("#s8-A .s8-row", { opacity: 0, x: -100 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out", stagger: 0.8 }, T(83.2));
+      tl.fromTo("#s8-b1", { scaleX: 0 }, { scaleX: 1, duration: 1.6, ease: "power1.inOut" }, T(83.2));
+      FX.num(tl, document.getElementById("s8-c4"), 0, 4, T(86.0), 0.4);
+      tl.fromTo("#s8-b2", { scaleX: 0 }, { scaleX: 1, duration: 0.25, ease: "power4.out" }, T(85.75));
+      tl.fromTo("#s8-b2", { opacity: 0.6 }, { opacity: 1, duration: 0.15, yoyo: true, repeat: 7, immediateRender: false }, T(86.0));
+      tl.fromTo(".s8-f", { strokeWidth: 5 }, { strokeWidth: 9, duration: 0.3, yoyo: true, repeat: 5, immediateRender: false }, T(86.0));
+      FX.slideIn(tl, "#s8-p1", T(86.64));
+      // zoom-through to B: AI5 slow-mo + 360 km/h
+      tl.to("#s8-A", { scale: 2.4, opacity: 0, filter: "blur(16px)", duration: 0.2, ease: "power3.in" }, T(88.36) - 0.2);
+      tl.set("#s8-B", { opacity: 1 }, T(88.3));
+      tl.fromTo("#s8-wb", { scale: 0.55, filter: "blur(16px)" }, { scale: 1, filter: "blur(0px)", duration: 0.28, ease: "power3.out" }, T(88.3));
+      FX.push(tl, "#s8-vb", T(88.3), 3.78, 1.08);
+      FX.num(tl, document.getElementById("s8-c"), 0, 360, T(88.62), 0.5);
+      tl.set("#s8-n", { opacity: 1 }, T(88.12));
+      FX.chroma(tl, "#s8-n", T(88.62));
+      const sb = document.getElementById("s8-streaks");
+      const r = FX.rng(8);
+      for (let i = 0; i < 22; i++) {
+        const s = document.createElement("div");
+        s.className = "s8-st";
+        s.style.top = `${200 + r() * 1350}px`;
+        s.style.width = `${200 + r() * 400}px`;
+        sb.appendChild(s);
+        tl.fromTo(s, { x: -700 }, { x: 1300, duration: 0.35 + r() * 0.25, ease: "none", repeat: 5, immediateRender: false }, T(88.62) + r() * 0.4);
+        tl.set(s, { x: -700 }, 0);
+      }
+      FX.pop(tl, "#s8-hur", T(90.6), 0.28);
+      FX.shake(tl, "#s8-hur", T(90.8));
+      FX.slideIn(tl, "#s8-p2", T(91.1));
+      window.__timelines["s8"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,229 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    #s2-ttl {
+      top: 190px;
+      font-size: 104px;
+    }
+    #s2-globe {
+      left: 300px;
+      top: 400px;
+      width: 480px;
+      height: 480px;
+      background-size: 960px 480px;
+    }
+    #s2-ringsvg {
+      position: absolute;
+      left: 190px;
+      top: 290px;
+      width: 700px;
+      height: 700px;
+    }
+    #s2-axis {
+      position: absolute;
+      left: 536px;
+      top: 330px;
+      width: 8px;
+      height: 620px;
+      border-radius: 4px;
+      background: linear-gradient(rgba(255, 255, 255, 0), #fff 20%, #fff 80%, rgba(255, 255, 255, 0));
+      transform: rotate(-3deg);
+      box-shadow: 0 0 14px rgba(255, 255, 255, 0.8);
+    }
+    #s2-n1 {
+      top: 1010px;
+      font-size: 300px;
+    }
+    #s2-n1 small {
+      font-size: 130px;
+      color: #fff;
+      margin-left: 18px;
+    }
+    #s2-p1 {
+      left: 150px;
+    }
+    #s2-p2 {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      text-align: center;
+      top: 1290px;
+    }
+    #s2-p2 .pill {
+      position: relative;
+    }
+    #s2-ttl2 {
+      top: 300px;
+      font-size: 110px;
+    }
+    #s2-ff {
+      left: 54px;
+      top: 684px;
+      width: 972px;
+      height: 552px;
+    }
+    #s2-of {
+      left: 150px;
+      top: 200px;
+      width: 780px;
+      height: 780px;
+    }
+    #s2-n2 {
+      top: 1030px;
+      font-size: 280px;
+    }
+    #s2-n2 small {
+      font-size: 120px;
+      color: #fff;
+      margin-left: 16px;
+    }
+    #s2-yr {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      text-align: center;
+      top: 1330px;
+    }
+    #s2-yr .pill {
+      position: relative;
+    }
+    #s2-uv {
+      left: 390px;
+      top: 210px;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+    }
+    .s2-row {
+      position: absolute;
+      left: 90px;
+      width: 900px;
+    }
+    .s2-lab {
+      font: 800 44px "Montserrat", sans-serif;
+      letter-spacing: 0.08em;
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .s2-track {
+      height: 74px;
+      border-radius: 37px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 200, 61, 0.4);
+      overflow: hidden;
+    }
+    .s2-bar {
+      height: 100%;
+      border-radius: 37px;
+      transform-origin: 0 50%;
+    }
+    #s2-dgt {
+      top: 1090px;
+      font-size: 190px;
+    }
+    #s2-p3 {
+      left: 160px;
+    }
+  </style>
+  <div id="root" data-composition-id="s2" data-width="1080" data-height="1920">
+    <!-- A: one spin = 243 days -->
+    <div id="s2-A" class="full">
+      <div id="s2-ttl" class="big ctr">1 SPIN ON ITS <span class="gold">AXIS</span></div>
+      <div id="s2-globe" class="globe"></div>
+      <div id="s2-axis"></div>
+      <svg id="s2-ringsvg" viewBox="0 0 700 700">
+        <circle cx="350" cy="350" r="320" fill="none" stroke="rgba(255,200,61,0.15)" stroke-width="18" />
+        <circle id="s2-ring" cx="350" cy="350" r="320" fill="none" stroke="#ffc83d" stroke-width="18" stroke-linecap="round" transform="rotate(-90 350 350)" class="glw" stroke-dasharray="2011" stroke-dashoffset="2011" />
+      </svg>
+      <div id="s2-n1" class="big ctr gold"><span id="s2-c1">0</span><small>DAYS</small></div>
+      <div id="s2-p1" class="panel">
+        <svg viewBox="0 0 64 64"><path d="M52 32a20 20 0 1 1-6-14" fill="none" stroke="#ffc83d" stroke-width="5" stroke-linecap="round" /><path d="M48 8v12H36" fill="none" stroke="#ffc83d" stroke-width="5" stroke-linecap="round" /></svg>
+        <span>1 DAY = <em>1 ROTATION</em></span>
+      </div>
+    </div>
+    <!-- B: real sun footage -->
+    <div id="s2-B" class="full">
+      <div id="s2-wb" class="wrap"><video id="s2-vb" class="clip vid" src="assets/video/F1c.mp4" data-start="4.6" data-duration="1.9" data-media-start="1.2" data-track-index="0" muted playsinline></video></div>
+      <div id="s2-ff" class="frame ghost"></div>
+      <div id="s2-ttl2" class="big ctr">1 TRIP AROUND <span class="org">THE SUN</span></div>
+      <div id="s2-p2"><span class="pill real"><b>REAL</b> • NASA 2012</span></div>
+    </div>
+    <!-- C: orbit 225 -->
+    <div id="s2-C" class="full">
+      <div id="s2-of" class="frame"><img id="s2-oimg" class="ph" src="assets/img/IMG10.jpg" alt="" /></div>
+      <div id="s2-n2" class="big ctr org"><span id="s2-c2">0</span><small>DAYS</small></div>
+      <div id="s2-yr"><span class="pill gold">= 1 YEAR ON VENUS</span></div>
+    </div>
+    <!-- D: DAY > YEAR -->
+    <div id="s2-D" class="full">
+      <div id="s2-uv" class="frame"><img id="s2-uimg" class="ph" src="assets/img/IMG02.jpg" alt="" /></div>
+      <div class="s2-row" style="top: 620px">
+        <div class="s2-lab"><span class="gold">1 DAY</span><span>243</span></div>
+        <div class="s2-track"><div id="s2-b1" class="s2-bar" style="width: 100%; background: linear-gradient(90deg, #ff7a1a, #ffc83d); box-shadow: 0 0 24px rgba(255, 200, 61, 0.8)"></div></div>
+      </div>
+      <div class="s2-row" style="top: 840px">
+        <div class="s2-lab"><span>1 YEAR</span><span>225</span></div>
+        <div class="s2-track"><div id="s2-b2" class="s2-bar" style="width: 92.6%; background: linear-gradient(90deg, #8a8fa8, #e9ecf5)"></div></div>
+      </div>
+      <div id="s2-dgt" class="big ctr"><span class="shine"><span class="gold">DAY</span> &gt; YEAR<i class="sw" id="s2-sw"></i></span></div>
+      <div id="s2-p3" class="panel">
+        <svg viewBox="0 0 64 64"><path d="M32 6l7 16 17 2-13 11 4 17-15-9-15 9 4-17L8 24l17-2z" fill="none" stroke="#ffc83d" stroke-width="4" stroke-linejoin="round" /></svg>
+        <span>WEIRDEST <em>PLANET</em></span>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const O = 13.22;
+      const T = (g) => g - O;
+      const tl = gsap.timeline({ paused: true });
+      gsap.set(["#s2-B", "#s2-C", "#s2-D", "#s2-ttl", "#s2-axis", "#s2-n1", "#s2-p1", "#s2-ttl2", "#s2-p2", "#s2-n2", "#s2-yr", "#s2-dgt", "#s2-p3", "#s2-uv"], { opacity: 0 });
+      tl.set(["#s2-B", "#s2-C", "#s2-D", "#s2-ttl", "#s2-axis", "#s2-n1", "#s2-p1", "#s2-ttl2", "#s2-p2", "#s2-n2", "#s2-yr", "#s2-dgt", "#s2-p3", "#s2-uv"], { opacity: 0 }, 0);
+      // A
+      tl.fromTo("#s2-globe", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.6)" }, 0);
+      tl.fromTo("#s2-globe", { backgroundPosition: "0px 0px" }, { backgroundPosition: "-960px 0px", duration: 4.6, ease: "none" }, 0);
+      tl.fromTo("#s2-axis", { opacity: 0, scaleY: 0 }, { opacity: 1, scaleY: 1, duration: 0.4, ease: "power3.out" }, 0.3);
+      FX.kinetic(tl, document.getElementById("s2-ttl"), 0.15);
+      tl.fromTo("#s2-ring", { strokeDashoffset: 2011 }, { strokeDashoffset: 0, duration: T(15.9) - 0.4, ease: "power1.inOut" }, 0.4);
+      FX.num(tl, document.getElementById("s2-c1"), 0, 243, T(15.9), 1.1);
+      tl.set("#s2-n1", { opacity: 1 }, T(15.9) - 1.1);
+      FX.chroma(tl, "#s2-n1", T(15.9));
+      FX.slideIn(tl, "#s2-p1", T(16.76));
+      // whip to B
+      tl.to("#s2-A", { x: -1300, filter: "blur(30px)", duration: 0.2, ease: "power3.in" }, T(17.82) - 0.2);
+      tl.set("#s2-A", { opacity: 0 }, T(17.82));
+      tl.set(["#s2-B", "#s2-ff"], { opacity: 1 }, T(17.82));
+      tl.fromTo("#s2-B", { x: 1300, filter: "blur(30px)" }, { x: 0, filter: "blur(0px)", duration: 0.22, ease: "power3.out" }, T(17.82));
+      FX.push(tl, "#s2-vb", T(17.82), 1.9, 1.08);
+      FX.kinetic(tl, document.getElementById("s2-ttl2"), T(18.0), { stagger: 0.02 });
+      FX.slideIn(tl, "#s2-p2", T(18.2), 140);
+      // zoom-through to C
+      tl.to("#s2-B", { scale: 2.2, opacity: 0, filter: "blur(14px)", duration: 0.2, ease: "power3.in" }, T(19.5));
+      tl.set("#s2-C", { opacity: 1 }, T(19.5));
+      tl.fromTo("#s2-of", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.36, ease: "back.out(1.6)" }, T(19.5));
+      FX.kb(tl, "#s2-oimg", T(19.5), 1.8, -20, 10);
+      FX.num(tl, document.getElementById("s2-c2"), 180, 225, T(19.82), 0.32);
+      tl.set("#s2-n2", { opacity: 1 }, T(19.5));
+      FX.chroma(tl, "#s2-n2", T(19.82));
+      FX.popUp(tl, "#s2-yr", T(20.42));
+      // light-leak to D
+      tl.to("#s2-C", { opacity: 0, duration: 0.15 }, T(21.1));
+      tl.set("#s2-D", { opacity: 1 }, T(21.1));
+      FX.popUp(tl, "#s2-uv", T(21.1));
+      FX.kb(tl, "#s2-uimg", T(21.1), 2.8, 0, 0);
+      tl.fromTo("#s2-b1", { scaleX: 0 }, { scaleX: 1, duration: 0.55, ease: "power3.out" }, T(21.24));
+      tl.fromTo("#s2-b2", { scaleX: 0 }, { scaleX: 1, duration: 0.55, ease: "power3.out" }, T(21.88));
+      FX.pop(tl, "#s2-dgt", T(22.84), 0.3);
+      FX.shake(tl, "#s2-dgt", T(22.9));
+      FX.sweep(tl, "#s2-sw", T(23.1), 0.6);
+      FX.slideIn(tl, "#s2-p3", T(23.16));
+      tl.to("#s2-D", { opacity: 0, duration: 0.1 }, T(23.84));
+      window.__timelines["s2"] = tl;
+    })();
+  </script>
+</template>

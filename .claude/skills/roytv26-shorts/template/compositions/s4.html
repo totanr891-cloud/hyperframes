@@ -1,0 +1,221 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    #s4-ttl {
+      top: 190px;
+      font-size: 120px;
+    }
+    #s4-gauge {
+      position: absolute;
+      left: 120px;
+      top: 400px;
+      width: 840px;
+      height: 520px;
+    }
+    #s4-n {
+      top: 930px;
+      font-size: 260px;
+    }
+    #s4-n small {
+      font-size: 110px;
+      color: #fff;
+      margin-left: 16px;
+    }
+    #s4-p1 {
+      left: 170px;
+    }
+    #s4-run {
+      position: absolute;
+      left: 140px;
+      top: 330px;
+      width: 520px;
+      height: 700px;
+    }
+    .s4-line {
+      position: absolute;
+      height: 8px;
+      border-radius: 4px;
+      background: linear-gradient(90deg, rgba(255, 200, 61, 0), #ffc83d);
+    }
+    #s4-rs {
+      left: 600px;
+      top: 520px;
+      font-size: 150px;
+      line-height: 0.95;
+    }
+    #s4-rs small {
+      display: block;
+      font-size: 70px;
+      color: #fff;
+    }
+    #s4-jog {
+      top: 1120px;
+      font-size: 130px;
+    }
+    #s4-ef {
+      left: 110px;
+      top: 190px;
+      width: 860px;
+      height: 490px;
+    }
+    .s4-col {
+      position: absolute;
+      top: 760px;
+      width: 440px;
+      text-align: center;
+    }
+    .s4-col .lab {
+      font: 800 46px "Montserrat", sans-serif;
+      letter-spacing: 0.14em;
+    }
+    .s4-col .v {
+      font: 400 170px "Anton", sans-serif;
+      line-height: 1.1;
+    }
+    .s4-col .u {
+      font: 800 40px "Montserrat", sans-serif;
+      letter-spacing: 0.1em;
+      color: rgba(255, 255, 255, 0.8);
+    }
+    #s4-vs {
+      left: 455px;
+      top: 830px;
+    }
+    #s4-p2 {
+      left: 210px;
+    }
+    #s4-cf {
+      left: 150px;
+      top: 180px;
+      width: 780px;
+      height: 1040px;
+    }
+    #s4-dont {
+      top: 1270px;
+      font-size: 130px;
+    }
+  </style>
+  <div id="root" data-composition-id="s4" data-width="1080" data-height="1920">
+    <div id="s4-A" class="full">
+      <div id="s4-ttl" class="big ctr">EQUATOR <span class="gold">SPEED</span></div>
+      <svg id="s4-gauge" viewBox="0 0 840 520">
+        <path d="M80 460 A340 340 0 0 1 760 460" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="40" />
+        <path id="s4-garc" d="M80 460 A340 340 0 0 1 760 460" fill="none" stroke="#ffc83d" stroke-width="40" class="glw" stroke-dasharray="1068" stroke-dashoffset="1068" />
+        <g id="s4-ticks" stroke="#fff" stroke-width="5"></g>
+        <g id="s4-tlab" font-family="Montserrat" font-weight="800" font-size="30" fill="#fff" text-anchor="middle"></g>
+        <g id="s4-needle"><polygon points="420,452 420,468 120,460" fill="#ff3b2f" class="glw" /><circle cx="420" cy="460" r="30" fill="#ffc83d" /></g>
+      </svg>
+      <div id="s4-n" class="big ctr gold"><span id="s4-c">0</span><small>KM/H</small></div>
+      <div id="s4-p1" class="panel">
+        <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="24" fill="none" stroke="#ffc83d" stroke-width="5" /><path d="M8 32h48" stroke="#ffc83d" stroke-width="5" /><path d="M32 8c-10 12-10 36 0 48M32 8c10 12 10 36 0 48" fill="none" stroke="#ffc83d" stroke-width="3" /></svg>
+        <span>VENUS <em>EQUATOR</em></span>
+      </div>
+    </div>
+    <div id="s4-B" class="full">
+      <div id="s4-lines" class="full"></div>
+      <svg id="s4-run" viewBox="0 0 520 700" fill="none" stroke="#ffc83d" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" class="glw">
+        <circle cx="300" cy="110" r="56" fill="#ffc83d" stroke="none" />
+        <path d="M280 200 L230 400" />
+        <g id="s4-arm1"><path d="M265 230 L180 300 L130 250" /></g>
+        <g id="s4-arm2"><path d="M265 230 L340 310 L410 270" /></g>
+        <g id="s4-leg1"><path d="M230 400 L310 510 L280 640" /></g>
+        <g id="s4-leg2"><path d="M230 400 L150 510 L60 520" /></g>
+      </svg>
+      <div id="s4-rs" class="big gold">6.5<small>KM/H</small></div>
+      <div id="s4-jog" class="big ctr">= <span class="org">JOGGING</span> SPEED</div>
+    </div>
+    <div id="s4-C" class="full">
+      <div id="s4-ef" class="frame"><img id="s4-eimg" class="ph" src="assets/img/IMG09.jpg" alt="" /><div class="credit">NASA • EARTH vs VENUS</div></div>
+      <div class="s4-col" style="left: 40px"><div class="lab gold">VENUS</div><div class="v gold">6.5</div><div class="u">KM/H</div></div>
+      <div class="s4-col" style="left: 600px"><div class="lab" style="color: #7fd0ff">EARTH</div><div id="s4-e" class="v" style="color: #7fd0ff; text-shadow: 0 0 26px rgba(80, 170, 255, 0.8)">0</div><div class="u">KM/H</div></div>
+      <div id="s4-vs" class="vs">VS</div>
+      <div id="s4-p2" class="panel">
+        <svg viewBox="0 0 64 64"><path d="M36 4L12 36h18l-4 24 26-34H34z" fill="#ffc83d" /></svg>
+        <span>EARTH SPINS <em>FASTER</em></span>
+      </div>
+    </div>
+    <div id="s4-D" class="full">
+      <div id="s4-cf" class="frame"><img id="s4-cimg" class="ph" src="assets/img/IMG12.jpg" alt="" /><div class="credit">VENUS + MOON • NIGHT SKY</div></div>
+      <div id="s4-dont" class="big ctr redt">⚠ DON'T JOG THERE</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const O = 36;
+      const T = (g) => g - O;
+      const tl = gsap.timeline({ paused: true });
+      // gauge ticks 0..10
+      const tk = document.getElementById("s4-ticks");
+      const tlb = document.getElementById("s4-tlab");
+      for (let i = 0; i <= 10; i++) {
+        const a = Math.PI - (i / 10) * Math.PI;
+        const x1 = 420 + 300 * Math.cos(a), y1 = 460 - 300 * Math.sin(a);
+        const x2 = 420 + 275 * Math.cos(a), y2 = 460 - 275 * Math.sin(a);
+        tk.insertAdjacentHTML("beforeend", `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" />`);
+        if (i % 2 === 0) tlb.insertAdjacentHTML("beforeend", `<text x="${420 + 235 * Math.cos(a)}" y="${470 - 235 * Math.sin(a)}">${i}</text>`);
+      }
+      gsap.set(["#s4-B", "#s4-C", "#s4-D", "#s4-n", "#s4-p1", "#s4-jog", "#s4-rs", "#s4-p2", "#s4-vs", "#s4-dont"], { opacity: 0 });
+      tl.set(["#s4-B", "#s4-C", "#s4-D", "#s4-n", "#s4-p1", "#s4-jog", "#s4-rs", "#s4-p2", "#s4-vs", "#s4-dont"], { opacity: 0 }, 0);
+      // A: zoom-through in
+      tl.fromTo("#s4-A", { scale: 0.5, opacity: 0, filter: "blur(16px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "power3.out" }, 0);
+      FX.kinetic(tl, document.getElementById("s4-ttl"), 0.2);
+      tl.fromTo("#s4-garc", { strokeDashoffset: 1068 }, { strokeDashoffset: 1068 * 0.35, duration: T(38.54) - 1.4, ease: "power3.out" }, 1.4);
+      tl.fromTo("#s4-needle", { rotation: 0 }, { rotation: 117, svgOrigin: "420 460", duration: T(38.54) - 1.4, ease: "power3.out" }, 1.4);
+      tl.fromTo("#s4-needle", { rotation: 117 }, { rotation: 119, svgOrigin: "420 460", duration: 0.12, ease: "sine.inOut", yoyo: true, repeat: 15, immediateRender: false }, T(38.6));
+      FX.num(tl, document.getElementById("s4-c"), 0, 6.5, T(38.54), T(38.54) - 1.4, (v) => v.toFixed(1));
+      tl.set("#s4-n", { opacity: 1 }, 1.4);
+      FX.chroma(tl, "#s4-n", T(38.54));
+      FX.slideIn(tl, "#s4-p1", T(39.4));
+      // whip to B
+      tl.to("#s4-A", { x: -1300, filter: "blur(30px)", duration: 0.2, ease: "power3.in" }, T(41.52) - 0.2);
+      tl.set("#s4-A", { opacity: 0 }, T(41.52));
+      tl.set("#s4-B", { opacity: 1 }, T(41.52));
+      tl.fromTo("#s4-B", { x: 1300, filter: "blur(30px)" }, { x: 0, filter: "blur(0px)", duration: 0.22, ease: "power3.out" }, T(41.52));
+      const lb = document.getElementById("s4-lines");
+      const r = FX.rng(4);
+      const lines = [];
+      for (let i = 0; i < 10; i++) {
+        const l = document.createElement("div");
+        l.className = "s4-line";
+        l.style.top = `${380 + r() * 620}px`;
+        l.style.width = `${120 + r() * 200}px`;
+        lb.appendChild(l);
+        lines.push(l);
+        tl.fromTo(l, { x: 700 + r() * 300 }, { x: -400, duration: 0.6 + r() * 0.3, ease: "none", repeat: 2, immediateRender: false }, T(41.52) + r() * 0.3);
+      }
+      tl.set(lines, { x: -400 }, 0);
+      tl.fromTo("#s4-run", { y: 0 }, { y: -18, duration: 0.18, ease: "sine.inOut", yoyo: true, repeat: 9 }, T(41.52));
+      tl.fromTo("#s4-leg1", { rotation: -26 }, { rotation: 22, svgOrigin: "230 400", duration: 0.36, ease: "sine.inOut", yoyo: true, repeat: 4 }, T(41.52));
+      tl.fromTo("#s4-leg2", { rotation: 22 }, { rotation: -26, svgOrigin: "230 400", duration: 0.36, ease: "sine.inOut", yoyo: true, repeat: 4 }, T(41.52));
+      tl.fromTo("#s4-arm1", { rotation: 20 }, { rotation: -20, svgOrigin: "265 230", duration: 0.36, ease: "sine.inOut", yoyo: true, repeat: 4 }, T(41.52));
+      tl.fromTo("#s4-arm2", { rotation: -20 }, { rotation: 20, svgOrigin: "265 230", duration: 0.36, ease: "sine.inOut", yoyo: true, repeat: 4 }, T(41.52));
+      FX.pop(tl, "#s4-rs", T(41.7));
+      FX.pop(tl, "#s4-jog", T(42.14), 0.3);
+      FX.shake(tl, "#s4-jog", T(42.4));
+      // glitch to C
+      tl.set("#s4-B", { opacity: 0 }, T(43.38));
+      tl.set("#s4-C", { opacity: 1 }, T(43.38));
+      FX.popUp(tl, "#s4-ef", T(43.38));
+      FX.kb(tl, "#s4-eimg", T(43.38), 3.64, 0, -10);
+      tl.fromTo("#s4-C .s4-col", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out", stagger: 0.2 }, T(43.5));
+      FX.num(tl, document.getElementById("s4-e"), 0, 1670, T(44.4), 0.7, (v) => Math.round(v).toLocaleString("en-US"));
+      FX.pop(tl, "#s4-vs", T(43.84), 0.3);
+      tl.fromTo("#s4-vs", { boxShadow: "0 0 30px rgba(255,122,26,0.8)" }, { boxShadow: "0 0 80px rgba(255,122,26,1)", duration: 0.4, ease: "sine.inOut", yoyo: true, repeat: 5 }, T(44.2));
+      FX.slideIn(tl, "#s4-p2", T(45.3));
+      // leak to D
+      tl.to("#s4-C", { opacity: 0, duration: 0.15 }, T(46.95));
+      tl.set("#s4-D", { opacity: 1 }, T(47.02));
+      FX.popUp(tl, "#s4-cf", T(47.02));
+      FX.kb(tl, "#s4-cimg", T(47.02), 1.92, 0, -30);
+      FX.pop(tl, "#s4-dont", T(47.46), 0.3);
+      FX.chroma(tl, "#s4-dont", T(47.86));
+      FX.shake(tl, "#s4-dont", T(47.86));
+      tl.to("#s4-D", { scale: 2.4, opacity: 0, filter: "blur(16px)", duration: 0.2, ease: "power3.in" }, T(48.74));
+      window.__timelines["s4"] = tl;
+    })();
+  </script>
+</template>

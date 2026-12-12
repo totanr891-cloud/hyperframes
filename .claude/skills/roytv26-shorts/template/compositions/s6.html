@@ -1,0 +1,252 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    #s6-ttl {
+      top: 190px;
+      font-size: 130px;
+    }
+    #s6-g {
+      position: absolute;
+      left: 190px;
+      top: 380px;
+      width: 700px;
+      height: 700px;
+    }
+    #s6-n {
+      top: 1060px;
+      font-size: 250px;
+    }
+    #s6-n small {
+      font-size: 110px;
+      color: #fff;
+      margin-left: 12px;
+    }
+    #s6-p1 {
+      left: 230px;
+    }
+    #s6-of {
+      left: 70px;
+      top: 180px;
+      width: 720px;
+      height: 1080px;
+    }
+    #s6-meter {
+      position: absolute;
+      left: 830px;
+      top: 200px;
+      width: 190px;
+      height: 1060px;
+    }
+    #s6-dn {
+      top: 1290px;
+      font-size: 190px;
+    }
+    #s6-dn small {
+      font-size: 90px;
+      color: #fff;
+      margin-left: 12px;
+    }
+    #s6-acid {
+      top: 230px;
+      font-size: 190px;
+    }
+    #s6-h2 {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      text-align: center;
+      top: 450px;
+    }
+    #s6-h2 .pill {
+      position: relative;
+    }
+    #s6-drops {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .s6-drop {
+      position: absolute;
+      width: 16px;
+      height: 34px;
+      border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+      background: linear-gradient(#fff6a0, #d6e000);
+      box-shadow: 0 0 12px rgba(220, 240, 0, 0.9);
+    }
+    .s6-puff {
+      position: absolute;
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0) 70%);
+    }
+    #s6-p2 {
+      left: 130px;
+    }
+    #s6-rf {
+      left: 110px;
+      top: 260px;
+      width: 860px;
+      height: 860px;
+    }
+    #s6-scan {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 10px;
+      top: 0;
+      background: #3dffa0;
+      box-shadow: 0 0 30px 10px rgba(61, 255, 160, 0.7);
+    }
+    #s6-never {
+      top: 1180px;
+      font-size: 110px;
+    }
+    #s6-mm {
+      left: 40px;
+      top: 420px;
+      width: 1000px;
+      height: 690px;
+    }
+    #s6-mlt {
+      top: 1170px;
+    }
+  </style>
+  <div id="root" data-composition-id="s6" data-width="1080" data-height="1920">
+    <div id="s6-A" class="full">
+      <div id="s6-ttl" class="big ctr">AIR <span class="gold">PRESSURE</span></div>
+      <svg id="s6-g" viewBox="0 0 700 700">
+        <circle cx="350" cy="350" r="300" fill="rgba(10,12,22,0.7)" stroke="rgba(255,255,255,0.25)" stroke-width="6" />
+        <path d="M138 562 A300 300 0 1 1 562 562" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="36" />
+        <path id="s6-garc" d="M138 562 A300 300 0 1 1 562 562" fill="none" stroke="url(#s6-gg)" stroke-width="36" class="glw" stroke-dasharray="1414" stroke-dashoffset="1414" />
+        <defs><linearGradient id="s6-gg" x1="0" x2="1"><stop offset="0" stop-color="#ffc83d" /><stop offset="1" stop-color="#ff3b2f" /></linearGradient></defs>
+        <g id="s6-nd"><polygon points="342,350 358,350 350,100" fill="#ff3b2f" class="glw" /><circle cx="350" cy="350" r="34" fill="#ffc83d" /></g>
+        <text x="350" y="470" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="34" fill="#fff">× EARTH</text>
+      </svg>
+      <div id="s6-n" class="big ctr gold"><span id="s6-c">0</span><small>×</small></div>
+      <div id="s6-p1" class="panel">
+        <svg viewBox="0 0 64 64"><path d="M8 52h48M14 52V30M26 52V18M38 52V24M50 52V10" stroke="#ffc83d" stroke-width="6" stroke-linecap="round" /></svg>
+        <span>CRUSHING <em>PRESSURE</em></span>
+      </div>
+    </div>
+    <div id="s6-B" class="full">
+      <div id="s6-of" class="frame"><img id="s6-oimg" class="ph" src="assets/img/IMG15.jpg" alt="" /><div class="credit">DEEP OCEAN</div></div>
+      <svg id="s6-meter" viewBox="0 0 190 1060">
+        <rect x="60" y="10" width="40" height="1040" rx="20" fill="rgba(10,12,22,0.75)" stroke="#7fd0ff" stroke-width="4" />
+        <rect id="s6-fill" x="66" y="16" width="28" height="1028" rx="14" fill="#2f8cff" class="glw" />
+        <g stroke="#fff" stroke-width="4" font-family="Montserrat" font-weight="800" font-size="24" fill="#fff">
+          <line x1="104" y1="20" x2="130" y2="20" /><text x="134" y="28" stroke="none">0</text>
+          <line x1="104" y1="530" x2="130" y2="530" /><text x="134" y="538" stroke="none">450</text>
+          <line x1="104" y1="1040" x2="130" y2="1040" /><text x="134" y="1048" stroke="none">900</text>
+        </g>
+        <polygon id="s6-mk" points="0,0 46,-18 46,18" fill="#ffc83d" transform="translate(10 20)" />
+      </svg>
+      <div id="s6-dn" class="big ctr" style="color: #7fd0ff; text-shadow: 0 0 26px rgba(80, 170, 255, 0.8)"><span id="s6-d">0</span><small>M DEEP</small></div>
+    </div>
+    <div id="s6-C" class="full">
+      <div id="s6-wc" class="wrap">
+        <video id="s6-vc" class="clip vid" src="assets/video/AI5.mp4" data-start="4.94" data-duration="2.64" data-media-start="0.2" data-track-index="0" muted playsinline></video>
+        <div class="shade"></div>
+      </div>
+      <div id="s6-drops"></div>
+      <div id="s6-acid" class="big ctr" style="color: #e6ff3a; text-shadow: 0 0 30px rgba(220, 255, 0, 0.8), 0 6px 30px rgba(0, 0, 0, 0.7)">ACID RAIN</div>
+      <div id="s6-h2"><span class="pill gold">H₂SO₄ • SULFURIC ACID</span></div>
+      <div id="s6-p2" class="panel">
+        <svg viewBox="0 0 64 64"><path d="M32 6C24 20 16 30 16 40a16 16 0 0 0 32 0C48 30 40 20 32 6z" fill="#e6ff3a" /></svg>
+        <span>EVAPORATES <em>MID-AIR</em></span>
+      </div>
+    </div>
+    <div id="s6-D" class="full">
+      <div id="s6-rf" class="frame"><img id="s6-rimg" class="ph" src="assets/img/IMG03.jpg" alt="" /><div id="s6-scan"></div><div class="credit">NASA • MAGELLAN RADAR</div></div>
+      <div id="s6-never" class="big ctr">NEVER HITS <span class="gold">THE GROUND</span></div>
+    </div>
+    <div id="s6-E" class="full">
+      <div id="s6-mm" class="frame"><img id="s6-mimg" class="ph" src="assets/img/IMG04.jpg" alt="" /><div class="credit" style="border-color: #3dffa0"><b style="color: #3dffa0">REAL</b> • NASA MAGELLAN</div></div>
+      <div id="s6-mlt" class="lt">MAAT MONS<small>VOLCANO • VENUS</small></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const O = 63.6;
+      const T = (g) => g - O;
+      const tl = gsap.timeline({ paused: true });
+      gsap.set(["#s6-B", "#s6-C", "#s6-D", "#s6-E", "#s6-n", "#s6-p1", "#s6-dn", "#s6-acid", "#s6-h2", "#s6-p2", "#s6-never", "#s6-mlt"], { opacity: 0 });
+      tl.set(["#s6-B", "#s6-C", "#s6-D", "#s6-E", "#s6-n", "#s6-p1", "#s6-dn", "#s6-acid", "#s6-h2", "#s6-p2", "#s6-never", "#s6-mlt"], { opacity: 0 }, 0);
+      // A: zoom-through in
+      tl.fromTo("#s6-A", { scale: 0.5, opacity: 0, filter: "blur(16px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.26, ease: "power3.out" }, 0);
+      FX.kinetic(tl, document.getElementById("s6-ttl"), 0.08, { stagger: 0.02 });
+      tl.fromTo("#s6-garc", { strokeDashoffset: 1414 }, { strokeDashoffset: 0, duration: T(64.56) - 0.2, ease: "power3.in" }, 0.2);
+      const nd = document.getElementById("s6-nd");
+      const na = { a: -135 };
+      nd.setAttribute("transform", "rotate(-135 350 350)");
+      tl.fromTo(na, { a: -135 }, { a: 135, duration: T(64.56) - 0.2, ease: "power3.in", onUpdate: () => nd.setAttribute("transform", `rotate(${na.a} 350 350)`) }, 0.2);
+      FX.num(tl, document.getElementById("s6-c"), 0, 92, T(64.56), 0.76);
+      tl.set("#s6-n", { opacity: 1 }, T(64.56) - 0.76);
+      FX.chroma(tl, "#s6-n", T(64.56));
+      FX.slideIn(tl, "#s6-p1", T(64.96));
+      // whip to B
+      tl.to("#s6-A", { x: 1300, filter: "blur(30px)", duration: 0.2, ease: "power3.in" }, T(65.6) - 0.2);
+      tl.set("#s6-A", { opacity: 0 }, T(65.6));
+      tl.set("#s6-B", { opacity: 1 }, T(65.6));
+      tl.fromTo("#s6-B", { x: -1300, filter: "blur(30px)" }, { x: 0, filter: "blur(0px)", duration: 0.22, ease: "power3.out" }, T(65.6));
+      FX.kb(tl, "#s6-oimg", T(65.6), 2.94, 0, -40);
+      tl.fromTo("#s6-fill", { scaleY: 0 }, { scaleY: 1, transformOrigin: "50% 0%", duration: T(67.12) - T(65.9), ease: "power2.inOut" }, T(65.9));
+      tl.fromTo("#s6-mk", { y: 20 }, { y: 1040, duration: T(67.12) - T(65.9), ease: "power2.inOut" }, T(65.9));
+      FX.num(tl, document.getElementById("s6-d"), 0, 900, T(67.12), T(67.12) - T(65.9));
+      tl.set("#s6-dn", { opacity: 1 }, T(65.9));
+      FX.chroma(tl, "#s6-dn", T(67.12));
+      // light-leak to C (AI5 acid rain)
+      tl.to("#s6-B", { opacity: 0, duration: 0.15 }, T(68.46));
+      tl.set("#s6-C", { opacity: 1 }, T(68.54));
+      FX.push(tl, "#s6-vc", T(68.54), 2.64, 1.08);
+      tl.set("#s6-acid", { opacity: 1 }, T(69.16));
+      tl.fromTo("#s6-acid", { scale: 1.25, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.28, ease: "back.out(2)", immediateRender: false }, T(69.16));
+      FX.chroma(tl, "#s6-acid", T(69.4));
+      FX.slideIn(tl, "#s6-h2", T(69.56), 140);
+      const db = document.getElementById("s6-drops");
+      const r = FX.rng(66);
+      for (let i = 0; i < 16; i++) {
+        const d = document.createElement("div");
+        d.className = "s6-drop";
+        const x = 80 + r() * 920;
+        d.style.left = `${x}px`;
+        d.style.top = "560px";
+        db.appendChild(d);
+        const p = document.createElement("div");
+        p.className = "s6-puff";
+        p.style.left = `${x - 27}px`;
+        db.appendChild(p);
+        const t0 = T(69.7) + r() * 1.0;
+        const yEnd = 380 + r() * 380;
+        p.style.top = `${560 + yEnd}px`;
+        tl.fromTo(d, { y: 0, opacity: 0 }, { y: yEnd, opacity: 1, duration: 0.5, ease: "power1.in", immediateRender: false }, t0);
+        tl.to(d, { opacity: 0, scaleY: 0.2, duration: 0.08 }, t0 + 0.5);
+        tl.fromTo(p, { scale: 0.2, opacity: 0 }, { scale: 1.8, opacity: 1, duration: 0.2, ease: "power2.out", immediateRender: false }, t0 + 0.5);
+        tl.to(p, { opacity: 0, y: -60, duration: 0.4, ease: "power2.in" }, t0 + 0.7);
+        tl.set([d, p], { opacity: 0 }, 0);
+      }
+      FX.slideIn(tl, "#s6-p2", T(70.74));
+      // glitch to D: Magellan radar scan reveal
+      tl.set("#s6-C", { opacity: 0 }, T(71.18));
+      tl.set("#s6-D", { opacity: 1 }, T(71.18));
+      tl.fromTo("#s6-rimg", { clipPath: "inset(0% 0% 100% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.6, ease: "none" }, T(71.18));
+      tl.fromTo("#s6-scan", { y: 0, opacity: 1 }, { y: 850, duration: 0.6, ease: "none" }, T(71.18));
+      tl.to("#s6-scan", { opacity: 0, duration: 0.1 }, T(71.8));
+      FX.kb(tl, "#s6-rimg", T(71.18), 1.3, 0, 0);
+      FX.kinetic(tl, document.getElementById("s6-never"), T(71.36), { stagger: 0.015 });
+      // zoom-through to E: Maat Mons flyover
+      tl.to("#s6-D", { scale: 2.2, opacity: 0, filter: "blur(14px)", duration: 0.18, ease: "power3.in" }, T(72.4) - 0.18);
+      tl.set("#s6-E", { opacity: 1 }, T(72.4));
+      tl.fromTo("#s6-mm", { scale: 0.85, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "power3.out" }, T(72.4));
+      tl.fromTo("#s6-mimg", { scale: 1.05, x: 40, y: 20, rotation: -1.5 }, { scale: 1.3, x: -50, y: -30, rotation: 1, duration: 1.1, ease: "none" }, T(72.4));
+      FX.slideIn(tl, "#s6-mlt", T(72.55));
+      window.__timelines["s6"] = tl;
+    })();
+  </script>
+</template>

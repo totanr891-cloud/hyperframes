@@ -55,3 +55,11 @@ normal `npx skills add` discovery and from `npx skills add ... --all`. A named
 `metadata.internal`; no environment variable is needed. `INSTALL_INTERNAL_SKILLS=1`
 opts internal skills into normal discovery and bulk installation. This does not
 change local agent discovery.
+
+## Roy Tv 26 Shorts
+
+`roytv26-shorts` is the approved house edit for the Roy Tv 26 channel (vertical
+Hindi-voiceover science Shorts): `SKILL.md` holds the style rules and workflow,
+`template/` the approved Venus episode compositions (media not included),
+`scripts/` the transcription / screenshot-crop / clip-prep / SFX-mix helpers and
+`assets/sfx/` the house sound effects.

@@ -1,0 +1,349 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    #s1-l1 {
+      top: 250px;
+      font-size: 230px;
+    }
+    #s1-l2 {
+      top: 490px;
+      font-size: 230px;
+    }
+    #s1-tag {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      text-align: center;
+      top: 1300px;
+    }
+    #s1-tag .pill {
+      position: relative;
+    }
+    /* birthday block */
+    #s1-bday {
+      overflow: hidden;
+    }
+    #s1-dayring {
+      position: absolute;
+      left: 110px;
+      top: 330px;
+      width: 380px;
+      height: 380px;
+    }
+    #s1-cal {
+      position: absolute;
+      left: 600px;
+      top: 350px;
+      width: 340px;
+      height: 340px;
+      border-radius: 34px;
+      background: rgba(10, 12, 22, 0.8);
+      border: 2px solid var(--gold);
+      box-shadow: 0 0 26px rgba(255, 200, 61, 0.35);
+      overflow: hidden;
+      perspective: 800px;
+    }
+    #s1-cal-top {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 86px;
+      background: linear-gradient(90deg, #ff3b2f, #ff7a1a);
+      font: 800 40px "Montserrat", sans-serif;
+      letter-spacing: 0.1em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #s1-cal-num {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      top: 100px;
+      text-align: center;
+      font: 400 190px "Anton", sans-serif;
+      color: #fff;
+      transform-origin: 50% 0%;
+    }
+    .s1-lab {
+      position: absolute;
+      font: 800 38px "Montserrat", sans-serif;
+      letter-spacing: 0.12em;
+      text-align: center;
+      width: 380px;
+    }
+    #s1-cake {
+      position: absolute;
+      left: 360px;
+      top: 770px;
+      width: 360px;
+      height: 360px;
+    }
+    #s1-bd1 {
+      top: 1160px;
+      font-size: 170px;
+    }
+    .conf {
+      position: absolute;
+      width: 16px;
+      height: 26px;
+      border-radius: 4px;
+    }
+    /* compass */
+    #s1-comp {
+      position: absolute;
+      left: 190px;
+      top: 700px;
+      width: 700px;
+      height: 700px;
+    }
+    #s1-h1 {
+      top: 230px;
+      font-size: 150px;
+    }
+    #s1-h3 {
+      top: 545px;
+      font-size: 96px;
+    }
+    #s1-h2 {
+      top: 390px;
+      font-size: 150px;
+    }
+    /* footage frame */
+    #s1-ff {
+      left: 54px;
+      top: 684px;
+      width: 972px;
+      height: 552px;
+    }
+    #s1-stamp {
+      position: absolute;
+      left: 250px;
+      top: 330px;
+      padding: 16px 46px;
+      border-radius: 22px;
+      font: 400 120px "Anton", sans-serif;
+      letter-spacing: 0.04em;
+      color: #ff3b2f;
+      border: 10px solid #ff3b2f;
+      background: rgba(10, 10, 16, 0.55);
+      box-shadow:
+        0 0 34px rgba(255, 59, 47, 0.85),
+        inset 0 0 20px rgba(255, 59, 47, 0.4);
+      text-shadow: 0 0 20px rgba(255, 59, 47, 0.8);
+      white-space: nowrap;
+      transform: rotate(-6deg);
+    }
+    #s1-real {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      text-align: center;
+      top: 1290px;
+    }
+    #s1-real .pill {
+      position: relative;
+    }
+    #s1-near {
+      top: 1400px;
+      font-size: 96px;
+    }
+    /* venus reveal */
+    #s1-vf {
+      left: 130px;
+      top: 470px;
+      width: 820px;
+      height: 820px;
+    }
+    #s1-vt {
+      top: 1300px;
+      font-size: 250px;
+    }
+    #s1-vp {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      text-align: center;
+      top: 320px;
+    }
+    #s1-vp .pill {
+      position: relative;
+    }
+  </style>
+  <div id="root" data-composition-id="s1" data-width="1080" data-height="1920">
+    <!-- AI1 part A: astronaut, sun rising in the west -->
+    <div id="s1-w1" class="wrap">
+      <video id="s1-v1" class="clip vid" src="assets/video/AI1.mp4" data-start="0" data-duration="3.0" data-media-start="0" data-track-index="0" muted playsinline></video>
+      <div class="shade"></div>
+    </div>
+    <div id="s1-l1" class="big ctr gold"><span class="shine">1 DAY &gt;<i class="sw" id="s1-sw1"></i></span></div>
+    <div id="s1-l2" class="big ctr">1 YEAR?!</div>
+    <div id="s1-tag"><span class="pill gold">VENUS • शुक्र ग्रह</span></div>
+
+    <!-- birthday graphic -->
+    <div id="s1-bday" class="full">
+      <svg id="s1-dayring" viewBox="0 0 380 380">
+        <circle cx="190" cy="190" r="160" fill="none" stroke="rgba(255,200,61,0.18)" stroke-width="26" />
+        <circle id="s1-dayarc" cx="190" cy="190" r="160" fill="none" stroke="#ffc83d" stroke-width="26" stroke-linecap="round" transform="rotate(-90 190 190)" class="glw" stroke-dasharray="1005" stroke-dashoffset="1005" />
+        <circle cx="190" cy="190" r="70" fill="#ffb02e" class="glw" />
+        <g stroke="#ffc83d" stroke-width="10" stroke-linecap="round">
+          <line x1="190" y1="88" x2="190" y2="104" /><line x1="190" y1="276" x2="190" y2="292" /><line x1="88" y1="190" x2="104" y2="190" /><line x1="276" y1="190" x2="292" y2="190" />
+        </g>
+      </svg>
+      <div class="s1-lab gold" style="left: 110px; top: 730px">1 DAY</div>
+      <div id="s1-cal"><div id="s1-cal-top">MONTH</div><div id="s1-cal-num">1</div></div>
+      <div class="s1-lab" style="left: 580px; top: 730px">1 YEAR</div>
+      <svg id="s1-cake" viewBox="0 0 360 360">
+        <rect x="50" y="200" width="260" height="120" rx="20" fill="#ff7a1a" />
+        <rect x="50" y="200" width="260" height="34" rx="14" fill="#fff1d6" />
+        <path d="M50 232 q20 26 40 0 q20 26 40 0 q20 26 40 0 q20 26 40 0 q20 26 40 0 q20 26 40 0 q10 14 20 0" fill="#fff1d6" />
+        <rect x="80" y="120" width="200" height="86" rx="16" fill="#ffc83d" />
+        <rect x="30" y="316" width="300" height="20" rx="10" fill="#c9c9d6" />
+        <g fill="#fff"><rect x="120" y="66" width="14" height="56" rx="6" /><rect x="173" y="56" width="14" height="66" rx="6" /><rect x="226" y="66" width="14" height="56" rx="6" /></g>
+        <g fill="#ffd36a" class="glw"><ellipse cx="127" cy="52" rx="10" ry="16" /><ellipse cx="180" cy="40" rx="10" ry="16" /><ellipse cx="233" cy="52" rx="10" ry="16" /></g>
+      </svg>
+      <div id="s1-conf" class="full"></div>
+      <div id="s1-bd1" class="big ctr gold">BIRTHDAY!</div>
+      <div id="s1-bpan" class="panel" style="left: 130px">
+        <svg viewBox="0 0 64 64"><circle cx="32" cy="34" r="22" fill="none" stroke="#ffc83d" stroke-width="5" /><path d="M32 20v15l10 6" stroke="#ffc83d" stroke-width="5" fill="none" stroke-linecap="round" /></svg>
+        <span>BEFORE THE <em>DAY ENDS</em></span>
+      </div>
+    </div>
+
+    <!-- AI1 part B + compass -->
+    <div id="s1-w2" class="wrap">
+      <video id="s1-v2" class="clip vid" src="assets/video/AI1.mp4" data-start="5.28" data-duration="3.96" data-media-start="2.0" data-track-index="1" muted playsinline></video>
+      <div class="shade"></div>
+    </div>
+    <div id="s1-h1" class="big ctr">SUN RISES</div>
+    <div id="s1-h2" class="big ctr org">IN THE WEST</div>
+    <div id="s1-h3" class="big ctr">&amp; SETS IN THE <span class="gold">EAST</span></div>
+    <svg id="s1-comp" viewBox="0 0 700 700">
+      <circle cx="350" cy="350" r="300" fill="rgba(8,10,18,0.35)" stroke="rgba(255,255,255,0.55)" stroke-width="4" />
+      <circle id="s1-cring" cx="350" cy="350" r="300" fill="none" stroke="#ffc83d" stroke-width="6" stroke-dasharray="14 18" class="glw" />
+      <g font-family="Anton" font-size="78" text-anchor="middle" fill="#fff">
+        <text x="350" y="112">N</text><text x="350" y="650">S</text>
+        <text id="s1-W" x="96" y="378" fill="#ff7a1a">W</text><text id="s1-E" x="606" y="378">E</text>
+      </g>
+      <path id="s1-arc" d="M150 360 A200 200 0 0 1 550 360" fill="none" stroke="#ffc83d" stroke-width="8" stroke-dasharray="1 0" class="glw" />
+      <polygon id="s1-arrowhead" points="550,380 528,338 574,344" fill="#ffc83d" />
+      <circle id="s1-sun" cx="150" cy="360" r="38" fill="#ffd36a" class="glw" />
+    </svg>
+
+    <!-- FOOT1: real NASA SDO 2012 -->
+    <div id="s1-w3" class="wrap">
+      <video id="s1-v3" class="clip vid" src="assets/video/F1a.mp4" data-start="9.24" data-duration="2.66" data-media-start="0" data-track-index="2" muted playsinline></video>
+    </div>
+    <div id="s1-ff" class="frame ghost"></div>
+    <div id="s1-stamp">NOT A FILM</div>
+    <div id="s1-real"><span class="pill real"><b>REAL</b> • NASA SDO 2012</span></div>
+    <div id="s1-near" class="big ctr">OUR <span class="gold">CLOSEST</span> NEIGHBOUR</div>
+
+    <!-- VENUS reveal -->
+    <div id="s1-vf" class="frame"><img id="s1-vimg" class="ph" src="assets/img/IMG01.jpg" alt="" /><div class="credit">NASA • MARINER 10 • 1974</div></div>
+    <div id="s1-vp"><span class="pill">SHUKRA • <span class="hin">शुक्र</span></span></div>
+    <div id="s1-vt" class="big ctr gold">VENUS</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const all = ["#s1-l1", "#s1-l2", "#s1-tag", "#s1-bday", "#s1-w2", "#s1-h1", "#s1-h2", "#s1-h3", "#s1-comp", "#s1-w3", "#s1-ff", "#s1-stamp", "#s1-real", "#s1-near", "#s1-vf", "#s1-vp", "#s1-vt"];
+      gsap.set(all, { opacity: 0 });
+      tl.set(all, { opacity: 0 }, 0);
+      // --- 0.00 HOOK: AI1 push-in + "1 DAY > 1 YEAR?!"
+      FX.push(tl, "#s1-w1", 0, 3.0, 1.08);
+      tl.set("#s1-l1", { opacity: 1 }, 0);
+      tl.fromTo("#s1-l1", { scale: 1.6, filter: "blur(14px)" }, { scale: 1, filter: "blur(0px)", duration: 0.3, ease: "power4.out" }, 0);
+      FX.shake(tl, "#s1-l1", 0.3);
+      tl.set("#s1-l2", { opacity: 1 }, 0.55);
+      tl.fromTo("#s1-l2", { scale: 1.6, filter: "blur(14px)" }, { scale: 1, filter: "blur(0px)", duration: 0.3, ease: "power4.out", immediateRender: false }, 0.55);
+      FX.chroma(tl, "#s1-l2", 0.85);
+      FX.sweep(tl, "#s1-sw1", 1.9, 0.6);
+      FX.popUp(tl, "#s1-tag", 1.1);
+      tl.to("#s1-l1", { y: -12, duration: 2.2, ease: "none" }, 0.6);
+      tl.to("#s1-l2", { y: 12, duration: 2.2, ease: "none" }, 0.6);
+      // whip-pan out
+      tl.to(["#s1-w1", "#s1-l1", "#s1-l2", "#s1-tag"], { x: -1300, filter: "blur(30px)", duration: 0.2, ease: "power3.in" }, 2.82);
+      tl.set(["#s1-w1", "#s1-l1", "#s1-l2", "#s1-tag"], { opacity: 0 }, 3.02);
+      // --- 3.00 birthday before the day ends
+      tl.set("#s1-bday", { opacity: 1 }, 3.0);
+      tl.fromTo("#s1-bday", { x: 1300, filter: "blur(30px)" }, { x: 0, filter: "blur(0px)", duration: 0.24, ease: "power3.out" }, 3.0);
+      tl.fromTo("#s1-dayarc", { strokeDashoffset: 1005 }, { strokeDashoffset: 1005 * 0.62, duration: 2.2, ease: "none" }, 3.0);
+      const calNum = document.getElementById("s1-cal-num");
+      const calTop = document.getElementById("s1-cal-top");
+      const mon = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
+      const co = { v: 0 };
+      tl.fromTo(co, { v: 0 }, { v: 11.99, duration: 0.95, ease: "power1.in", onUpdate: () => { const i = Math.floor(co.v); calNum.textContent = String(i + 1); calTop.textContent = mon[i]; } }, 3.0);
+      tl.fromTo("#s1-cal-num", { rotationX: 0 }, { rotationX: -80, duration: 0.08, ease: "none", yoyo: true, repeat: 11 }, 3.0);
+      tl.set("#s1-cal-num", { rotationX: 0 }, 3.97);
+      tl.to("#s1-cal", { borderColor: "#ff3b2f", boxShadow: "0 0 40px rgba(255,59,47,0.8)", duration: 0.15 }, 3.94);
+      FX.popUp(tl, "#s1-cake", 3.6, 0.42);
+      FX.pop(tl, "#s1-bd1", 3.94, 0.3);
+      FX.shake(tl, "#s1-bd1", 4.24);
+      FX.slideIn(tl, "#s1-bpan", 4.3);
+      // confetti
+      const cb = document.getElementById("s1-conf");
+      const r = FX.rng(5);
+      const cols = ["#ffc83d", "#ff7a1a", "#ff3b2f", "#ffffff", "#7ad7ff"];
+      for (let i = 0; i < 46; i++) {
+        const c = document.createElement("div");
+        c.className = "conf";
+        c.style.background = cols[i % 5];
+        c.style.left = "530px";
+        c.style.top = "900px";
+        cb.appendChild(c);
+        const a = r() * Math.PI * 2;
+        const v = 260 + r() * 420;
+        tl.fromTo(c, { x: 0, y: 0, rotation: 0, opacity: 1 }, { x: Math.cos(a) * v, y: Math.sin(a) * v + 380, rotation: r() * 720, opacity: 0, duration: 1.3, ease: "power2.out" }, 3.94);
+      }
+      tl.set(cb.children, { opacity: 0 }, 0);
+      // zoom-through out
+      tl.to("#s1-bday", { scale: 2.4, opacity: 0, filter: "blur(16px)", duration: 0.22, ease: "power3.in" }, 5.08);
+      // --- 5.28 sun rises in the WEST (compass)
+      tl.set("#s1-w2", { opacity: 1 }, 5.28);
+      tl.fromTo("#s1-w2", { scale: 0.55, filter: "blur(18px)" }, { scale: 1.0, filter: "blur(0px)", duration: 0.3, ease: "power3.out" }, 5.28);
+      tl.fromTo("#s1-w2 video", { scale: 1 }, { scale: 1.08, duration: 3.96, ease: "none" }, 5.28);
+      FX.kinetic(tl, document.getElementById("s1-h1"), 5.4);
+      tl.set("#s1-h2", { opacity: 1 }, 5.76);
+      tl.fromTo("#s1-h2", { scale: 1.25, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)", immediateRender: false }, 5.76);
+      FX.shake(tl, "#s1-h2", 6.0);
+      FX.popUp(tl, "#s1-comp", 5.5);
+      tl.fromTo("#s1-cring", { rotation: 0 }, { rotation: 180, svgOrigin: "350 350", duration: 3.6, ease: "none" }, 5.5);
+      tl.fromTo("#s1-W", { scale: 1 }, { scale: 1.5, svgOrigin: "96 352", duration: 0.25, ease: "back.out(3)", yoyo: true, repeat: 1 }, 5.76);
+      FX.draw(tl, "#s1-arc", 5.8, 2.1);
+      tl.set("#s1-arrowhead", { opacity: 0 }, 0);
+      tl.to("#s1-arrowhead", { opacity: 1, duration: 0.1 }, 7.84);
+      const sun = { a: Math.PI };
+      tl.fromTo(sun, { a: Math.PI }, { a: 0, duration: 2.1, ease: "sine.inOut", onUpdate: () => { const s = document.getElementById("s1-sun"); s.setAttribute("cx", 350 + 200 * Math.cos(sun.a)); s.setAttribute("cy", 360 - 200 * Math.sin(sun.a)); } }, 5.8);
+      tl.to("#s1-E", { fill: "#ff7a1a", duration: 0.1 }, 7.48);
+      tl.fromTo("#s1-E", { scale: 1 }, { scale: 1.5, svgOrigin: "606 352", duration: 0.25, ease: "back.out(3)", yoyo: true, repeat: 1, immediateRender: false }, 7.48);
+      FX.pop(tl, "#s1-h3", 7.48, 0.3);
+      FX.shake(tl, "#s1-h3", 7.84);
+      // glitch out at "film"
+      tl.set(["#s1-w2", "#s1-h1", "#s1-h2", "#s1-h3", "#s1-comp"], { opacity: 0 }, 9.24);
+      // --- 9.24 REAL NASA SDO footage
+      tl.set(["#s1-w3", "#s1-ff"], { opacity: 1 }, 9.24);
+      tl.fromTo("#s1-w3", { x: -40 }, { x: 0, duration: 0.13, ease: "steps(3)" }, 9.24);
+      FX.push(tl, "#s1-w3 video", 9.24, 2.66, 1.06);
+      tl.set("#s1-stamp", { opacity: 1 }, 9.52);
+      tl.fromTo("#s1-stamp", { scale: 2.2, rotation: -6 }, { scale: 1, rotation: -6, duration: 0.2, ease: "power4.in" }, 9.52);
+      FX.shake(tl, "#s1-stamp", 9.72);
+      FX.slideIn(tl, "#s1-real", 9.8, 140);
+      FX.kinetic(tl, document.getElementById("s1-near"), 10.6, { stagger: 0.018, y: 50 });
+      tl.to(["#s1-w3", "#s1-ff", "#s1-stamp", "#s1-real", "#s1-near"], { scale: 1.6, opacity: 0, duration: 0.3, ease: "power3.in" }, 11.6);
+      // --- 11.90 star-streak warp -> IMG01 + VENUS
+      tl.set("#s1-vf", { opacity: 1 }, 11.9);
+      tl.fromTo("#s1-vf", { scale: 0.3, filter: "blur(20px)" }, { scale: 1, filter: "blur(0px)", duration: 0.34, ease: "power4.out" }, 11.9);
+      FX.kb(tl, "#s1-vimg", 11.9, 1.4, 0, -20);
+      FX.slam(tl, "#s1-vt", 12.24);
+      FX.chroma(tl, "#s1-vt", 12.24);
+      FX.popUp(tl, "#s1-vp", 12.5);
+      window.__timelines["s1"] = tl;
+    })();
+  </script>
+</template>

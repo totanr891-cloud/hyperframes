@@ -1,0 +1,164 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    #s7-yr {
+      top: 180px;
+      font-size: 240px;
+    }
+    #s7-vf {
+      left: 220px;
+      top: 470px;
+      width: 640px;
+      height: 856px;
+    }
+    #s7-lt1 {
+      top: 1360px;
+    }
+    #s7-lt2 {
+      top: 1280px;
+    }
+    #s7-land {
+      top: 220px;
+      font-size: 170px;
+    }
+    #s7-sf {
+      left: 110px;
+      top: 190px;
+      width: 860px;
+      height: 764px;
+    }
+    #s7-pf {
+      left: 60px;
+      top: 190px;
+      width: 960px;
+      height: 820px;
+    }
+    #s7-real {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      text-align: center;
+      top: 1040px;
+    }
+    #s7-real .pill {
+      position: relative;
+    }
+    #s7-cd {
+      position: absolute;
+      left: 250px;
+      top: 1150px;
+      width: 580px;
+      height: 250px;
+      border-radius: 30px;
+      background: rgba(10, 6, 4, 0.78);
+      border: 2px solid #ff3b2f;
+      box-shadow:
+        0 0 30px rgba(255, 59, 47, 0.6),
+        inset 0 0 24px rgba(255, 59, 47, 0.25);
+      text-align: center;
+    }
+    #s7-cdl {
+      font: 800 32px "Montserrat", sans-serif;
+      letter-spacing: 0.2em;
+      color: #ffc83d;
+      margin-top: 18px;
+    }
+    #s7-cdn {
+      font: 400 160px "Anton", sans-serif;
+      line-height: 1.05;
+      color: #ff3b2f;
+      text-shadow: 0 0 26px rgba(255, 59, 47, 0.9);
+      letter-spacing: 0.04em;
+    }
+    #s7-static {
+      background: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.14) 0px, rgba(0, 0, 0, 0.3) 3px, rgba(255, 255, 255, 0.08) 6px);
+      background-color: rgba(10, 10, 14, 0.82);
+    }
+    #s7-lost {
+      top: 820px;
+      font-size: 190px;
+    }
+  </style>
+  <div id="root" data-composition-id="s7" data-width="1080" data-height="1920">
+    <div id="s7-A" class="full">
+      <div id="s7-yr" class="big ctr gold"><span id="s7-y">1970</span></div>
+      <div id="s7-vf" class="frame"><img id="s7-vimg" class="ph" src="assets/img/IMG07.jpg" alt="" /><div class="credit">VENERA PROBE • USSR</div></div>
+      <div id="s7-lt1" class="lt">VENERA 7 • 1970<small>FIRST LANDING ON VENUS</small></div>
+    </div>
+    <div id="s7-B" class="full">
+      <div id="s7-wb" class="wrap">
+        <video id="s7-vb" class="clip vid" src="assets/video/AI4.mp4" data-start="1.94" data-duration="1.88" data-media-start="0.2" data-track-index="0" muted playsinline></video>
+        <div class="shade"></div>
+      </div>
+      <div id="s7-land" class="big ctr org">TOUCHDOWN</div>
+      <div id="s7-lt2" class="lt">VENERA 13 • USSR • 1982<small>LANDED ON VENUS</small></div>
+    </div>
+    <div id="s7-C" class="full">
+      <div id="s7-sf" class="frame"><img id="s7-simg" class="ph" src="assets/img/IMG06.jpg" alt="" /><div class="credit">VENERA DESCENT CAPSULE</div></div>
+    </div>
+    <div id="s7-D" class="full">
+      <div id="s7-pf" class="frame"><img id="s7-pimg" class="ph" src="assets/img/IMG05.jpg" alt="" /><div class="credit">VENERA 13 • 1982</div></div>
+      <div id="s7-real"><span class="pill real"><b>REAL</b> PHOTO FROM VENUS SURFACE</span></div>
+    </div>
+    <div id="s7-cd"><div id="s7-cdl">SURVIVED ONLY</div><div id="s7-cdn">127:00</div></div>
+    <div id="s7-E" class="full">
+      <div id="s7-static" class="full"></div>
+      <div id="s7-lost" class="big ctr redt">SIGNAL LOST</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const O = 73.5;
+      const T = (g) => g - O;
+      const tl = gsap.timeline({ paused: true });
+      gsap.set(["#s7-B", "#s7-C", "#s7-D", "#s7-E", "#s7-cd", "#s7-lt1", "#s7-lt2", "#s7-land", "#s7-real", "#s7-vf"], { opacity: 0 });
+      tl.set(["#s7-B", "#s7-C", "#s7-D", "#s7-E", "#s7-cd", "#s7-lt1", "#s7-lt2", "#s7-land", "#s7-real", "#s7-vf"], { opacity: 0 }, 0);
+      // A: star-warp in, year counter 1970 -> 1982 lands on "1982"
+      tl.fromTo("#s7-yr", { scale: 0.4, opacity: 0, filter: "blur(16px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "power3.out" }, 0);
+      FX.num(tl, document.getElementById("s7-y"), 1970, 1982, T(73.78), 0.28);
+      FX.chroma(tl, "#s7-yr", T(73.78));
+      FX.popUp(tl, "#s7-vf", T(73.9));
+      FX.kb(tl, "#s7-vimg", T(73.9), 1.6, 0, -20);
+      FX.slideIn(tl, "#s7-lt1", T(74.2));
+      // whip to B
+      tl.to("#s7-A", { x: -1300, filter: "blur(30px)", duration: 0.2, ease: "power3.in" }, T(75.44) - 0.2);
+      tl.set("#s7-A", { opacity: 0 }, T(75.44));
+      tl.set("#s7-B", { opacity: 1 }, T(75.44));
+      tl.fromTo("#s7-B", { x: 1300, filter: "blur(30px)" }, { x: 0, filter: "blur(0px)", duration: 0.22, ease: "power3.out" }, T(75.44));
+      FX.push(tl, "#s7-vb", T(75.44), 1.88, 1.08);
+      FX.slideIn(tl, "#s7-lt2", T(75.6));
+      FX.pop(tl, "#s7-land", T(76.46), 0.26);
+      FX.shake(tl, "#s7-land", T(76.6));
+      // light-leak to C + countdown
+      tl.to("#s7-B", { opacity: 0, duration: 0.15 }, T(77.24));
+      tl.set("#s7-C", { opacity: 1 }, T(77.32));
+      FX.popUp(tl, "#s7-sf", T(77.32));
+      FX.kb(tl, "#s7-simg", T(77.32), 1.4, -20, 0);
+      FX.pop(tl, "#s7-cd", T(77.64), 0.28);
+      FX.shake(tl, "#s7-cd", T(77.64));
+      const cd = document.getElementById("s7-cdn");
+      const co = { v: 127 * 60 };
+      tl.fromTo(co, { v: 127 * 60 }, { v: 0, duration: T(81.08) - T(78.2), ease: "power1.in", onUpdate: () => { const s = Math.max(0, Math.round(co.v)); const m = Math.floor(s / 60); const ss = s % 60; cd.textContent = `${String(m).padStart(2, "0")}:${String(ss).padStart(2, "0")}`; } }, T(78.2));
+      // whip to D: real Venera 13 photo, slow scroll
+      tl.to("#s7-C", { x: -1300, filter: "blur(30px)", duration: 0.18, ease: "power3.in" }, T(78.7) - 0.18);
+      tl.set("#s7-C", { opacity: 0 }, T(78.7));
+      tl.set("#s7-D", { opacity: 1 }, T(78.7));
+      tl.fromTo("#s7-D", { x: 1300, filter: "blur(30px)" }, { x: 0, filter: "blur(0px)", duration: 0.2, ease: "power3.out" }, T(78.7));
+      tl.fromTo("#s7-pimg", { scale: 1.2, x: 70 }, { scale: 1.2, x: -70, duration: 2.4, ease: "none" }, T(78.7));
+      FX.slideIn(tl, "#s7-real", T(79.0), 140);
+      tl.to("#s7-cd", { borderColor: "#ff0000", boxShadow: "0 0 60px rgba(255,0,0,0.9)", duration: 0.2, yoyo: true, repeat: 3 }, T(80.2));
+      // SIGNAL LOST
+      tl.set("#s7-E", { opacity: 1 }, T(81.08));
+      tl.set(["#s7-D", "#s7-cd"], { opacity: 0 }, T(81.08));
+      tl.fromTo("#s7-static", { backgroundPositionY: "0px" }, { backgroundPositionY: "60px", duration: 0.1, ease: "steps(3)", repeat: 5 }, T(81.08));
+      FX.pop(tl, "#s7-lost", T(81.08), 0.2);
+      FX.chroma(tl, "#s7-lost", T(81.2));
+      FX.chroma(tl, "#s7-lost", T(81.5));
+      window.__timelines["s7"] = tl;
+    })();
+  </script>
+</template>

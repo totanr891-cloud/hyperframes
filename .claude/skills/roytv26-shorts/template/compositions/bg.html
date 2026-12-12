@@ -1,0 +1,163 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #070b14;
+    }
+    .bg-l {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+    }
+    #bg-space {
+      background: radial-gradient(130% 80% at 50% 40%, #120d22 0%, #070814 60%, #03040a 100%);
+    }
+    .bg-neb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(60px);
+    }
+    .bg-starl {
+      position: absolute;
+      left: 0;
+      top: -200px;
+      width: 1080px;
+      height: 2320px;
+    }
+    .star {
+      position: absolute;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow: 0 0 6px rgba(255, 255, 255, 0.8);
+    }
+    .dust {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255, 190, 120, 0.55);
+      filter: blur(1px);
+    }
+    #bg-vglow {
+      position: absolute;
+      left: 640px;
+      top: 1380px;
+      width: 1100px;
+      height: 1100px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 170, 70, 0.4) 0%, rgba(255, 122, 26, 0.16) 40%, rgba(255, 122, 26, 0) 70%);
+    }
+    #bg-data {
+      background: radial-gradient(120% 70% at 50% 35%, #0e1526 0%, #070b14 70%);
+    }
+    .bg-grid {
+      position: absolute;
+      left: -120px;
+      top: -120px;
+      width: 1320px;
+      height: 2160px;
+      background-image:
+        linear-gradient(rgba(255, 200, 61, 0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 200, 61, 0.1) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+    .part {
+      position: absolute;
+      border-radius: 50%;
+      background: #ffc83d;
+      box-shadow: 0 0 8px rgba(255, 200, 61, 0.9);
+    }
+    #bg-heat {
+      background: radial-gradient(120% 70% at 50% 75%, #3a1408 0%, #1a0d07 55%, #0c0603 100%);
+    }
+    #bg-heat .bg-grid {
+      background-image:
+        linear-gradient(rgba(255, 110, 30, 0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 110, 30, 0.1) 1px, transparent 1px);
+    }
+    .ember {
+      position: absolute;
+      border-radius: 50%;
+      background: radial-gradient(circle, #fff1c0 0%, #ff8a1f 45%, rgba(255, 80, 0, 0) 75%);
+    }
+    #bg-shimmer {
+      position: absolute;
+      left: 0;
+      top: 1100px;
+      width: 1080px;
+      height: 820px;
+      background: repeating-linear-gradient(0deg, rgba(255, 120, 40, 0.06) 0px, rgba(255, 120, 40, 0) 14px, rgba(255, 120, 40, 0.06) 28px);
+      filter: blur(3px);
+    }
+  </style>
+  <div id="root" data-composition-id="bg" data-width="1080" data-height="1920">
+    <div id="bg-space" class="bg-l">
+      <div class="bg-neb" style="left: -260px; top: 120px; width: 900px; height: 700px; background: rgba(150, 60, 200, 0.28)"></div>
+      <div class="bg-neb" style="left: 420px; top: 760px; width: 900px; height: 800px; background: rgba(255, 110, 30, 0.2)"></div>
+      <div class="bg-neb" style="left: -100px; top: 1300px; width: 700px; height: 500px; background: rgba(110, 50, 180, 0.22)"></div>
+      <div id="bg-s1" class="bg-starl"></div>
+      <div id="bg-s2" class="bg-starl"></div>
+      <div id="bg-s3" class="bg-starl"></div>
+      <div id="bg-dust" class="bg-starl"></div>
+      <div id="bg-vglow"></div>
+    </div>
+    <div id="bg-data" class="bg-l">
+      <div id="bg-grid1" class="bg-grid"></div>
+      <div id="bg-parts" class="bg-starl"></div>
+    </div>
+    <div id="bg-heat" class="bg-l">
+      <div id="bg-grid2" class="bg-grid"></div>
+      <div id="bg-shimmer"></div>
+      <div id="bg-embers" class="bg-starl"></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const D = 115;
+      const tl = gsap.timeline({ paused: true });
+      // star layers (parallax)
+      FX.stars(document.getElementById("bg-s1"), 140, 11, 1080, 2320);
+      FX.stars(document.getElementById("bg-s2"), 70, 23, 1080, 2320);
+      FX.stars(document.getElementById("bg-s3"), 30, 37, 1080, 2320);
+      FX.stars(document.getElementById("bg-dust"), 40, 41, 1080, 2320, "dust");
+      FX.stars(document.getElementById("bg-parts"), 46, 53, 1080, 2320, "part");
+      const r = FX.rng(77);
+      const eb = document.getElementById("bg-embers");
+      for (let i = 0; i < 36; i++) {
+        const e = document.createElement("div");
+        e.className = "ember";
+        const s = 8 + r() * 18;
+        e.style.cssText = `left:${r() * 1080}px;top:${600 + r() * 1700}px;width:${s}px;height:${s}px`;
+        eb.appendChild(e);
+      }
+      tl.fromTo("#bg-s1", { y: 0 }, { y: 60, duration: D, ease: "none" }, 0);
+      tl.fromTo("#bg-s2", { y: 0 }, { y: 130, duration: D, ease: "none" }, 0);
+      tl.fromTo("#bg-s3", { y: 0, x: 0 }, { y: 200, x: -40, duration: D, ease: "none" }, 0);
+      tl.fromTo("#bg-dust", { y: 0, x: 0 }, { y: 180, x: 60, duration: D, ease: "none" }, 0);
+      tl.fromTo("#bg-vglow", { scale: 0.92 }, { scale: 1.08, duration: 3, ease: "sine.inOut", yoyo: true, repeat: FX.reps(D, 3) }, 0);
+      tl.fromTo("#bg-grid1", { x: 0, y: 0 }, { x: 60, y: 60, duration: 4, ease: "none", repeat: FX.reps(D, 4) }, 0);
+      tl.fromTo("#bg-grid2", { x: 0, y: 0 }, { x: -60, y: 60, duration: 5, ease: "none", repeat: FX.reps(D, 5) }, 0);
+      tl.fromTo("#bg-parts", { y: 0 }, { y: -200, duration: D, ease: "none" }, 0);
+      tl.fromTo("#bg-embers", { y: 0 }, { y: -1400, duration: 22, ease: "none", repeat: FX.reps(D, 22) }, 0);
+      tl.fromTo("#bg-shimmer", { y: 0 }, { y: -28, duration: 0.5, ease: "none", repeat: FX.reps(D, 0.5) }, 0);
+      // look schedule
+      const looks = [
+        [0, "s"], [13.22, "d"], [23.94, "s"], [36, "d"], [48.94, "h"], [63.6, "d"], [73.5, "h"], [81.74, "s"],
+      ];
+      const ids = { s: "#bg-space", d: "#bg-data", h: "#bg-heat" };
+      tl.set(["#bg-data", "#bg-heat"], { opacity: 0 }, 0);
+      tl.set("#bg-space", { opacity: 1 }, 0);
+      looks.forEach(([t, k], i) => {
+        if (i === 0) return;
+        const prev = looks[i - 1][1];
+        if (prev === k) return;
+        tl.to(ids[k], { opacity: 1, duration: 0.2, ease: "none" }, t - 0.1);
+        tl.to(ids[prev], { opacity: 0, duration: 0.2, ease: "none" }, t - 0.1);
+      });
+      window.__timelines["bg"] = tl;
+    })();
+  </script>
+</template>

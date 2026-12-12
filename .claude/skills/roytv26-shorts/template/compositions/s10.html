@@ -1,0 +1,227 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    #s10-ttl {
+      top: 170px;
+      font-size: 120px;
+    }
+    #s10-mf {
+      left: 60px;
+      top: 440px;
+      width: 960px;
+      height: 720px;
+    }
+    #s10-tri {
+      position: absolute;
+      left: 60px;
+      top: 1200px;
+      width: 960px;
+      height: 30px;
+      border-radius: 15px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 0 24px rgba(255, 153, 51, 0.6);
+    }
+    #s10-tri div {
+      flex: 1;
+    }
+    #s10-p1 {
+      left: 190px;
+      top: 1290px;
+    }
+    #s10-sf {
+      left: 110px;
+      top: 230px;
+      width: 860px;
+      height: 845px;
+    }
+    #s10-lt1 {
+      top: 1140px;
+    }
+    #s10-tg {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      text-align: center;
+      top: 260px;
+    }
+    #s10-tg .pill {
+      position: relative;
+      font-size: 54px;
+    }
+    #s10-lt2 {
+      top: 1300px;
+    }
+    #s10-of {
+      left: 110px;
+      top: 220px;
+      width: 860px;
+      height: 767px;
+    }
+    #s10-st {
+      top: 1040px;
+      font-size: 150px;
+    }
+    #s10-eq {
+      top: 1210px;
+      font-size: 110px;
+    }
+    #s10-hp {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      text-align: center;
+      top: 1360px;
+    }
+    #s10-hp .pill {
+      position: relative;
+    }
+    #s10-eg {
+      left: 330px;
+      top: 230px;
+      width: 420px;
+      height: 420px;
+      background-size: 840px 420px;
+    }
+    #s10-egr {
+      left: 290px;
+      top: 190px;
+      width: 500px;
+      height: 500px;
+      border-style: dashed;
+      border-width: 4px;
+    }
+    #s10-e1 {
+      top: 720px;
+      font-size: 200px;
+    }
+    #s10-e1 small {
+      font-size: 110px;
+      color: #fff;
+      margin-left: 14px;
+    }
+    #s10-e2 {
+      top: 930px;
+      font-size: 130px;
+    }
+    #s10-e3 {
+      top: 1100px;
+      font-size: 118px;
+    }
+    #s10-e4 {
+      top: 1225px;
+      font-size: 118px;
+    }
+    #s10-bub {
+      position: absolute;
+      left: 290px;
+      top: 1380px;
+      width: 500px;
+      height: 170px;
+    }
+  </style>
+  <div id="root" data-composition-id="s10" data-width="1080" data-height="1920">
+    <div id="s10-A" class="full">
+      <div id="s10-ttl" class="big ctr"><span style="color: #ff9933">INDIA</span> JOINS THE RACE</div>
+      <div id="s10-mf" class="frame"><img id="s10-mimg" class="ph" src="assets/img/IMG16.jpg" alt="" /><div class="credit">ISRO • MISSION CONTROL</div></div>
+      <div id="s10-tri"><div style="background: #ff9933"></div><div style="background: #ffffff"></div><div style="background: #138808"></div></div>
+      <div id="s10-p1" class="panel">
+        <svg viewBox="0 0 64 64"><path d="M32 4c8 8 12 18 12 30l-6 10H26l-6-10c0-12 4-22 12-30z" fill="none" stroke="#ffc83d" stroke-width="5" stroke-linejoin="round" /><circle cx="32" cy="26" r="6" fill="#ffc83d" /><path d="M26 44l-6 14M38 44l6 14M32 46v14" stroke="#ff7a1a" stroke-width="5" stroke-linecap="round" /></svg>
+        <span>NEXT STOP: <em>VENUS</em></span>
+      </div>
+    </div>
+    <div id="s10-B" class="full">
+      <div id="s10-sf" class="frame"><img id="s10-simg" class="ph" src="assets/img/IMG17.jpg" alt="" /><div class="credit">CONCEPT ART</div></div>
+      <div id="s10-lt1" class="lt">SHUKRAYAAN • ISRO<small>VENUS ORBITER MISSION</small></div>
+    </div>
+    <div id="s10-C" class="full">
+      <div id="s10-wc" class="wrap">
+        <video id="s10-vc" class="clip vid" src="assets/video/AI7.mp4" data-start="3.04" data-duration="1.3" data-media-start="0.6" data-track-index="0" muted playsinline></video>
+        <div class="shade"></div>
+      </div>
+      <div id="s10-tg"><span class="pill gold">TARGET: ~2028</span></div>
+      <div id="s10-lt2" class="lt"><span class="hin">शुक्रयान</span> • SHUKRAYAAN<small>ISRO • ORBITING VENUS</small></div>
+    </div>
+    <div id="s10-D" class="full">
+      <div id="s10-of" class="frame"><img id="s10-oimg" class="ph" src="assets/img/IMG11.jpg" alt="" /><div class="credit">THE MORNING STAR</div></div>
+      <div id="s10-st" class="big ctr gold">SUBAH KA TARA</div>
+      <div id="s10-eq" class="big ctr">= VENUS</div>
+      <div id="s10-hp"><span class="pill"><span class="hin">सुबह का तारा</span></span></div>
+    </div>
+    <div id="s10-E" class="full">
+      <div id="s10-egr" class="ring"></div>
+      <div id="s10-eg" class="globe"></div>
+      <div id="s10-e1" class="big ctr gold"><span id="s10-c">0</span><small>DAYS</small></div>
+      <div id="s10-e2" class="big ctr">= <span class="org">1 DAY</span></div>
+      <div id="s10-e3" class="big ctr">COULD YOU</div>
+      <div id="s10-e4" class="big ctr gold">LIVE HERE?</div>
+      <svg id="s10-bub" viewBox="0 0 500 170">
+        <path d="M40 10 H460 a30 30 0 0 1 30 30 V110 a30 30 0 0 1 -30 30 H150 L100 168 L106 140 H40 a30 30 0 0 1 -30 -30 V40 a30 30 0 0 1 30 -30z" fill="#ff7a1a" stroke="#ffc83d" stroke-width="4" class="glw" />
+        <g fill="#fff"><circle cx="90" cy="75" r="10" /><circle cx="122" cy="75" r="10" /><circle cx="154" cy="75" r="10" /></g>
+        <text x="320" y="96" text-anchor="middle" font-family="Anton" font-size="66" fill="#fff" letter-spacing="2">COMMENT</text>
+      </svg>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const O = 101.26;
+      const T = (g) => g - O;
+      const tl = gsap.timeline({ paused: true });
+      gsap.set(["#s10-B", "#s10-C", "#s10-D", "#s10-E", "#s10-ttl", "#s10-tri", "#s10-p1", "#s10-lt1", "#s10-tg", "#s10-lt2", "#s10-st", "#s10-eq", "#s10-hp", "#s10-e1", "#s10-e2", "#s10-e3", "#s10-e4", "#s10-bub"], { opacity: 0 });
+      tl.set(["#s10-B", "#s10-C", "#s10-D", "#s10-E", "#s10-ttl", "#s10-tri", "#s10-p1", "#s10-lt1", "#s10-tg", "#s10-lt2", "#s10-st", "#s10-eq", "#s10-hp", "#s10-e1", "#s10-e2", "#s10-e3", "#s10-e4", "#s10-bub"], { opacity: 0 }, 0);
+      // A: India / ISRO mission control
+      FX.popUp(tl, "#s10-mf", 0);
+      FX.kb(tl, "#s10-mimg", 0, 1.78, -30, 0);
+      FX.kinetic(tl, document.getElementById("s10-ttl"), T(101.4), { stagger: 0.018 });
+      tl.set("#s10-tri", { opacity: 1 }, T(101.6));
+      tl.fromTo("#s10-tri", { clipPath: "inset(0% 100% 0% 0% round 15px)" }, { clipPath: "inset(0% 0% 0% 0% round 15px)", duration: 0.5, ease: "power3.inOut" }, T(101.6));
+      FX.slideIn(tl, "#s10-p1", T(102.1));
+      // whip to B: Shukrayaan concept
+      tl.to("#s10-A", { x: -1300, filter: "blur(30px)", duration: 0.2, ease: "power3.in" }, T(103.04) - 0.2);
+      tl.set("#s10-A", { opacity: 0 }, T(103.04));
+      tl.set("#s10-B", { opacity: 1 }, T(103.04));
+      tl.fromTo("#s10-B", { x: 1300, filter: "blur(30px)" }, { x: 0, filter: "blur(0px)", duration: 0.22, ease: "power3.out" }, T(103.04));
+      FX.kb(tl, "#s10-simg", T(103.04), 1.26, 0, -20);
+      FX.slideIn(tl, "#s10-lt1", T(103.3));
+      FX.chroma(tl, "#s10-lt1", T(103.56));
+      // star-warp to C: AI7 spacecraft at Venus
+      tl.to("#s10-B", { scale: 1.6, opacity: 0, duration: 0.2, ease: "power3.in" }, T(104.1));
+      tl.set("#s10-C", { opacity: 1 }, T(104.3));
+      tl.fromTo("#s10-wc", { scale: 0.4, filter: "blur(18px)" }, { scale: 1, filter: "blur(0px)", duration: 0.3, ease: "power4.out" }, T(104.3));
+      FX.push(tl, "#s10-vc", T(104.3), 1.3, 1.08);
+      FX.pop(tl, "#s10-tg", T(104.5), 0.3);
+      FX.slideIn(tl, "#s10-lt2", T(104.6));
+      // leak to D: morning star
+      tl.to("#s10-C", { opacity: 0, duration: 0.15 }, T(105.52));
+      tl.set("#s10-D", { opacity: 1 }, T(105.6));
+      FX.popUp(tl, "#s10-of", T(105.6));
+      FX.kb(tl, "#s10-oimg", T(105.6), 2.0, 30, -10);
+      FX.popUp(tl, "#s10-hp", T(105.9));
+      FX.kinetic(tl, document.getElementById("s10-st"), T(106.4), { stagger: 0.025 });
+      FX.pop(tl, "#s10-eq", T(106.9), 0.3);
+      FX.shake(tl, "#s10-eq", T(107.0));
+      // zoom-through to E: end card
+      tl.to("#s10-D", { scale: 2.4, opacity: 0, filter: "blur(16px)", duration: 0.2, ease: "power3.in" }, T(107.6) - 0.2);
+      tl.set("#s10-E", { opacity: 1 }, T(107.6));
+      tl.fromTo("#s10-eg", { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.6)" }, T(107.6));
+      tl.fromTo("#s10-eg", { backgroundPosition: "0px 0px" }, { backgroundPosition: "-840px 0px", duration: 7.4, ease: "none" }, T(107.6));
+      tl.fromTo("#s10-egr", { scale: 0.6, opacity: 0, rotation: 0 }, { scale: 1, opacity: 1, rotation: 90, duration: 0.6, ease: "power3.out" }, T(107.7));
+      tl.to("#s10-egr", { rotation: 360, duration: 6.8, ease: "none" }, T(108.3));
+      FX.num(tl, document.getElementById("s10-c"), 0, 243, T(109.22), 1.0);
+      tl.set("#s10-e1", { opacity: 1 }, T(108.22));
+      FX.chroma(tl, "#s10-e1", T(109.22));
+      FX.pop(tl, "#s10-e2", T(110.36), 0.3);
+      FX.kinetic(tl, document.getElementById("s10-e3"), T(111.22), { stagger: 0.025 });
+      FX.pop(tl, "#s10-e4", T(111.7), 0.3);
+      FX.shake(tl, "#s10-e4", T(112.02));
+      FX.pop(tl, "#s10-bub", T(112.88), 0.32);
+      tl.fromTo("#s10-bub", { scale: 1 }, { scale: 1.08, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 6, immediateRender: false }, T(113.2));
+      window.__timelines["s10"] = tl;
+    })();
+  </script>
+</template>
