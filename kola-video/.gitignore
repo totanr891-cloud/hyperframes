@@ -1,0 +1,16 @@
+renders/
+.hyperframes/
+node_modules/
+assets/clips/
+assets/audio/
+assets/img/
+work/audio/*.wav
+work/snap*/
+work/src/
+*.mp4
+work/crops/
+work/sheets/
+work/*.jpg
+work/__pycache__/
+work/check.json
+work/pv/

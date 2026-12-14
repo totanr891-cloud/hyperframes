@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>The Deepest Hole Ever Dug — Fact TR</title>
+    <link rel="stylesheet" href="assets/lib/theme.css" />
+    <script src="assets/lib/gsap.min.js"></script>
+    <script src="assets/lib/d3-array.min.js"></script>
+    <script src="assets/lib/d3-geo.min.js"></script>
+    <script src="assets/lib/topojson-client.min.js"></script>
+    <script src="assets/data/world110m.js"></script>
+    <script src="assets/data/world50m.js"></script>
+    <script src="assets/lib/kola.js"></script>
+    <script src="assets/lib/kola-map.js"></script>
+    <script src="assets/lib/cues.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 100%; height: 100%; background: #000; overflow: hidden; }
+      #grain { position: absolute; inset: 0; z-index: 900; pointer-events: none; opacity: 0.55; mix-blend-mode: overlay; }
+      #logo { position: absolute; right: 46px; bottom: 34px; z-index: 950; font-family: "Bebas Neue", sans-serif;
+        font-size: 36px; line-height: 1; letter-spacing: 0.06em; color: rgba(255,255,255,0.6);
+        text-shadow: 0 2px 10px rgba(0,0,0,0.55); white-space: nowrap; }
+      #fadeout { position: absolute; inset: 0; z-index: 940; background: #000; opacity: 0; pointer-events: none; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="414.6" data-width="1920" data-height="1080">
+      <div id="s101" class="clip" data-composition-id="s101" data-composition-src="compositions/s101.html" data-start="0" data-duration="4.85" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:10"></div>
+      <div id="s102" class="clip" data-composition-id="s102" data-composition-src="compositions/s102.html" data-start="4.4" data-duration="5.41" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:11"></div>
+      <div id="s103" class="clip" data-composition-id="s103" data-composition-src="compositions/s103.html" data-start="9.36" data-duration="8.83" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:12"></div>
+      <div id="s104" class="clip" data-composition-id="s104" data-composition-src="compositions/s104.html" data-start="17.74" data-duration="7.67" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:13"></div>
+      <div id="s105" class="clip" data-composition-id="s105" data-composition-src="compositions/s105.html" data-start="24.96" data-duration="11.03" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:14"></div>
+      <div id="s106" class="clip" data-composition-id="s106" data-composition-src="compositions/s106.html" data-start="35.54" data-duration="3.81" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:15"></div>
+      <div id="s107" class="clip" data-composition-id="s107" data-composition-src="compositions/s107.html" data-start="38.9" data-duration="6.07" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:16"></div>
+      <div id="s108" class="clip" data-composition-id="s108" data-composition-src="compositions/s108.html" data-start="44.52" data-duration="11.47" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:17"></div>
+      <div id="s201" class="clip" data-composition-id="s201" data-composition-src="compositions/s201.html" data-start="55.54" data-duration="15.27" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:18"></div>
+      <div id="s202" class="clip" data-composition-id="s202" data-composition-src="compositions/s202.html" data-start="70.36" data-duration="9.45" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:19"></div>
+      <div id="s203" class="clip" data-composition-id="s203" data-composition-src="compositions/s203.html" data-start="79.36" data-duration="2.27" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:20"></div>
+      <div id="s204" class="clip" data-composition-id="s204" data-composition-src="compositions/s204.html" data-start="81.18" data-duration="5.97" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:21"></div>
+      <div id="s205" class="clip" data-composition-id="s205" data-composition-src="compositions/s205.html" data-start="86.7" data-duration="8.07" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:22"></div>
+      <div id="s206" class="clip" data-composition-id="s206" data-composition-src="compositions/s206.html" data-start="94.32" data-duration="6.61" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:23"></div>
+      <div id="s207" class="clip" data-composition-id="s207" data-composition-src="compositions/s207.html" data-start="100.48" data-duration="6.83" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:24"></div>
+      <div id="s208" class="clip" data-composition-id="s208" data-composition-src="compositions/s208.html" data-start="106.86" data-duration="10.31" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:25"></div>
+      <div id="s301" class="clip" data-composition-id="s301" data-composition-src="compositions/s301.html" data-start="116.72" data-duration="4.13" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:26"></div>
+      <div id="s302" class="clip" data-composition-id="s302" data-composition-src="compositions/s302.html" data-start="120.4" data-duration="9.67" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:27"></div>
+      <div id="s303" class="clip" data-composition-id="s303" data-composition-src="compositions/s303.html" data-start="129.62" data-duration="15.91" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:28"></div>
+      <div id="s304" class="clip" data-composition-id="s304" data-composition-src="compositions/s304.html" data-start="145.08" data-duration="2.89" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:29"></div>
+      <div id="s305" class="clip" data-composition-id="s305" data-composition-src="compositions/s305.html" data-start="147.52" data-duration="12.13" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:30"></div>
+      <div id="s306" class="clip" data-composition-id="s306" data-composition-src="compositions/s306.html" data-start="159.2" data-duration="13.43" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:31"></div>
+      <div id="s307" class="clip" data-composition-id="s307" data-composition-src="compositions/s307.html" data-start="172.18" data-duration="3.99" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:32"></div>
+      <div id="s308" class="clip" data-composition-id="s308" data-composition-src="compositions/s308.html" data-start="175.72" data-duration="14.53" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:33"></div>
+      <div id="s309" class="clip" data-composition-id="s309" data-composition-src="compositions/s309.html" data-start="189.8" data-duration="6.89" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:34"></div>
+      <div id="s401" class="clip" data-composition-id="s401" data-composition-src="compositions/s401.html" data-start="196.24" data-duration="4.63" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:35"></div>
+      <div id="s402" class="clip" data-composition-id="s402" data-composition-src="compositions/s402.html" data-start="200.42" data-duration="15.75" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:36"></div>
+      <div id="s403" class="clip" data-composition-id="s403" data-composition-src="compositions/s403.html" data-start="215.72" data-duration="10.05" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:37"></div>
+      <div id="s404" class="clip" data-composition-id="s404" data-composition-src="compositions/s404.html" data-start="225.32" data-duration="10.97" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:38"></div>
+      <div id="s405" class="clip" data-composition-id="s405" data-composition-src="compositions/s405.html" data-start="235.84" data-duration="10.19" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:39"></div>
+      <div id="s406" class="clip" data-composition-id="s406" data-composition-src="compositions/s406.html" data-start="245.58" data-duration="7.77" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:40"></div>
+      <div id="s407" class="clip" data-composition-id="s407" data-composition-src="compositions/s407.html" data-start="252.9" data-duration="15.77" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:41"></div>
+      <div id="s408" class="clip" data-composition-id="s408" data-composition-src="compositions/s408.html" data-start="268.22" data-duration="7.83" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:42"></div>
+      <div id="s409" class="clip" data-composition-id="s409" data-composition-src="compositions/s409.html" data-start="275.6" data-duration="7.59" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:43"></div>
+      <div id="s501" class="clip" data-composition-id="s501" data-composition-src="compositions/s501.html" data-start="282.74" data-duration="3.43" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:44"></div>
+      <div id="s502" class="clip" data-composition-id="s502" data-composition-src="compositions/s502.html" data-start="285.72" data-duration="13.01" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:45"></div>
+      <div id="s503" class="clip" data-composition-id="s503" data-composition-src="compositions/s503.html" data-start="298.28" data-duration="12.61" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:46"></div>
+      <div id="s504" class="clip" data-composition-id="s504" data-composition-src="compositions/s504.html" data-start="310.44" data-duration="11.07" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:47"></div>
+      <div id="s505" class="clip" data-composition-id="s505" data-composition-src="compositions/s505.html" data-start="321.06" data-duration="6.95" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:48"></div>
+      <div id="s506" class="clip" data-composition-id="s506" data-composition-src="compositions/s506.html" data-start="327.56" data-duration="7.83" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:49"></div>
+      <div id="s507" class="clip" data-composition-id="s507" data-composition-src="compositions/s507.html" data-start="334.94" data-duration="11.55" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:50"></div>
+      <div id="s508" class="clip" data-composition-id="s508" data-composition-src="compositions/s508.html" data-start="346.04" data-duration="15.61" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:51"></div>
+      <div id="s601" class="clip" data-composition-id="s601" data-composition-src="compositions/s601.html" data-start="361.2" data-duration="8.79" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:52"></div>
+      <div id="s602" class="clip" data-composition-id="s602" data-composition-src="compositions/s602.html" data-start="369.54" data-duration="4.75" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:53"></div>
+      <div id="s603" class="clip" data-composition-id="s603" data-composition-src="compositions/s603.html" data-start="373.84" data-duration="8.61" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:54"></div>
+      <div id="s604" class="clip" data-composition-id="s604" data-composition-src="compositions/s604.html" data-start="382.0" data-duration="11.97" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:55"></div>
+      <div id="s605" class="clip" data-composition-id="s605" data-composition-src="compositions/s605.html" data-start="393.52" data-duration="9.89" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:56"></div>
+      <div id="s606" class="clip" data-composition-id="s606" data-composition-src="compositions/s606.html" data-start="402.96" data-duration="5.97" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:57"></div>
+      <div id="s607" class="clip" data-composition-id="s607" data-composition-src="compositions/s607.html" data-start="408.48" data-duration="6.12" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:58"></div>
+      <div id="fadeout"></div>
+      <div id="grain"></div>
+      <div id="logo">Fact TR</div>
+      <audio id="vo" src="assets/audio/vo.mp3" data-start="0" data-track-index="20" data-volume="1"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const grain = document.getElementById("grain");
+      const g = { t: 0 };
+      const total = 414.6;
+      const setGrain = () => {
+        const f = Math.floor(g.t * 30);
+        grain.style.backgroundImage = `url(assets/img/grain${f % 6}.png)`;
+        grain.style.backgroundPosition = `${(f * 97) % 256}px ${(f * 53) % 256}px`;
+      };
+      setGrain();
+      tl.fromTo(g, { t: 0 }, { t: total, duration: total, ease: "none", onUpdate: setGrain }, 0);
+      tl.fromTo("#fadeout", { opacity: 0 }, { opacity: 1, duration: 1.5, ease: "power1.in" }, total - 1.6);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
