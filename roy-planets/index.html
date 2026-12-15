@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>All Planets Fit Between Earth and Moon — Roy Tv 26</title>
+    <script src="assets/lib/gsap.min.js"></script>
+    <script src="assets/lib/cues.js"></script>
+    <link rel="stylesheet" href="assets/lib/style.css" />
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="109.4" data-width="1080" data-height="1920">
+      <canvas id="stars" width="1080" height="1920"></canvas>
+
+      <!-- PART 1 tease: Earth below, Moon above, dashed line + silhouettes -->
+      <div id="tease" class="layer">
+        <img id="tEarth" class="cut" src="assets/cut/earth_disk.png" alt="" />
+        <img id="tMoon" class="cut" src="assets/cut/moon.png" alt="" />
+        <svg class="full" viewBox="0 0 1080 1920"><line id="tLine" x1="540" y1="1600" x2="540" y2="318" class="dash" /></svg>
+        <div id="tSil"></div>
+      </div>
+
+      <!-- line-up stage (true scale), carried by a camera -->
+      <div id="stage" class="layer">
+        <div id="earthGlow"></div>
+        <img id="earthCap" src="assets/cut/earth_disk.png" alt="" />
+        <div id="moonBox"><div id="moonGlow"></div><img id="moonCap" src="assets/cut/moon.png" alt="" /></div>
+        <div id="planets"></div>
+        <svg id="measure" class="full" viewBox="0 0 1080 1920">
+          <line id="mLine" x1="1010" x2="1010" y1="1740" y2="1740" stroke="rgba(255,255,255,0.85)" stroke-width="2" />
+          <g id="mTicks"></g>
+          <text id="mLab" x="0" y="0" transform="translate(1040 1000) rotate(-90)" text-anchor="middle">SURFACE → SURFACE</text>
+          <circle id="lightDot" cx="1010" cy="1740" r="9" fill="#bff1ff" opacity="0" />
+        </svg>
+        <div id="overlapRed"></div>
+      </div>
+
+      <!-- orbit diagram -->
+      <div id="orbitL" class="layer">
+        <svg class="full" viewBox="0 0 1080 1920">
+          <ellipse id="oRing" cx="540" cy="980" rx="400" ry="400" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="2.5" />
+          <path id="oArrow" d="" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="14 12" opacity="0" />
+          <path id="oHead" d="" fill="#fff" opacity="0" />
+          <path id="oOut" d="M 960 980 L 1050 980" stroke="#fff" stroke-width="3" stroke-dasharray="12 10" opacity="0" />
+          <path id="oOutHead" d="M 1050 966 L 1072 980 L 1050 994 Z" fill="#fff" opacity="0" />
+        </svg>
+        <img id="oEarth" class="cut" src="assets/cut/earth_clean.png" alt="" />
+        <img id="oMoon" class="cut" src="assets/cut/moon.png" alt="" />
+        <div id="oPeri" class="lbox"><div class="nm">PERIGEE</div><div class="sz">~363,000 km</div></div>
+        <div id="oApo" class="lbox gold"><div class="nm">APOGEE</div><div class="sz">~405,500 km</div></div>
+      </div>
+
+      <!-- full-screen media -->
+      <div id="mAI1" class="media"><video id="vAI1" class="clip" data-start="0" data-duration="3.7" src="assets/clips/ai1_earth_pull.mp4" muted playsinline></video></div>
+      <div id="mAI2" class="media"><video id="vAI2" class="clip" data-start="3.6" data-duration="2.8" src="assets/clips/ai2_earth_moon.mp4" muted playsinline></video></div>
+      <div id="mGal" class="media photo"><img src="assets/img/galileo_em.jpg" alt="" /></div>
+      <div id="mMerc" class="media photo"><img src="assets/img/mercury.jpg" alt="" /></div>
+      <div id="mVen" class="media photo"><img src="assets/img/venus.jpg" alt="" /></div>
+      <div id="mMars" class="media photo"><img src="assets/img/mars2.jpg" alt="" /></div>
+      <div id="mAI3" class="media"><video id="vAI3" class="clip" data-start="36.3" data-duration="2.15" src="assets/clips/ai3_jupiter.mp4" data-media-start="1.6" muted playsinline></video></div>
+      <div id="mAI4" class="media"><video id="vAI4" class="clip" data-start="40.95" data-duration="1.7" src="assets/clips/ai4_saturn.mp4" data-media-start="2.0" muted playsinline></video></div>
+      <div id="mAI5" class="media"><video id="vAI5" class="clip" data-start="44.4" data-duration="1.8" src="assets/clips/ai5_uranus_neptune.mp4" data-media-start="1.8" muted playsinline></video></div>
+      <div id="mGrid" class="media">
+        <div class="cell" style="left:0;top:0"><img src="assets/img/jupiter.jpg" alt="" /><span>JUPITER</span></div>
+        <div class="cell" style="left:540px;top:0"><img src="assets/img/saturn_back.jpg" alt="" /><span>SATURN</span></div>
+        <div class="cell" style="left:0;top:960px"><img src="assets/img/uranus.jpg" alt="" /><span>URANUS</span></div>
+        <div class="cell" style="left:540px;top:960px"><img src="assets/img/neptune.jpg" alt="" /><span>NEPTUNE</span></div>
+      </div>
+      <div id="mDsc" class="media framed"><div class="rframe" style="left:180px;top:600px;width:720px;height:720px"><video id="vDsc" class="clip" data-start="66.4" data-duration="2.73" src="assets/clips/real_dscovr.mp4" muted playsinline></video></div></div>
+      <div id="mAI7" class="media"><video id="vAI7" class="clip" data-start="84.5" data-duration="1.75" src="assets/clips/ai7_pluto.mp4" data-media-start="1.2" muted playsinline></video></div>
+      <div id="mConj" class="media photo"><img src="assets/img/conjunction.jpg" alt="" /></div>
+      <div id="mArt" class="media framed"><div class="rframe" style="left:60px;top:560px;width:960px;height:704px"><video id="vArt" class="clip" data-start="93.4" data-duration="2.6" src="assets/clips/real_artemis.mp4" muted playsinline></video></div></div>
+      <div id="mRise" class="media photo"><img src="assets/img/earthrise.jpg" alt="" /></div>
+      <div id="mAI6" class="media"><video id="vAI6" class="clip" data-start="101.1" data-duration="2.35" src="assets/clips/ai6_moon_away.mp4" data-media-start="0.6" muted playsinline></video></div>
+      <div id="mAI8" class="media"><video id="vAI8" class="clip" data-start="103.3" data-duration="4.0" src="assets/clips/ai8_lineup.mp4" muted playsinline></video></div>
+      <div id="mEnd" class="media"><img id="endStill" src="assets/img/ai8_last.jpg" alt="" /></div>
+
+      <!-- screen-space overlay: lines, brackets, labels -->
+      <svg id="ovlSvg" class="full" viewBox="0 0 1080 1920"></svg>
+      <div id="ovl"></div>
+
+      <!-- HUD -->
+      <div id="hud">
+        <div id="hudL"><div class="kick">PLANETS</div><div id="hudCount" class="hv">0/7</div></div>
+        <div id="hudR"><div class="kick">GAP LEFT</div><div id="hudGap" class="hv gold">376,300 km</div>
+          <svg id="mini" width="160" height="160" viewBox="0 0 160 160">
+            <circle cx="80" cy="80" r="76" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" />
+            <line x1="80" y1="132" x2="80" y2="28" stroke="rgba(255,255,255,0.35)" stroke-width="3" />
+            <line id="miniFill" x1="80" y1="132" x2="80" y2="132" stroke="#F2C14E" stroke-width="4" stroke-linecap="round" />
+            <circle cx="80" cy="138" r="9" fill="#4aa3ff" /><circle id="miniMoon" cx="80" cy="24" r="6" fill="#d9d9d9" />
+          </svg>
+        </div>
+      </div>
+
+      <div id="grain"></div>
+      <div id="credit"></div>
+      <div id="logo">Roy Tv 26</div>
+      <div id="fadeout"></div>
+      <audio id="vo" src="assets/audio/vo.mp3" data-start="0" data-volume="1"></audio>
+    </div>
+    <script src="assets/lib/film.js"></script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+assets/clips/
+assets/img/
+assets/cut/
+assets/audio/
+work/audio/
+renders/
+*.mp4
+.hyperframes/
+node_modules/
