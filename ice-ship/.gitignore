@@ -1,0 +1,10 @@
+assets/clips/
+assets/img/
+assets/audio/
+assets/footage/
+work/audio/
+work/*.log
+renders/
+*.mp4
+.hyperframes/
+node_modules/
