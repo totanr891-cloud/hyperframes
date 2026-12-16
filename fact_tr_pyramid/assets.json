@@ -1,0 +1,1073 @@
+{
+  "title": "How Did They Really Build the Great Pyramid?",
+  "channel": "Fact TR",
+  "duration_s": 413.4,
+  "shots": [
+    {
+      "type": "ai",
+      "source": "AI01",
+      "uses": [
+        [0.0, 1.67],
+        [180.07, 181.27]
+      ],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI01.mp4",
+      "client_id": "ff2f7168",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI02",
+      "uses": [
+        [1.67, 3.63],
+        [155.07, 156.2]
+      ],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI02.mp4",
+      "client_id": "2cc7666b",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI03",
+      "uses": [[6.87, 8.57]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI03.mp4",
+      "client_id": "3fd7fa43",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI04",
+      "uses": [[18.27, 21.57]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI04.mp4",
+      "client_id": "08cb7e8b",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI05",
+      "uses": [
+        [30.13, 31.83],
+        [50.73, 52.47]
+      ],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI05.mp4",
+      "client_id": "c030b4dc",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI06",
+      "uses": [[47.73, 50.73]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI06.mp4",
+      "client_id": "b3d15af3",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI07",
+      "uses": [
+        [57.93, 59.73],
+        [63.93, 65.73]
+      ],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI07.mp4",
+      "client_id": "908a3577",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI08",
+      "uses": [
+        [59.73, 60.7],
+        [70.83, 73.2]
+      ],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI08.mp4",
+      "client_id": "19b5a73f",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI09",
+      "uses": [[67.93, 70.83]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI09.mp4",
+      "client_id": "d9742891",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI10",
+      "uses": [[82.2, 85.23]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI10.mp4",
+      "client_id": "1b206584",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI11",
+      "uses": [[96.1, 97.73]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI11.mp4",
+      "client_id": "dcac2a58",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI12",
+      "uses": [
+        [11.63, 12.93],
+        [100.23, 102.13]
+      ],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI12.mp4",
+      "client_id": "9ffea5ea",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI13",
+      "uses": [[103.13, 105.63]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI13.mp4",
+      "client_id": "60a6f4f9",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI14",
+      "uses": [
+        [12.93, 14.07],
+        [97.73, 98.73]
+      ],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI14.mp4",
+      "client_id": "1e0389e7",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI15",
+      "uses": [
+        [125.33, 126.6],
+        [144.8, 146.4]
+      ],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI15.mp4",
+      "client_id": "d66fb7da",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI16",
+      "uses": [
+        [126.6, 128.3],
+        [133.3, 134.47]
+      ],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI16.mp4",
+      "client_id": "e1ab58d6",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI17",
+      "uses": [[134.47, 137.47]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI17.mp4",
+      "client_id": "3c1462c0",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI18",
+      "uses": [[137.47, 140.8]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI18.mp4",
+      "client_id": "7871a19f",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI19",
+      "uses": [[152.47, 155.07]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI19.mp4",
+      "client_id": "7f9927a1",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI20",
+      "uses": [[173.07, 176.07]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI20.mp4",
+      "client_id": "b1d7dad5",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI21",
+      "uses": [[182.83, 185.43]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI21.mp4",
+      "client_id": "1d6bee05",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI22",
+      "uses": [[193.97, 196.73]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI22.mp4",
+      "client_id": "98acc783",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI23",
+      "uses": [[200.77, 204.17]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI23.mp4",
+      "client_id": "33533a77",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI24",
+      "uses": [
+        [166.9, 168.9],
+        [217.93, 219.27]
+      ],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI24.mp4",
+      "client_id": "1d544e5f",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI25",
+      "uses": [
+        [219.27, 221.1],
+        [309.0, 309.73]
+      ],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI25.mp4",
+      "client_id": "af250ebe",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI26",
+      "uses": [
+        [228.13, 229.07],
+        [244.47, 245.33]
+      ],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI26.mp4",
+      "client_id": "b59fa80a",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI27",
+      "uses": [[236.2, 238.67]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI27.mp4",
+      "client_id": "afb18454",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI28",
+      "uses": [[257.43, 260.7]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI28.mp4",
+      "client_id": "b42fe5f7",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI29",
+      "uses": [[264.8, 267.1]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI29.mp4",
+      "client_id": "590af848",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI30",
+      "uses": [[273.63, 276.33]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI30.mp4",
+      "client_id": "e0720a57",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI31",
+      "uses": [[292.97, 295.33]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI31.mp4",
+      "client_id": "867bfe00",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI32",
+      "uses": [[332.1, 335.27]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI32.mp4",
+      "client_id": "bcf44372",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI33",
+      "uses": [[311.6, 314.3]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI33.mp4",
+      "client_id": "eeae78cd",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI34",
+      "uses": [
+        [319.83, 320.93],
+        [329.13, 330.9]
+      ],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI34.mp4",
+      "client_id": "30e2f4bd",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI35",
+      "uses": [[325.8, 329.13]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI35.mp4",
+      "client_id": "2f58ddef",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI36",
+      "uses": [[340.03, 342.37]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI36.mp4",
+      "client_id": "efa1e4e9",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI37",
+      "uses": [
+        [350.27, 352.23],
+        [365.73, 366.93]
+      ],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI37.mp4",
+      "client_id": "9c648b64",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI38",
+      "uses": [[355.53, 358.47]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI38.mp4",
+      "client_id": "ab016aa9",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI39",
+      "uses": [[368.63, 371.13]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI39.mp4",
+      "client_id": "aa3fcc5c",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI40",
+      "uses": [[387.8, 391.73]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI40.mp4",
+      "client_id": "6134c54a",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI41",
+      "uses": [
+        [78.37, 80.5],
+        [391.73, 393.63]
+      ],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI41.mp4",
+      "client_id": "84caf120",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "ai",
+      "source": "AI42",
+      "uses": [[402.17, 405.3]],
+      "origin": "client-supplied AI clip",
+      "file": "ai/AI42.mp4",
+      "client_id": "0dbd816f",
+      "label": "AI-generated (never presented as real)"
+    },
+    {
+      "type": "mg",
+      "source": "mg01",
+      "uses": [[3.63, 6.87]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mg02",
+      "uses": [[21.57, 25.33]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mg03",
+      "uses": [[27.63, 30.13]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mg04",
+      "uses": [[42.67, 45.67]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mg05",
+      "uses": [[55.7, 57.93]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mg06",
+      "uses": [[73.2, 78.37]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mg07",
+      "uses": [[87.17, 90.67]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mg08",
+      "uses": [
+        [93.83, 96.1],
+        [98.73, 100.23],
+        [102.13, 103.13],
+        [105.63, 108.07],
+        [110.0, 111.03]
+      ],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mg09",
+      "uses": [[116.13, 122.33]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mg10",
+      "uses": [[128.3, 133.3]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mg11",
+      "uses": [[147.67, 152.47]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mg12a",
+      "uses": [[238.67, 244.47]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mg12b",
+      "uses": [[245.33, 247.03]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mg13",
+      "uses": [[276.33, 279.27]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mg14",
+      "uses": [[289.87, 292.97]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mg15",
+      "uses": [[297.97, 304.07]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mg15b",
+      "uses": [[304.07, 307.27]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mg16",
+      "uses": [[344.0, 350.27]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mg16a",
+      "uses": [[337.13, 340.03]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgank",
+      "uses": [[156.2, 158.83]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgaswan",
+      "uses": [[214.57, 217.93]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgblk",
+      "uses": [[31.83, 35.1]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgboat",
+      "uses": [
+        [162.93, 166.9],
+        [168.9, 170.43]
+      ],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgbos",
+      "uses": [[158.83, 162.93]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgcart",
+      "uses": [[279.27, 281.8]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgcompass",
+      "uses": [
+        [372.9, 376.33],
+        [377.6, 380.47]
+      ],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgdust",
+      "uses": [[366.93, 368.63]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgele",
+      "uses": [[211.37, 214.57]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgend",
+      "uses": [[408.37, 413.4]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgendo",
+      "uses": [[352.23, 355.53]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgendpap",
+      "uses": [[396.87, 400.27]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mggranite",
+      "uses": [[188.47, 191.93]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mghatnub",
+      "uses": [[260.7, 262.53]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mglab",
+      "uses": [[234.73, 236.2]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mglog",
+      "uses": [[90.67, 93.83]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgmonth",
+      "uses": [[170.43, 173.07]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgnl",
+      "uses": [[232.47, 234.73]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgno",
+      "uses": [[36.47, 39.7]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgp22",
+      "uses": [
+        [221.1, 228.13],
+        [229.07, 232.47]
+      ],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgquarry",
+      "uses": [[196.73, 200.77]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgramp",
+      "uses": [[267.1, 272.03]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgroute",
+      "uses": [[10.33, 11.63]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgsound",
+      "uses": [[362.87, 365.73]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgtombs",
+      "uses": [[314.3, 317.47]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgvoidq",
+      "uses": [[405.3, 408.37]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "mgwadi",
+      "uses": [[60.7, 63.93]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "pyrbeam",
+      "uses": [[208.27, 211.37]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "pyrcase",
+      "uses": [[185.43, 186.7]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "mg",
+      "source": "pyrkc",
+      "uses": [[204.17, 206.23]],
+      "origin": "original motion graphic (HyperFrames canvas/HTML)"
+    },
+    {
+      "type": "photo",
+      "source": "P21",
+      "uses": [[206.23, 208.27]],
+      "origin": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Khufu_Pyramid_-_King's_Chamber.jpg"
+    },
+    {
+      "type": "photo",
+      "source": "P22",
+      "uses": [[247.03, 250.17]],
+      "origin": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Colosse-djéhoutihétep2.jpg"
+    },
+    {
+      "type": "photo",
+      "source": "P29",
+      "uses": [[386.9, 387.8]],
+      "origin": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Khufu.JPG"
+    },
+    {
+      "type": "photo",
+      "source": "U_13f7b065",
+      "uses": [[176.07, 177.33]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_238f3a30",
+      "uses": [[85.23, 87.17]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_2ada8764",
+      "uses": [[262.53, 264.8]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_30350e99",
+      "uses": [[140.8, 142.07]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_3ceb2ae8",
+      "uses": [[385.1, 386.9]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_4a42bc00",
+      "uses": [[320.93, 322.93]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_57ecbb68",
+      "uses": [[317.47, 319.83]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_64806db8",
+      "uses": [[16.27, 18.27]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_71f28def",
+      "uses": [[146.4, 147.67]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_77018cd0",
+      "uses": [[39.7, 41.2]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_7763bfd3",
+      "uses": [[380.47, 382.33]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_8b95a4ad",
+      "uses": [[286.57, 288.6]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_8e1a6e8d",
+      "uses": [[26.4, 27.63]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_9f31e578",
+      "uses": [[358.47, 360.47]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_b115a6cb",
+      "uses": [[281.8, 283.77]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_bc40b4be",
+      "uses": [[111.03, 114.07]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_bf0844e5",
+      "uses": [[65.73, 67.93]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_c00fca74",
+      "uses": [[322.93, 324.4]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_c5eb7c51",
+      "uses": [[177.33, 178.67]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_c803c3f5",
+      "uses": [[114.07, 115.3]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_c92d6692",
+      "uses": [[53.87, 55.7]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_d7d76df4",
+      "uses": [[342.37, 344.0]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_d8c26db7",
+      "uses": [[186.7, 188.47]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_e2c89ebe",
+      "uses": [[255.4, 257.43]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_e9cbbe65",
+      "uses": [[252.1, 253.63]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_eabd3390",
+      "uses": [[178.67, 180.07]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "photo",
+      "source": "U_ec594589",
+      "uses": [[288.6, 289.87]],
+      "origin": "client-supplied photo",
+      "file": "photos/user"
+    },
+    {
+      "type": "real",
+      "source": "R1",
+      "uses": [
+        [25.33, 26.4],
+        [35.1, 36.47],
+        [45.67, 47.73],
+        [115.3, 116.13],
+        [142.07, 144.8],
+        [191.93, 193.97],
+        [250.17, 252.1],
+        [272.03, 273.63],
+        [283.77, 286.57],
+        [307.27, 309.0],
+        [324.4, 325.8],
+        [330.9, 332.1],
+        [371.13, 372.9],
+        [376.33, 377.6],
+        [393.63, 394.93]
+      ],
+      "origin": "client-supplied drone footage",
+      "file": "real/R1.mp4"
+    },
+    {
+      "type": "real",
+      "source": "R3",
+      "uses": [[122.33, 125.33]],
+      "origin": "client-supplied drone footage",
+      "file": "real/R3.mp4"
+    },
+    {
+      "type": "real",
+      "source": "R4",
+      "uses": [
+        [8.57, 10.33],
+        [14.07, 16.27],
+        [41.2, 42.67],
+        [52.47, 53.87],
+        [80.5, 82.2],
+        [108.07, 110.0],
+        [181.27, 182.83],
+        [253.63, 255.4],
+        [295.33, 297.97],
+        [309.73, 311.6],
+        [335.27, 337.13],
+        [360.47, 362.87],
+        [382.33, 385.1],
+        [394.93, 396.87],
+        [400.27, 402.17]
+      ],
+      "origin": "client-supplied drone footage",
+      "file": "real/R4.mp4"
+    }
+  ],
+  "maps": [
+    {
+      "name": "Sentinel-2 cloudless imagery (Copernicus/ESA)",
+      "use": "Egypt, Giza, Wadi al-Jarf, Hatnub, Aswan, Boston, Netherlands map layers"
+    },
+    {
+      "name": "NASA Blue Marble",
+      "use": "globe / region base"
+    },
+    {
+      "name": "Terrarium elevation tiles (SRTM, AWS Open Data)",
+      "use": "3D relief shading"
+    }
+  ],
+  "graphics": [
+    {
+      "name": "flag-icons 7.8.0",
+      "license": "MIT",
+      "files": ["eg.svg", "us.svg", "nl.svg"]
+    },
+    {
+      "name": "Procedural rose granite texture",
+      "file": "film/assets/tex/granite_proc.jpg",
+      "origin": "generated (work/scripts/gen_granite.py)"
+    },
+    {
+      "name": "Papyrus / limestone textures",
+      "origin": "generated and graded locally"
+    }
+  ],
+  "fonts": [
+    {
+      "name": "Barlow Condensed",
+      "license": "SIL OFL 1.1"
+    },
+    {
+      "name": "Cormorant Garamond",
+      "license": "SIL OFL 1.1"
+    }
+  ],
+  "software": ["HyperFrames", "GSAP 3.15", "FFmpeg"],
+  "rejected": [
+    {
+      "asset": "real/R2.mp4",
+      "reason": "144p resolution"
+    },
+    {
+      "asset": "photos/user b4d73a30, bcfadace, 27b66223",
+      "reason": "stock watermarks"
+    },
+    {
+      "asset": "P17/P18 Ankhhaf bust",
+      "reason": "not available (download blocked)",
+      "replacement": "museum title card"
+    },
+    {
+      "asset": "P23 granite slab",
+      "reason": "not available",
+      "replacement": "gold graphic cartouche frame, no invented signs"
+    },
+    {
+      "asset": "P26, P27, P30",
+      "reason": "not available",
+      "replacement": "motion graphics / other photos"
+    },
+    {
+      "asset": "E1 elephant photo",
+      "reason": "not supplied",
+      "replacement": "drawn elephant silhouettes"
+    }
+  ]
+}

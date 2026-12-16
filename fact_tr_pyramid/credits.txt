@@ -1,0 +1,28 @@
+FACT TR — How Did They Really Build the Great Pyramid?
+CREDITS & SOURCES
+
+Narration: Fact TR (voiceover.mp3, client-supplied)
+
+FOOTAGE
+- AI-generated clips AI01–AI42: client-supplied. Shown as illustration only, never labelled as real.
+- Drone footage R1, R3, R4: client-supplied. Title, logo and outro sections were not used.
+
+PHOTOS
+- Client-supplied photo set (photos/user).
+- Wikimedia Commons (author and licence on each file page):
+  King's Chamber        https://commons.wikimedia.org/wiki/File:Khufu_Pyramid_-_King's_Chamber.jpg
+  Djehutihotep colossus https://commons.wikimedia.org/wiki/File:Colosse-djéhoutihétep2.jpg
+  Khufu statuette       https://commons.wikimedia.org/wiki/File:Khufu.JPG
+  Great Pyramid, south  https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_2010_from_south.jpg
+                        Wknight94, CC BY-SA 3.0
+
+MAPS & DATA
+- Contains modified Copernicus Sentinel-2 data (Sentinel-2 cloudless, EOX).
+- NASA Earth Observatory, Blue Marble.
+- Elevation: Terrarium tiles (SRTM / Mapzen, AWS Open Data).
+
+GRAPHICS, FONTS & SOFTWARE
+- Flags: flag-icons (MIT License).
+- Fonts: Barlow Condensed, Cormorant Garamond (SIL Open Font License 1.1).
+- Granite and papyrus textures generated procedurally.
+- Motion graphics: original, built with HyperFrames and GSAP. Encoded with FFmpeg.

@@ -1,0 +1,2442 @@
+{
+  "fps": 30,
+  "duration": 413.4,
+  "shots": [
+    {
+      "id": "AI01_0p0",
+      "start": 0.0,
+      "end": 1.6667,
+      "type": "ai",
+      "cue_word": null,
+      "source": "AI01",
+      "in_point": 1.22,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "AI02_6",
+      "start": 1.6667,
+      "end": 3.6333,
+      "type": "ai",
+      "cue_word": "1",
+      "source": "AI02",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mg01_13",
+      "start": 3.6333,
+      "end": 6.8667,
+      "type": "mg",
+      "cue_word": "असली",
+      "source": "mg01",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": [
+        {
+          "text": "4,500 YEARS OLD",
+          "sub": null,
+          "at": 5.3333,
+          "word": "4,500"
+        }
+      ]
+    },
+    {
+      "id": "AI03_19",
+      "start": 6.8667,
+      "end": 8.5667,
+      "type": "ai",
+      "cue_word": "ना",
+      "source": "AI03",
+      "in_point": 0.6,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "R4_26",
+      "start": 8.5667,
+      "end": 10.3333,
+      "type": "real",
+      "cue_word": "alien.",
+      "source": "R4",
+      "in_point": 30.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mgroute_29",
+      "start": 10.3333,
+      "end": 11.6333,
+      "type": "mg",
+      "cue_word": "आज",
+      "source": "mgroute",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI12_32",
+      "start": 11.6333,
+      "end": 12.9333,
+      "type": "ai",
+      "cue_word": "क्या",
+      "source": "AI12",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "AI14_35",
+      "start": 12.9333,
+      "end": 14.0667,
+      "type": "ai",
+      "cue_word": "रात",
+      "source": "AI14",
+      "in_point": 0.3,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "R4_40",
+      "start": 14.0667,
+      "end": 16.2667,
+      "type": "real",
+      "cue_word": "pyramid",
+      "source": "R4",
+      "in_point": 19.2,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "U_64806db8_49",
+      "start": 16.2667,
+      "end": 18.2667,
+      "type": "photo",
+      "cue_word": "आज",
+      "source": "U_64806db8",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background F", "framed photo", "parallax", "light sweep"],
+      "text": []
+    },
+    {
+      "id": "AI04_55",
+      "start": 18.2667,
+      "end": 21.5667,
+      "type": "ai",
+      "cue_word": "सफ़ेद",
+      "source": "AI04",
+      "in_point": 0.0,
+      "speed": 0.912,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mg02_21p58",
+      "start": 21.5667,
+      "end": 25.3333,
+      "type": "mg",
+      "cue_word": null,
+      "source": "mg02",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "R1_73",
+      "start": 25.3333,
+      "end": 26.4,
+      "type": "real",
+      "cue_word": "Great",
+      "source": "R1",
+      "in_point": 20.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "THE GREAT PYRAMID",
+          "sub": null,
+          "at": 25.4333,
+          "word": "Great"
+        }
+      ]
+    },
+    {
+      "id": "U_8e1a6e8d_75",
+      "start": 26.4,
+      "end": 27.6333,
+      "type": "photo",
+      "cue_word": "राजा",
+      "source": "U_8e1a6e8d",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background B", "framed photo", "parallax", "light sweep"],
+      "text": [
+        {
+          "text": "TOMB OF KING KHUFU",
+          "sub": null,
+          "at": 26.8667,
+          "word": "Khufu"
+        }
+      ]
+    },
+    {
+      "id": "mg03_79",
+      "start": 27.6333,
+      "end": 30.1333,
+      "type": "mg",
+      "cue_word": "ऊँचाई,",
+      "source": "mg03",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI05_82",
+      "start": 30.1333,
+      "end": 31.8333,
+      "type": "ai",
+      "cue_word": "लगभग",
+      "source": "AI05",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "2.3 MILLION",
+          "sub": "BLOCKS",
+          "at": 30.6,
+          "word": "23"
+        }
+      ]
+    },
+    {
+      "id": "mgblk_85",
+      "start": 31.8333,
+      "end": 35.1,
+      "type": "mg",
+      "cue_word": "पत्थर।",
+      "source": "mgblk",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": [
+        {
+          "text": "≈ 6 MILLION",
+          "sub": "TONNES",
+          "at": 33.9667,
+          "word": "60"
+        }
+      ]
+    },
+    {
+      "id": "R1_92",
+      "start": 35.1,
+      "end": 36.4667,
+      "type": "real",
+      "cue_word": "और",
+      "source": "R1",
+      "in_point": 31.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mgno_98",
+      "start": 36.4667,
+      "end": 39.7,
+      "type": "mg",
+      "cue_word": "लोहे",
+      "source": "mgno",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "U_77018cd0_107",
+      "start": 39.7,
+      "end": 41.2,
+      "type": "photo",
+      "cue_word": "अब",
+      "source": "U_77018cd0",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background B", "framed photo", "parallax", "light sweep"],
+      "text": []
+    },
+    {
+      "id": "R4_112",
+      "start": 41.2,
+      "end": 42.6667,
+      "type": "real",
+      "cue_word": "काम",
+      "source": "R4",
+      "in_point": 107.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "26 YEARS",
+          "sub": null,
+          "at": 41.5333,
+          "word": "26"
+        }
+      ]
+    },
+    {
+      "id": "mg04_116",
+      "start": 42.6667,
+      "end": 45.6667,
+      "type": "mg",
+      "cue_word": "तो",
+      "source": "mg04",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "R1_124",
+      "start": 45.6667,
+      "end": 47.7333,
+      "type": "real",
+      "cue_word": "10",
+      "source": "R1",
+      "in_point": 9.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "A 10-HOUR DAY",
+          "sub": null,
+          "at": 45.7333,
+          "word": "10"
+        }
+      ]
+    },
+    {
+      "id": "AI06_132",
+      "start": 47.7333,
+      "end": 50.7333,
+      "type": "ai",
+      "cue_word": "2.5",
+      "source": "AI06",
+      "in_point": 0.0,
+      "speed": 0.994,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "1 EVERY 2.5 MIN",
+          "sub": null,
+          "at": 47.8333,
+          "word": "2.5"
+        }
+      ]
+    },
+    {
+      "id": "AI05_50p75",
+      "start": 50.7333,
+      "end": 52.4667,
+      "type": "ai",
+      "cue_word": null,
+      "source": "AI05",
+      "in_point": 1.75,
+      "speed": 0.741,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "R4_144",
+      "start": 52.4667,
+      "end": 53.8667,
+      "type": "real",
+      "cue_word": "इसका",
+      "source": "R4",
+      "in_point": 79.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "U_c92d6692_148",
+      "start": 53.8667,
+      "end": 55.7,
+      "type": "photo",
+      "cue_word": "pyramid",
+      "source": "U_c92d6692",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background D", "framed photo", "parallax", "light sweep"],
+      "text": [
+        {
+          "text": "NOT INSIDE",
+          "sub": null,
+          "at": 54.9333,
+          "word": "नहीं"
+        }
+      ]
+    },
+    {
+      "id": "mg05_153",
+      "start": 55.7,
+      "end": 57.9333,
+      "type": "mg",
+      "cue_word": "वो",
+      "source": "mg05",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI07_160",
+      "start": 57.9333,
+      "end": 59.7333,
+      "type": "ai",
+      "cue_word": "समुंदर",
+      "source": "AI07",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "AI08_163",
+      "start": 59.7333,
+      "end": 60.7,
+      "type": "ai",
+      "cue_word": "रेत",
+      "source": "AI08",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mgwadi_166",
+      "start": 60.7,
+      "end": 63.9333,
+      "type": "mg",
+      "cue_word": "12",
+      "source": "mgwadi",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI07_63p95",
+      "start": 63.9333,
+      "end": 65.7333,
+      "type": "ai",
+      "cue_word": null,
+      "source": "AI07",
+      "in_point": 1.84,
+      "speed": 0.657,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "U_bf0844e5_177",
+      "start": 65.7333,
+      "end": 67.9333,
+      "type": "photo",
+      "cue_word": "Archaeologist",
+      "source": "U_bf0844e5",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background D", "framed photo", "parallax", "light sweep"],
+      "text": [
+        {
+          "text": "PIERRE TALLET",
+          "sub": "ARCHAEOLOGIST",
+          "at": 66.4667,
+          "word": "Pierre"
+        }
+      ]
+    },
+    {
+      "id": "AI09_182",
+      "start": 67.9333,
+      "end": 70.8333,
+      "type": "ai",
+      "cue_word": "चट्टान",
+      "source": "AI09",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "AI08_193",
+      "start": 70.8333,
+      "end": 73.2,
+      "type": "ai",
+      "cue_word": "तभी",
+      "source": "AI08",
+      "in_point": 1.05,
+      "speed": 0.824,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "6 FRAGMENTS",
+          "sub": null,
+          "at": 71.7333,
+          "word": "6"
+        }
+      ]
+    },
+    {
+      "id": "mg06_201",
+      "start": 73.2,
+      "end": 78.3667,
+      "type": "mg",
+      "cue_word": "Papyrus.",
+      "source": "mg06",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": [
+        {
+          "text": "PAPYRUS",
+          "sub": "ANCIENT PAPER",
+          "at": 73.3,
+          "word": "Papyrus."
+        },
+        {
+          "text": "1,000+",
+          "sub": "FRAGMENTS",
+          "at": 76.5,
+          "word": "1,000"
+        }
+      ]
+    },
+    {
+      "id": "AI41_218",
+      "start": 78.3667,
+      "end": 80.5,
+      "type": "ai",
+      "cue_word": "इतने",
+      "source": "AI41",
+      "in_point": 1.95,
+      "speed": 0.963,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "OLDEST INSCRIBED PAPYRI",
+          "sub": null,
+          "at": 79.8667,
+          "word": "papyrus"
+        }
+      ]
+    },
+    {
+      "id": "R4_223",
+      "start": 80.5,
+      "end": 82.2,
+      "type": "real",
+      "cue_word": "दुनिया",
+      "source": "R4",
+      "in_point": 63.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "AI10_230",
+      "start": 82.2,
+      "end": 85.2333,
+      "type": "ai",
+      "cue_word": "और",
+      "source": "AI10",
+      "in_point": 0.0,
+      "speed": 0.993,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "MERER",
+          "sub": null,
+          "at": 84.2667,
+          "word": "Merer."
+        }
+      ]
+    },
+    {
+      "id": "U_238f3a30_85p24",
+      "start": 85.2333,
+      "end": 87.1667,
+      "type": "photo",
+      "cue_word": null,
+      "source": "U_238f3a30",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background A", "framed photo", "parallax", "light sweep"],
+      "text": []
+    },
+    {
+      "id": "mg07_246",
+      "start": 87.1667,
+      "end": 90.6667,
+      "type": "mg",
+      "cue_word": "inspector",
+      "source": "mg07",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": [
+        {
+          "text": "INSPECTOR",
+          "sub": null,
+          "at": 87.2667,
+          "word": "inspector"
+        },
+        {
+          "text": "≈ 40",
+          "sub": "BOATMEN",
+          "at": 88.7333,
+          "word": "40"
+        }
+      ]
+    },
+    {
+      "id": "mglog_255",
+      "start": 90.6667,
+      "end": 93.8333,
+      "type": "mg",
+      "cue_word": "और",
+      "source": "mglog",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": [
+        {
+          "text": "A WORK LOGBOOK",
+          "sub": null,
+          "at": 92.8,
+          "word": "logbook"
+        }
+      ]
+    },
+    {
+      "id": "mg08_266",
+      "start": 93.8333,
+      "end": 96.1,
+      "type": "mg",
+      "cue_word": "दिन",
+      "source": "mg08",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI11_272",
+      "start": 96.1,
+      "end": 97.7333,
+      "type": "ai",
+      "cue_word": "Tura",
+      "source": "AI11",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "TURA",
+          "sub": null,
+          "at": 96.2,
+          "word": "Tura"
+        }
+      ]
+    },
+    {
+      "id": "AI14_97p73",
+      "start": 97.7333,
+      "end": 98.7333,
+      "type": "ai",
+      "cue_word": null,
+      "source": "AI14",
+      "in_point": 1.45,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mg08_279",
+      "start": 98.7333,
+      "end": 100.2333,
+      "type": "mg",
+      "cue_word": "दिन",
+      "source": "mg08",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI12_282",
+      "start": 100.2333,
+      "end": 102.1333,
+      "type": "ai",
+      "cue_word": "पत्थर",
+      "source": "AI12",
+      "in_point": 1.3,
+      "speed": 0.891,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mg08_288",
+      "start": 102.1333,
+      "end": 103.1333,
+      "type": "mg",
+      "cue_word": "दिन",
+      "source": "mg08",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI13_290",
+      "start": 103.1333,
+      "end": 105.6333,
+      "type": "ai",
+      "cue_word": "मंज़िल",
+      "source": "AI13",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mg08_299",
+      "start": 105.6333,
+      "end": 108.0667,
+      "type": "mg",
+      "cue_word": "Akhet-Khufu.",
+      "source": "mg08",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "R4_304",
+      "start": 108.0667,
+      "end": 110.0,
+      "type": "real",
+      "cue_word": "यही",
+      "source": "R4",
+      "in_point": 99.2,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mg08_311",
+      "start": 110.0,
+      "end": 111.0333,
+      "type": "mg",
+      "cue_word": "दिन",
+      "source": "mg08",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "U_bc40b4be_313",
+      "start": 111.0333,
+      "end": 114.0667,
+      "type": "photo",
+      "cue_word": "सुबह",
+      "source": "U_bc40b4be",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background D", "framed photo", "parallax", "light sweep"],
+      "text": [
+        {
+          "text": "TURA",
+          "sub": null,
+          "at": 112.6333,
+          "word": "Tura."
+        }
+      ]
+    },
+    {
+      "id": "U_c803c3f5_322",
+      "start": 114.0667,
+      "end": 115.3,
+      "type": "photo",
+      "cue_word": "ना",
+      "source": "U_c803c3f5",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background D", "framed photo", "parallax", "light sweep"],
+      "text": []
+    },
+    {
+      "id": "R1_325",
+      "start": 115.3,
+      "end": 116.1333,
+      "type": "real",
+      "cue_word": "बस",
+      "source": "R1",
+      "in_point": 64.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mg09_327",
+      "start": 116.1333,
+      "end": 122.3333,
+      "type": "mg",
+      "cue_word": "लेकिन",
+      "source": "mg09",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "R3_349",
+      "start": 122.3333,
+      "end": 125.3333,
+      "type": "real",
+      "cue_word": "तो",
+      "source": "R3",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "AI15_359",
+      "start": 125.3333,
+      "end": 126.6,
+      "type": "ai",
+      "cue_word": "जवाब",
+      "source": "AI15",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "AI16_364",
+      "start": 126.6,
+      "end": 128.3,
+      "type": "ai",
+      "cue_word": "नीचे",
+      "source": "AI16",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mg10_370",
+      "start": 128.3,
+      "end": 133.3,
+      "type": "mg",
+      "cue_word": "scientists",
+      "source": "mg10",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": [
+        {
+          "text": "5 SEDIMENT CORES",
+          "sub": null,
+          "at": 131.8,
+          "word": "5"
+        }
+      ]
+    },
+    {
+      "id": "AI16_384",
+      "start": 133.3,
+      "end": 134.4667,
+      "type": "ai",
+      "cue_word": "उस",
+      "source": "AI16",
+      "in_point": 1.72,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "AI17_387",
+      "start": 134.4667,
+      "end": 137.4667,
+      "type": "ai",
+      "cue_word": "हज़ारों",
+      "source": "AI17",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "POLLEN",
+          "sub": "PLANT GRAINS",
+          "at": 136.2667,
+          "word": "pollen"
+        }
+      ]
+    },
+    {
+      "id": "AI18_395",
+      "start": 137.4667,
+      "end": 140.8,
+      "type": "ai",
+      "cue_word": "बारीक",
+      "source": "AI18",
+      "in_point": 0.0,
+      "speed": 0.907,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "U_30350e99_406",
+      "start": 140.8,
+      "end": 142.0667,
+      "type": "photo",
+      "cue_word": "पानी",
+      "source": "U_30350e99",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background C", "framed photo", "parallax", "light sweep"],
+      "text": []
+    },
+    {
+      "id": "R1_411",
+      "start": 142.0667,
+      "end": 144.8,
+      "type": "real",
+      "cue_word": "मतलब",
+      "source": "R1",
+      "in_point": 182.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "AI15_420",
+      "start": 144.8,
+      "end": 146.4,
+      "type": "ai",
+      "cue_word": "वहाँ",
+      "source": "AI15",
+      "in_point": 1.3,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "U_71f28def_425",
+      "start": 146.4,
+      "end": 147.6667,
+      "type": "photo",
+      "cue_word": "पूरी",
+      "source": "U_71f28def",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background C", "framed photo", "parallax", "light sweep"],
+      "text": []
+    },
+    {
+      "id": "mg11_429",
+      "start": 147.6667,
+      "end": 152.4667,
+      "type": "mg",
+      "cue_word": "आज",
+      "source": "mg11",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI19_446",
+      "start": 152.4667,
+      "end": 155.0667,
+      "type": "ai",
+      "cue_word": "harbour",
+      "source": "AI19",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "HARBOUR",
+          "sub": null,
+          "at": 152.5333,
+          "word": "harbour"
+        }
+      ]
+    },
+    {
+      "id": "AI02_455",
+      "start": 155.0667,
+      "end": 156.2,
+      "type": "ai",
+      "cue_word": "उसका",
+      "source": "AI02",
+      "in_point": 1.95,
+      "speed": 0.946,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mgank_156p2",
+      "start": 156.2,
+      "end": 158.8333,
+      "type": "mg",
+      "cue_word": null,
+      "source": "mgank",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "mgbos_469",
+      "start": 158.8333,
+      "end": 162.9333,
+      "type": "mg",
+      "cue_word": "और",
+      "source": "mgbos",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "mgboat_483",
+      "start": 162.9333,
+      "end": 166.9,
+      "type": "mg",
+      "cue_word": "अंदाज़ा",
+      "source": "mgboat",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI24_498",
+      "start": 166.9,
+      "end": 168.9,
+      "type": "ai",
+      "cue_word": "पत्थर,",
+      "source": "AI24",
+      "in_point": 1.34,
+      "speed": 0.835,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "2–3 TONNES EACH",
+          "sub": null,
+          "at": 167.4,
+          "word": "2"
+        }
+      ]
+    },
+    {
+      "id": "mgboat_503",
+      "start": 168.9,
+      "end": 170.4333,
+      "type": "mg",
+      "cue_word": "महीने",
+      "source": "mgboat",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "mgmonth_508",
+      "start": 170.4333,
+      "end": 173.0667,
+      "type": "mg",
+      "cue_word": "और",
+      "source": "mgmonth",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI20_516",
+      "start": 173.0667,
+      "end": 176.0667,
+      "type": "ai",
+      "cue_word": "ठीक",
+      "source": "AI20",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "THE NILE FLOOD",
+          "sub": null,
+          "at": 175.0,
+          "word": "बाढ़"
+        }
+      ]
+    },
+    {
+      "id": "U_13f7b065_527",
+      "start": 176.0667,
+      "end": 177.3333,
+      "type": "photo",
+      "cue_word": "सबसे",
+      "source": "U_13f7b065",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background C", "framed photo", "parallax", "light sweep"],
+      "text": []
+    },
+    {
+      "id": "U_c5eb7c51_531",
+      "start": 177.3333,
+      "end": 178.6667,
+      "type": "photo",
+      "cue_word": "जिस",
+      "source": "U_c5eb7c51",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background C", "framed photo", "parallax", "light sweep"],
+      "text": []
+    },
+    {
+      "id": "U_eabd3390_535",
+      "start": 178.6667,
+      "end": 180.0667,
+      "type": "photo",
+      "cue_word": "डरते",
+      "source": "U_eabd3390",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background C", "framed photo", "parallax", "light sweep"],
+      "text": []
+    },
+    {
+      "id": "AI01_539",
+      "start": 180.0667,
+      "end": 181.2667,
+      "type": "ai",
+      "cue_word": "उसी",
+      "source": "AI01",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "A RIVER HIGHWAY",
+          "sub": null,
+          "at": 180.4667,
+          "word": "को"
+        }
+      ]
+    },
+    {
+      "id": "R4_544",
+      "start": 181.2667,
+      "end": 182.8333,
+      "type": "real",
+      "cue_word": "लेकिन",
+      "source": "R4",
+      "in_point": 75.5,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "AI21_549",
+      "start": 182.8333,
+      "end": 185.4333,
+      "type": "ai",
+      "cue_word": "Merer",
+      "source": "AI21",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "pyrcase_555",
+      "start": 185.4333,
+      "end": 186.7,
+      "type": "mg",
+      "cue_word": "की",
+      "source": "pyrcase",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "U_d8c26db7_561",
+      "start": 186.7,
+      "end": 188.4667,
+      "type": "photo",
+      "cue_word": "तो",
+      "source": "U_d8c26db7",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background B", "framed photo", "parallax", "light sweep"],
+      "text": []
+    },
+    {
+      "id": "mggranite_569",
+      "start": 188.4667,
+      "end": 191.9333,
+      "type": "mg",
+      "cue_word": "और",
+      "source": "mggranite",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "R1_581",
+      "start": 191.9333,
+      "end": 193.9667,
+      "type": "real",
+      "cue_word": "ज़्यादातर",
+      "source": "R1",
+      "in_point": 45.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "AI22_588",
+      "start": 193.9667,
+      "end": 196.7333,
+      "type": "ai",
+      "cue_word": "वो",
+      "source": "AI22",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mgquarry_600",
+      "start": 196.7333,
+      "end": 200.7667,
+      "type": "mg",
+      "cue_word": "जिस",
+      "source": "mgquarry",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI23_615",
+      "start": 200.7667,
+      "end": 204.1667,
+      "type": "ai",
+      "cue_word": "ताँबे",
+      "source": "AI23",
+      "in_point": 0.0,
+      "speed": 0.888,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "COPPER CHISELS",
+          "sub": null,
+          "at": 200.8667,
+          "word": "ताँबे"
+        }
+      ]
+    },
+    {
+      "id": "pyrkc_624",
+      "start": 204.1667,
+      "end": 206.2333,
+      "type": "mg",
+      "cue_word": "लेकिन",
+      "source": "pyrkc",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "P21_632",
+      "start": 206.2333,
+      "end": 208.2667,
+      "type": "photo",
+      "cue_word": "और",
+      "source": "P21",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background A", "framed photo", "parallax", "light sweep"],
+      "text": [
+        {
+          "text": "GRANITE CEILING",
+          "sub": null,
+          "at": 207.4,
+          "word": "granite"
+        }
+      ]
+    },
+    {
+      "id": "pyrbeam_638",
+      "start": 208.2667,
+      "end": 211.3667,
+      "type": "mg",
+      "cue_word": "वहाँ",
+      "source": "pyrbeam",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "mgele_648",
+      "start": 211.3667,
+      "end": 214.5667,
+      "type": "mg",
+      "cue_word": "80",
+      "source": "mgele",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "mgaswan_658",
+      "start": 214.5667,
+      "end": 217.9333,
+      "type": "mg",
+      "cue_word": "ये",
+      "source": "mgaswan",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI24_667",
+      "start": 217.9333,
+      "end": 219.2667,
+      "type": "ai",
+      "cue_word": "नदी",
+      "source": "AI24",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "AI25_671",
+      "start": 219.2667,
+      "end": 221.1,
+      "type": "ai",
+      "cue_word": "लेकिन",
+      "source": "AI25",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mgp22_678",
+      "start": 221.1,
+      "end": 228.1333,
+      "type": "mg",
+      "cue_word": "पुरानी",
+      "source": "mgp22",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI26_703",
+      "start": 228.1333,
+      "end": 229.0667,
+      "type": "ai",
+      "cue_word": "पानी",
+      "source": "AI26",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mgp22_707",
+      "start": 229.0667,
+      "end": 232.4667,
+      "type": "mg",
+      "cue_word": "बरसों",
+      "source": "mgp22",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "mgnl_720",
+      "start": 232.4667,
+      "end": 234.7333,
+      "type": "mg",
+      "cue_word": "फिर",
+      "source": "mgnl",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "mglab_726",
+      "start": 234.7333,
+      "end": 236.2,
+      "type": "mg",
+      "cue_word": "lab",
+      "source": "mglab",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI27_731",
+      "start": 236.2,
+      "end": 238.6667,
+      "type": "ai",
+      "cue_word": "सूखी",
+      "source": "AI27",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "DRY SAND",
+          "sub": null,
+          "at": 236.3,
+          "word": "सूखी"
+        }
+      ]
+    },
+    {
+      "id": "mg12a_740",
+      "start": 238.6667,
+      "end": 244.4667,
+      "type": "mg",
+      "cue_word": "लेकिन",
+      "source": "mg12a",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI26_757",
+      "start": 244.4667,
+      "end": 245.3333,
+      "type": "ai",
+      "cue_word": "1",
+      "source": "AI26",
+      "in_point": 1.6,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "1 JAR OF WATER",
+          "sub": null,
+          "at": 244.5667,
+          "word": "1"
+        }
+      ]
+    },
+    {
+      "id": "mg12b_760",
+      "start": 245.3333,
+      "end": 247.0333,
+      "type": "mg",
+      "cue_word": "और",
+      "source": "mg12b",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "P22_764",
+      "start": 247.0333,
+      "end": 250.1667,
+      "type": "photo",
+      "cue_word": "ये",
+      "source": "P22",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background D", "framed photo", "parallax", "light sweep"],
+      "text": [
+        {
+          "text": "CENTURIES LATER",
+          "sub": null,
+          "at": 249.0,
+          "word": "कई"
+        }
+      ]
+    },
+    {
+      "id": "R1_774",
+      "start": 250.1667,
+      "end": 252.1,
+      "type": "real",
+      "cue_word": "इसलिए",
+      "source": "R1",
+      "in_point": 100.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "U_e9cbbe65_779",
+      "start": 252.1,
+      "end": 253.6333,
+      "type": "photo",
+      "cue_word": "एक",
+      "source": "U_e9cbbe65",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background D", "framed photo", "parallax", "light sweep"],
+      "text": [
+        {
+          "text": "A CLUE, NOT PROOF",
+          "sub": null,
+          "at": 252.2,
+          "word": "एक"
+        }
+      ]
+    },
+    {
+      "id": "R4_783",
+      "start": 253.6333,
+      "end": 255.4,
+      "type": "real",
+      "cue_word": "अब",
+      "source": "R4",
+      "in_point": 51.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "U_e2c89ebe_790",
+      "start": 255.4,
+      "end": 257.4333,
+      "type": "photo",
+      "cue_word": "असली",
+      "source": "U_e2c89ebe",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background B", "framed photo", "parallax", "light sweep"],
+      "text": []
+    },
+    {
+      "id": "AI28_796",
+      "start": 257.4333,
+      "end": 260.7,
+      "type": "ai",
+      "cue_word": "इसे",
+      "source": "AI28",
+      "in_point": 0.0,
+      "speed": 0.923,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "146 M",
+          "sub": "UP",
+          "at": 258.2,
+          "word": "146"
+        }
+      ]
+    },
+    {
+      "id": "mghatnub_803",
+      "start": 260.7,
+      "end": 262.5333,
+      "type": "mg",
+      "cue_word": "2018.",
+      "source": "mghatnub",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "U_2ada8764_805",
+      "start": 262.5333,
+      "end": 264.8,
+      "type": "photo",
+      "cue_word": "Egypt",
+      "source": "U_2ada8764",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background D", "framed photo", "parallax", "light sweep"],
+      "text": [
+        {
+          "text": "AN ANCIENT QUARRY",
+          "sub": null,
+          "at": 263.2667,
+          "word": "पुरानी"
+        }
+      ]
+    },
+    {
+      "id": "AI29_812",
+      "start": 264.8,
+      "end": 267.1,
+      "type": "ai",
+      "cue_word": "यहाँ",
+      "source": "AI29",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mgramp_820",
+      "start": 267.1,
+      "end": 272.0333,
+      "type": "mg",
+      "cue_word": "सीढ़ियाँ,",
+      "source": "mgramp",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "R1_834",
+      "start": 272.0333,
+      "end": 273.6333,
+      "type": "real",
+      "cue_word": "Idea",
+      "source": "R1",
+      "in_point": 120.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "AI30_838",
+      "start": 273.6333,
+      "end": 276.3333,
+      "type": "ai",
+      "cue_word": "रस्सी",
+      "source": "AI30",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mg13_845",
+      "start": 276.3333,
+      "end": 279.2667,
+      "type": "mg",
+      "cue_word": "की",
+      "source": "mg13",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "mgcart_854",
+      "start": 279.2667,
+      "end": 281.8,
+      "type": "mg",
+      "cue_word": "और",
+      "source": "mgcart",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "U_b115a6cb_864",
+      "start": 281.8,
+      "end": 283.7667,
+      "type": "photo",
+      "cue_word": "तो",
+      "source": "U_b115a6cb",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background F", "framed photo", "parallax", "light sweep"],
+      "text": []
+    },
+    {
+      "id": "R1_870",
+      "start": 283.7667,
+      "end": 286.5667,
+      "type": "real",
+      "cue_word": "सच",
+      "source": "R1",
+      "in_point": 160.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "U_8b95a4ad_878",
+      "start": 286.5667,
+      "end": 288.6,
+      "type": "photo",
+      "cue_word": "ये",
+      "source": "U_8b95a4ad",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background D", "framed photo", "parallax", "light sweep"],
+      "text": [
+        {
+          "text": "FOUND IN A QUARRY",
+          "sub": null,
+          "at": 287.6333,
+          "word": "खदान"
+        }
+      ]
+    },
+    {
+      "id": "U_ec594589_884",
+      "start": 288.6,
+      "end": 289.8667,
+      "type": "photo",
+      "cue_word": "pyramid",
+      "source": "U_ec594589",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background B", "framed photo", "parallax", "light sweep"],
+      "text": []
+    },
+    {
+      "id": "mg14_887",
+      "start": 289.8667,
+      "end": 292.9667,
+      "type": "mg",
+      "cue_word": "सीधा",
+      "source": "mg14",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI31_896",
+      "start": 292.9667,
+      "end": 295.3333,
+      "type": "ai",
+      "cue_word": "बहस",
+      "source": "AI31",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "R4_903",
+      "start": 295.3333,
+      "end": 297.9667,
+      "type": "real",
+      "cue_word": "geometry",
+      "source": "R4",
+      "in_point": 59.5,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mg15_912",
+      "start": 297.9667,
+      "end": 304.0667,
+      "type": "mg",
+      "cue_word": "Pyramid",
+      "source": "mg15",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "mg15b_931",
+      "start": 304.0667,
+      "end": 307.2667,
+      "type": "mg",
+      "cue_word": "यानी",
+      "source": "mg15b",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "R1_941",
+      "start": 307.2667,
+      "end": 309.0,
+      "type": "real",
+      "cue_word": "और",
+      "source": "R1",
+      "in_point": 84.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "AI25_946",
+      "start": 309.0,
+      "end": 309.7333,
+      "type": "ai",
+      "cue_word": "ग़ुलामों",
+      "source": "AI25",
+      "in_point": 1.84,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "R4_948",
+      "start": 309.7333,
+      "end": 311.6,
+      "type": "real",
+      "cue_word": "1990",
+      "source": "R4",
+      "in_point": 23.2,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "1990",
+          "sub": null,
+          "at": 309.8667,
+          "word": "1990"
+        }
+      ]
+    },
+    {
+      "id": "AI33_954",
+      "start": 311.6,
+      "end": 314.3,
+      "type": "ai",
+      "cue_word": "घोड़ा",
+      "source": "AI33",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mgtombs_962",
+      "start": 314.3,
+      "end": 317.4667,
+      "type": "mg",
+      "cue_word": "क़ब्रें",
+      "source": "mgtombs",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "U_57ecbb68_970",
+      "start": 317.4667,
+      "end": 319.8333,
+      "type": "photo",
+      "cue_word": "में",
+      "source": "U_57ecbb68",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background F", "framed photo", "parallax", "light sweep"],
+      "text": []
+    },
+    {
+      "id": "AI34_978",
+      "start": 319.8333,
+      "end": 320.9333,
+      "type": "ai",
+      "cue_word": "रोटी",
+      "source": "AI34",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "BREAD AND BEER",
+          "sub": null,
+          "at": 319.9333,
+          "word": "रोटी"
+        }
+      ]
+    },
+    {
+      "id": "U_4a42bc00_320p95",
+      "start": 320.9333,
+      "end": 322.9333,
+      "type": "photo",
+      "cue_word": null,
+      "source": "U_4a42bc00",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background F", "framed photo", "parallax", "light sweep"],
+      "text": []
+    },
+    {
+      "id": "U_c00fca74_990",
+      "start": 322.9333,
+      "end": 324.4,
+      "type": "photo",
+      "cue_word": "ग़ुलामों",
+      "source": "U_c00fca74",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background F", "framed photo", "parallax", "light sweep"],
+      "text": []
+    },
+    {
+      "id": "R1_996",
+      "start": 324.4,
+      "end": 325.8,
+      "type": "real",
+      "cue_word": "इज़्ज़त",
+      "source": "R1",
+      "in_point": 36.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "AI35_1001",
+      "start": 325.8,
+      "end": 329.1333,
+      "type": "ai",
+      "cue_word": "अंदाज़ा",
+      "source": "AI35",
+      "in_point": 0.0,
+      "speed": 0.901,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "≈ 20,000",
+          "sub": "PEOPLE",
+          "at": 327.6,
+          "word": "20,000"
+        }
+      ]
+    },
+    {
+      "id": "AI34_1012",
+      "start": 329.1333,
+      "end": 330.9,
+      "type": "ai",
+      "cue_word": "उनके",
+      "source": "AI34",
+      "in_point": 1.55,
+      "speed": 0.82,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "A BAKERY",
+          "sub": null,
+          "at": 329.5667,
+          "word": "bakery"
+        }
+      ]
+    },
+    {
+      "id": "R1_1018",
+      "start": 330.9,
+      "end": 332.1,
+      "type": "real",
+      "cue_word": "पूरा",
+      "source": "R1",
+      "in_point": 186.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "AI32_1021",
+      "start": 332.1,
+      "end": 335.2667,
+      "type": "ai",
+      "cue_word": "लेकिन",
+      "source": "AI32",
+      "in_point": 0.0,
+      "speed": 0.953,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "R4_1033",
+      "start": 335.2667,
+      "end": 337.1333,
+      "type": "real",
+      "cue_word": "2017.",
+      "source": "R4",
+      "in_point": 67.5,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "2017",
+          "sub": null,
+          "at": 0.1,
+          "word": "2017."
+        }
+      ]
+    },
+    {
+      "id": "mg16a_1036",
+      "start": 337.1333,
+      "end": 340.0333,
+      "type": "mg",
+      "cue_word": "pyramid",
+      "source": "mg16a",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI36_1043",
+      "start": 340.0333,
+      "end": 342.3667,
+      "type": "ai",
+      "cue_word": "अंतरिक्ष",
+      "source": "AI36",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "COSMIC RAYS",
+          "sub": null,
+          "at": 5.8333,
+          "word": "cosmic"
+        }
+      ]
+    },
+    {
+      "id": "U_d7d76df4_1053",
+      "start": 342.3667,
+      "end": 344.0,
+      "type": "photo",
+      "cue_word": "Grand",
+      "source": "U_d7d76df4",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background E", "framed photo", "parallax", "light sweep"],
+      "text": [
+        {
+          "text": "GRAND GALLERY",
+          "sub": null,
+          "at": 7.2,
+          "word": "Grand"
+        }
+      ]
+    },
+    {
+      "id": "mg16_1059",
+      "start": 344.0,
+      "end": 350.2667,
+      "type": "mg",
+      "cue_word": "दिखा,",
+      "source": "mg16",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI37_1079",
+      "start": 350.2667,
+      "end": 352.2333,
+      "type": "ai",
+      "cue_word": "2023",
+      "source": "AI37",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "2023",
+          "sub": null,
+          "at": 15.0666,
+          "word": "2023"
+        }
+      ]
+    },
+    {
+      "id": "mgendo_1085",
+      "start": 352.2333,
+      "end": 355.5333,
+      "type": "mg",
+      "cue_word": "सिर्फ़",
+      "source": "mgendo",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI38_1094",
+      "start": 355.5333,
+      "end": 358.4667,
+      "type": "ai",
+      "cue_word": "अंदर",
+      "source": "AI38",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "9 M",
+          "sub": "CORRIDOR",
+          "at": 21.4,
+          "word": "9"
+        }
+      ]
+    },
+    {
+      "id": "U_9f31e578_1102",
+      "start": 358.4667,
+      "end": 360.4667,
+      "type": "photo",
+      "cue_word": "4,500",
+      "source": "U_9f31e578",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background D", "framed photo", "parallax", "light sweep"],
+      "text": [
+        {
+          "text": "SEALED 4,500 YEARS",
+          "sub": null,
+          "at": 23.2666,
+          "word": "4,500"
+        }
+      ]
+    },
+    {
+      "id": "R4_1106",
+      "start": 360.4667,
+      "end": 362.8667,
+      "type": "real",
+      "cue_word": "और",
+      "source": "R4",
+      "in_point": 91.5,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "NOVEMBER 2026",
+          "sub": null,
+          "at": 25.4333,
+          "word": "November"
+        }
+      ]
+    },
+    {
+      "id": "mgsound_1112",
+      "start": 362.8667,
+      "end": 365.7333,
+      "type": "mg",
+      "cue_word": "को",
+      "source": "mgsound",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI37_1124",
+      "start": 365.7333,
+      "end": 366.9333,
+      "type": "ai",
+      "cue_word": "उसके",
+      "source": "AI37",
+      "in_point": 1.99,
+      "speed": 0.85,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mgdust_366p95",
+      "start": 366.9333,
+      "end": 368.6333,
+      "type": "mg",
+      "cue_word": null,
+      "source": "mgdust",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "AI39_1139",
+      "start": 368.6333,
+      "end": 371.1333,
+      "type": "ai",
+      "cue_word": "और",
+      "source": "AI39",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "R1_1146",
+      "start": 371.1333,
+      "end": 372.9,
+      "type": "real",
+      "cue_word": "230",
+      "source": "R1",
+      "in_point": 50.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "230 M",
+          "sub": "EACH SIDE",
+          "at": 36.0,
+          "word": "230"
+        }
+      ]
+    },
+    {
+      "id": "mgcompass_1150",
+      "start": 372.9,
+      "end": 376.3333,
+      "type": "mg",
+      "cue_word": "side,",
+      "source": "mgcompass",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "R1_1158",
+      "start": 376.3333,
+      "end": 377.6,
+      "type": "real",
+      "cue_word": "सही",
+      "source": "R1",
+      "in_point": 112.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mgcompass_1162",
+      "start": 377.6,
+      "end": 380.4667,
+      "type": "mg",
+      "cue_word": "फ़र्क़",
+      "source": "mgcompass",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "U_7763bfd3_1172",
+      "start": 380.4667,
+      "end": 382.3333,
+      "type": "photo",
+      "cue_word": "बिना",
+      "source": "U_7763bfd3",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background F", "framed photo", "parallax", "light sweep"],
+      "text": [
+        {
+          "text": "WITHOUT A COMPASS",
+          "sub": null,
+          "at": 46.1333,
+          "word": "compass"
+        }
+      ]
+    },
+    {
+      "id": "R4_1178",
+      "start": 382.3333,
+      "end": 385.1,
+      "type": "real",
+      "cue_word": "राजा",
+      "source": "R4",
+      "in_point": 83.5,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "U_3ceb2ae8_1186",
+      "start": 385.1,
+      "end": 386.9,
+      "type": "photo",
+      "cue_word": "ताकि",
+      "source": "U_3ceb2ae8",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background B", "framed photo", "parallax", "light sweep"],
+      "text": []
+    },
+    {
+      "id": "P29_1192",
+      "start": 386.9,
+      "end": 387.8,
+      "type": "photo",
+      "cue_word": "आज",
+      "source": "P29",
+      "in_point": null,
+      "speed": null,
+      "layers": ["background A", "framed photo", "parallax", "light sweep"],
+      "text": []
+    },
+    {
+      "id": "AI40_1195",
+      "start": 387.8,
+      "end": 391.7333,
+      "type": "ai",
+      "cue_word": "1",
+      "source": "AI40",
+      "in_point": 0.03,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "7.5 CM",
+          "sub": null,
+          "at": 54.7333,
+          "word": "7.5"
+        }
+      ]
+    },
+    {
+      "id": "AI41_1209",
+      "start": 391.7333,
+      "end": 393.6333,
+      "type": "ai",
+      "cue_word": "और",
+      "source": "AI41",
+      "in_point": 0.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": [
+        {
+          "text": "MERER",
+          "sub": null,
+          "at": 56.6666,
+          "word": "Merer?"
+        }
+      ]
+    },
+    {
+      "id": "R1_1219",
+      "start": 393.6333,
+      "end": 394.9333,
+      "type": "real",
+      "cue_word": "उसने",
+      "source": "R1",
+      "in_point": 140.0,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "R4_1225",
+      "start": 394.9333,
+      "end": 396.8667,
+      "type": "real",
+      "cue_word": "4,500",
+      "source": "R4",
+      "in_point": 39.5,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mgendpap_1228",
+      "start": 396.8667,
+      "end": 400.2667,
+      "type": "mg",
+      "cue_word": "राजा",
+      "source": "mgendpap",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "R4_1240",
+      "start": 400.2667,
+      "end": 402.1667,
+      "type": "real",
+      "cue_word": "Pyramid",
+      "source": "R4",
+      "in_point": 87.8,
+      "speed": 1.0,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "AI42_1245",
+      "start": 402.1667,
+      "end": 405.3,
+      "type": "ai",
+      "cue_word": "उन्होंने",
+      "source": "AI42",
+      "in_point": 0.9,
+      "speed": 0.997,
+      "layers": ["video", "grade", "grain", "vignette"],
+      "text": []
+    },
+    {
+      "id": "mgvoidq_1255",
+      "start": 405.3,
+      "end": 408.3667,
+      "type": "mg",
+      "cue_word": "आपको",
+      "source": "mgvoidq",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    },
+    {
+      "id": "mgend_1265",
+      "start": 408.3667,
+      "end": 413.4,
+      "type": "mg",
+      "cue_word": "Comment",
+      "source": "mgend",
+      "in_point": null,
+      "speed": null,
+      "layers": ["2.5D graphic"],
+      "text": []
+    }
+  ]
+}

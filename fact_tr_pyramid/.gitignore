@@ -1,0 +1,19 @@
+# Media and build outputs stay local (large, client-supplied or generated)
+ai/
+real/
+photos/
+inbox/
+dl/
+deliver/
+render/
+film/assets/
+film/compositions/
+*.mp4
+*.mp3
+*.wav
+*.jpg
+*.png
+*.npy
+*.tgz
+*.woff2
+*.f32
