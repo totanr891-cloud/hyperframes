@@ -1,0 +1,16 @@
+# media and renders stay local
+audio/
+photos/
+inbox/
+out/
+ai/
+footage/
+work/assets/
+*.mp4
+*.wav
+*.f32
+*.npy
+*.png
+*.jpg
+*.json.bak
+work/dl/
