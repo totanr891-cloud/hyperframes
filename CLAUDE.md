@@ -106,3 +106,7 @@ skills/                 → AI agent skill definitions
 
 - Docs: https://hyperframes.heygen.com/introduction
 - Catalog (50+ blocks): https://hyperframes.heygen.com/catalog/blocks/data-chart
+
+## Fact TR / Roy TV voice-overs
+
+For every voice-over this person gives for the Fact TR or Roy TV channels, run `tools/voice-fix/voice_fix.py` first (see `tools/voice-fix/README.md`) so the narrator sounds like one consistent voice from start to end, then use the fixed file as the master voice. Talk to this person in simple Bangla.
