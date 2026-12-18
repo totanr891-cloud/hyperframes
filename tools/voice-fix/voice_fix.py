@@ -7,8 +7,10 @@ drift: some sentences come out deeper, thinner or quieter. This script:
 1. splits the voice at natural pauses (never cuts words, never changes timing),
 2. measures each sentence's pitch (pYIN), tone (long-term spectrum) and level,
 3. takes the opening third of the voice as the reference voice,
-4. for sentences whose pitch drifted more than ~1.5 semitones, shifts the pitch
-   back toward the reference with formant preservation (rubberband, tempo 1.0),
+4. for sentences whose pitch (clearly voiced frames only) drifted more than
+   4 semitones (normal intonation already swings ~3.5), shifts the pitch part of the way back toward the reference
+   with formant preservation (rubberband, tempo 1.0); a rough or creaky
+   sentence at the same pitch is NOT shifted, only its tone is matched,
 5. matches tone with a smooth 1/3-octave EQ (max +/-4 dB) and level,
 6. compresses gently and normalises to -14 LUFS, true peak -1.5 dBFS.
 
@@ -59,12 +61,16 @@ def pauses(x, min_len=0.30):
 
 
 def median_f0(seg):
-    """Median pitch; frames far below the voice's range (octave errors, creak) are ignored."""
+    """Median pitch of clearly voiced frames only.
+
+    Creaky or breathy frames (low voicing probability) read as a much lower
+    pitch than the voice really has; counting them made a rough-sounding
+    sentence look 3+ semitones deeper and got it shifted up into a squeaky,
+    wrong-sounding voice. Only frames pYIN is sure about are used.
+    """
     z = librosa.resample(seg, orig_sr=SR, target_sr=16000)
-    f0, _, _ = librosa.pyin(z, fmin=70, fmax=400, sr=16000, frame_length=1024, hop_length=320)
-    f0 = f0[~np.isnan(f0)]
-    if len(f0) > 20:
-        f0 = f0[f0 > np.percentile(f0, 50) / 1.8]
+    f0, _, vp = librosa.pyin(z, fmin=60, fmax=400, sr=16000, frame_length=1024, hop_length=320)
+    f0 = f0[(vp > 0.6) & ~np.isnan(f0)]
     return (np.median(f0), np.percentile(f0, 75), len(f0)) if len(f0) > 20 else (np.nan, np.nan, 0)
 
 
@@ -138,8 +144,8 @@ def main():
     ap.add_argument("inp"); ap.add_argument("out")
     ap.add_argument("--report", default=None)
     ap.add_argument("--ref-fraction", type=float, default=0.35, help="opening share used as reference voice")
-    ap.add_argument("--threshold", type=float, default=2.0, help="semitones of drift before pitch is corrected")
-    ap.add_argument("--strength", type=float, default=0.7, help="share of the drift that is corrected")
+    ap.add_argument("--threshold", type=float, default=4.0, help="semitones of drift before pitch is corrected (natural intonation swings ~3.5 st)")
+    ap.add_argument("--strength", type=float, default=0.6, help="share of the drift that is corrected")
     ap.add_argument("--lufs", type=float, default=-14.0)
     a = ap.parse_args()
 
@@ -159,7 +165,7 @@ def main():
         f0, _, n = median_f0(x[int(r["a"] * SR): int(r["b"] * SR)])
         drift = 12 * np.log2(f0 / ref_f0) if n else 0.0
         r["drift"] = drift
-        r["shift"] = float(np.clip(-drift * a.strength, -3, 3)) if abs(drift) > a.threshold and r["a"] >= ref_end else 0.0
+        r["shift"] = float(np.clip(-drift * a.strength, -2, 2)) if abs(drift) > a.threshold and r["a"] >= ref_end else 0.0
 
     # smooth: a lone short region between two shifted ones gets the mean shift
     for i in range(1, len(regions) - 1):

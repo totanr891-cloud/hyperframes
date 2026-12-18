@@ -12,8 +12,11 @@ What it does, without changing timing or speed (the output has the same length, 
 
 - splits at natural pauses, measures pitch, tone and level per sentence group
 - the opening third is the reference voice
-- groups that drifted more than 2 semitones are pitch-corrected toward it
-  (formant preserved, 70 % of the drift, at most 3 semitones)
+- pitch is measured on clearly voiced frames only; a group is pitch-corrected
+  only if it drifted more than 4 semitones (formant preserved, 60 % of the
+  drift, at most 2 semitones). A voice that only turns rough or creaky keeps
+  its pitch and gets tone and level matching: shifting it made the narrator
+  sound squeaky and wrong.
 - 1/3-octave EQ match (±4 dB) and level match to the reference
 - gentle compression, -14 LUFS, true peak -1.5 dBFS
 
