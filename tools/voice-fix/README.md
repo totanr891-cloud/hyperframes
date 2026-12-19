@@ -12,8 +12,8 @@ What it does, without changing timing or speed (the output has the same length, 
 
 - splits at natural pauses, measures pitch, tone and level per sentence group
 - the opening third is the reference voice
-- pitch is measured on clearly voiced frames only; a group is pitch-corrected
-  only if it drifted more than 4 semitones (formant preserved, 60 % of the
+- pitch is never changed by default. With `--pitch`, pitch is measured on clearly
+  voiced frames only and a group is pitch-corrected only if it drifted more than 4 semitones (formant preserved, 60 % of the
   drift, at most 2 semitones). A voice that only turns rough or creaky keeps
   its pitch and gets tone and level matching: shifting it made the narrator
   sound squeaky and wrong.

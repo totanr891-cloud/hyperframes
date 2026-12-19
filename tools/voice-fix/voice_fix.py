@@ -7,7 +7,7 @@ drift: some sentences come out deeper, thinner or quieter. This script:
 1. splits the voice at natural pauses (never cuts words, never changes timing),
 2. measures each sentence's pitch (pYIN), tone (long-term spectrum) and level,
 3. takes the opening third of the voice as the reference voice,
-4. for sentences whose pitch (clearly voiced frames only) drifted more than
+4. only with --pitch: for sentences whose pitch (clearly voiced frames only) drifted more than
    4 semitones (normal intonation already swings ~3.5), shifts the pitch part of the way back toward the reference
    with formant preservation (rubberband, tempo 1.0); a rough or creaky
    sentence at the same pitch is NOT shifted, only its tone is matched,
@@ -147,6 +147,7 @@ def main():
     ap.add_argument("--threshold", type=float, default=4.0, help="semitones of drift before pitch is corrected (natural intonation swings ~3.5 st)")
     ap.add_argument("--strength", type=float, default=0.6, help="share of the drift that is corrected")
     ap.add_argument("--lufs", type=float, default=-14.0)
+    ap.add_argument("--pitch", action="store_true", help="also pitch-correct big drifts (off by default: natural intonation and creak fool the pitch tracker)")
     a = ap.parse_args()
 
     x = load(a.inp)
@@ -165,7 +166,7 @@ def main():
         f0, _, n = median_f0(x[int(r["a"] * SR): int(r["b"] * SR)])
         drift = 12 * np.log2(f0 / ref_f0) if n else 0.0
         r["drift"] = drift
-        r["shift"] = float(np.clip(-drift * a.strength, -2, 2)) if abs(drift) > a.threshold and r["a"] >= ref_end else 0.0
+        r["shift"] = float(np.clip(-drift * a.strength, -2, 2)) if a.pitch and abs(drift) > a.threshold and r["a"] >= ref_end else 0.0
 
     # smooth: a lone short region between two shifted ones gets the mean shift
     for i in range(1, len(regions) - 1):
