@@ -28,10 +28,12 @@ if a.stills:
     fr = [min(n - 1, int(float(u) * n)) for u in a.stills.split(",")]
     out = os.path.join(root, "stills")
 else:
-    st = a.step or (2 if a.shot in "ALONE FEET EYE CAPSIZE SWIM HULL SINK GAUGE THREE BOAT2 ROLL FLOAT GULL2 LAVA FOOT1 FOOT2 TUB1 TUB2 BODY BODY2 LAB LAYER SEAL SHOES DAWN".split() else 1)
-    df = {"GULL2": 50, "TUB2": 30}.get(a.shot, 10**6)
+    st = a.step or (2 if a.shot in "ALONE FEET EYE CAPSIZE SWIM HULL SINK GAUGE BOAT2 FLOAT GULL2 LAVA TUB1 BODY LAB LAYER SEAL DAWN".split() else 1)
+    df = {"GULL2": 50}.get(a.shot, 10**6)
     en = {'CAPSIZE': 30}.get(a.shot, 0)
     fr = sorted(set(i for i in list(range(0, en)) + list(range(0, n, st)) + list(range(min(df, n), n)) + [n - 1]))
+    if a.shot == "ROLL":  # the beam crosses the lens here; edit.py fills the gap
+        fr = [i for i in fr if i not in (109, 110, 111)]
     out = os.path.join(root, "renders", "frames", a.shot)
 os.makedirs(out, exist_ok=True)
 for i in fr:
