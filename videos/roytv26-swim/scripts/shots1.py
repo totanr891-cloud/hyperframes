@@ -103,7 +103,7 @@ def H1():
         k = lerp(-9, -4.2, ss(0, 1, u))
         aim_beam(bm, s, (k * px, k * py, 0.6))
         p = (p[0], p[1], p[2] + sea.h(p[0], p[1], t) * 0.6)
-        cam_set(p, frame2(p, (0, 0), (bx, by), 0.5, -0.02), 54)
+        cam_set(p, frame2(p, (0, 0), (bx, by), 0.5, lerp(-0.17, -0.10, u)), 54)
         sn.update(t, (p[0], p[1] + 12, 3))
     return up
 
@@ -256,15 +256,15 @@ def ALONE():
     b.arm(1, (0.42, 0.08, 0.02), (0.62, 0.26, 0.05), up=(0, 0, 1), spread=0.3)
     b.arm(-1, (-0.42, 0.08, 0.02), (-0.62, 0.26, 0.05), up=(0, 0, 1), spread=0.3)
     R, Ls, _, _ = trawler()
-    pool = light("SPOT", (-6, 26, 30), (0.55, 0.85, 1.0), 26000, 0.8, target=(0, 0.5, 0), spot=11, blend=1.0)
+    pool = light("SPOT", (-6, 26, 30), (0.60, 0.88, 1.0), 60000, 0.8, target=(0, 0.3, 0), spot=9, blend=1.0)
 
     def up(t, u):
         sea.update(t)
         place_bust(b, sea, t)
         float_boat(R, sea, 26 + 10 * u, 210 + 90 * u, 1.35, t)
         k = ss(-0.10, 1.10, u) ** 1.5
-        p = (lerp(0.5, 0.0, u), lerp(-3.6, -25, k), lerp(1.5, 17.5, k))
-        cam_set(p, (p[0] + 0.2 * (1 - u), p[1] + 10, p[2] + lerp(-0.6, -4.6, k)), 54)
+        p = (lerp(0.5, 0.0, u), lerp(-3.6, -20, k), lerp(1.5, 18.5, k))
+        cam_set(p, (p[0] + 0.2 * (1 - u), p[1] + 10, p[2] + lerp(-0.6, -4.9, k)), 54)
     return up
 
 
