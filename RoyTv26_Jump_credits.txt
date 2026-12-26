@@ -1,0 +1,38 @@
+ROY TV 26 — THE JUMP YOU NEVER COME BACK FROM
+Credits for the video description
+
+REAL FOOTAGE
+- John Young's jump on the Moon, Apollo 16 — NASA (public domain)
+- Astronaut hopping on the Moon — NASA (public domain)
+- Jupiter rotating — NASA / ESA / Hubble
+- Asteroid Ryugu, Hayabusa2 rising — JAXA, CC BY 3.0
+- Asteroid Ryugu, before and after touchdown — JAXA, CC BY 4.0
+- Rosetta approaches comet 67P — ESA / Rosetta, CC BY 3.0
+- Comet 67P close-up — ESA / Rosetta, CC BY 2.0
+- Comet 67P time-lapse — ESA / Rosetta, CC BY 2.0
+- Philae descends to the comet — ESA / Rosetta / OSIRIS, CC BY-SA 4.0
+
+PHOTOS
+- John W. Young on the Moon; Charles Duke salutes; Lunar Rover, Apollo 16 — NASA (public domain)
+- Asteroid 162173 Ryugu — JAXA, CC BY 4.0
+- MINERVA-II-1 rover model — Wikimedia Commons, CC BY-SA 4.0
+- Hayabusa2 approaching Ryugu (illustration) — CC BY 2.0
+- Comet 67P from 19 km — ESA / Rosetta, CC BY 2.0
+- Comet 67P on 30 September; Agilkia landing site — ESA / Rosetta / NavCam, CC BY-SA 3.0 IGO
+- Philae on the comet (illustration) — CC BY 3.0
+- Rosetta and Philae at the comet (illustration) — ESA, CC BY-SA 3.0 IGO
+- OSIRIS spots Philae drifting — ESA / Rosetta / OSIRIS, CC BY-SA 4.0
+- Comet landing sites — ESA / Rosetta, CC BY-SA 3.0 IGO
+- Philae found — ESA / Rosetta / OSIRIS, CC BY-SA 2.0
+
+MAPS AND TEXTURES USED INSIDE THE 3D SCENES
+- Earth day / night / clouds / relief: NASA Visible Earth (via the three-globe and three.js example images)
+- Country shapes: Natural Earth (npm package world-atlas), public domain
+- Milky Way background: NASA / Goddard Space Flight Center Scientific Visualization Studio (Deep Star Maps)
+- Moon map: NASA / LRO (CGI Moon Kit)
+- Jupiter map: Solar System Scope, CC BY 4.0
+- Rock, concrete and sky textures: Poly Haven, CC0
+- Fonts: Sora (SIL Open Font License)
+
+3D animation, 3D text, jump meter and background music: made for this video.
+"Recreation" and "Illustration" are marked on screen. Distances and sizes in the 3D scenes are not always to scale.
